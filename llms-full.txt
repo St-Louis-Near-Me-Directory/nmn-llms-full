@@ -1,9 +1,9 @@
 # Website Designer Near Me Now - full text
 
-Website Designer Near Me Now builds new websites for small businesses and trades (it does not repair old sites). An owner types their business name on the home page and sees it on a real design before paying.
+Website Designer Near Me Now is a website designer for any business, anywhere in the US: small business websites and bigger custom builds (it builds new sites; it does not repair old ones). An owner types their business name on the home page and sees it on a real design before paying.
 Plans: Active $149 a month, Static $199 a month, WOW $297 a month. No setup fee. Just 12 payments, then the site is yours. Leave early? Pay what's left of the 12. After the 12 payments: hosting is $49 a month, edits are $60 per half hour, and if you move on you get the files.
 Every plan includes a logo (five options to choose from), a domain registered in the owner's name, email forwarding, hosting on Cloudflare's network, and up to 30 minutes of small edits a month for the first 12 months. Not on any plan: an online store, a photo shoot, ad spend, or a mailbox subscription.
-Designs: roofing, plumbing, heating and cooling, electrical, auto repair, concrete, tree service, patio and outdoor living, kitchen remodeling, painting, nail salon, pet grooming.
+Designs: roofing, plumbing, heating and cooling, electrical, auto repair, concrete, tree service, patio and outdoor living, kitchen remodeling, painting, nail salon, pet grooming, hair salon, braiding and natural hair, barber shop, lawn care, auto detailing, house cleaning, commercial cleaning, carpet cleaning, flooring, gutter, moving company, handyman, bakery, cafe, general contractor, home builder, pressure washing, event venue, photography, DJ, catering.
 Owner: Lane Forman. A registered fictitious name of Popular Products Club, LLC. 12685 Dorsett Rd 31367, Maryland Heights, MO 63043. Phone (636) 243-1021.
 
 Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignernearmenow.com/blog/
@@ -11,71 +11,68 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
-# Concrete Contractors: Make Every Web Designer Bid It Like a Slab
+# The $14,376 Website: Ask Every Website Designer for the Three-Year Number
 URL: https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/
 Author: Lane Forman, Website Designer Near Me Now
 Published: 2026-12-19  |  Updated: 2026-12-19
 
 Q: How much should a website designer cost?
-A: Get the whole number, not the first bill. On Upwork, web designers typically charge $15 to $30 an hour, and full custom design runs $45 to $75+. One home-services agency charges $599 a month for 24 months. Website Designer Near Me Now starts at $149 a month, no setup fee, and after 12 payments the site is yours.
+A: Get the whole number, not the first bill. On Upwork, web designers typically charge $15 to $30 an hour, and full custom design runs $45 to $75+. One agency package runs $599 a month for 24 months. Website Designer Near Me Now starts at $149 a month, no setup fee, and after 12 payments the site is yours.
 
-Your best advertisement is still wet, and her phone says you quit two summers ago.
+“Well, it depends.”
 
-You pull the broom back across the new driveway in one long, even stroke, and the gray cream rolls into fine lines behind you. The ready-mix truck left an hour ago. Now it’s just the scrape of bristles and the itch on your forearms where the splash dried.
+That’s the whole reply, sitting in a gray chat bubble on your phone. You asked a website designer one plain question from the kitchen table, shoes off, apron still on, the day’s receipts in a pile by the salt shaker: what does a site cost? The second company wants a video call. The third sends a form, and the first box on it asks for your budget.
 
-The neighbor who watched the whole pour from her porch steps walks over in her slippers. “Who do I call for mine?” You tell her your company name. She types it in right there on the sidewalk and turns the phone around: a Facebook page whose last post is two summers old. She scrolls once, looks up and says she’ll think about it.
+You don’t do that to the people who pay you. The birthday cake gets a price before the oven’s on. The haircut’s price is on the board by the chair. The move across town gets a number on paper before the first box is packed. Whatever you sell, your customer hears the whole number before saying yes.
 
-That night you ask three web design companies what a site costs. The first says “it depends.” The second wants a video call. The third sends a form that asks for your budget. You’d lose the driveway job if you bid like that. You stand in the drive, run the tape and say a number before the homeowner finishes her coffee.
-
-That’s the it-depends game, and it’s built so the seller learns your number before you learn theirs. Here are theirs.
+That’s the it-depends game, and it’s built so the seller learns your number before you learn theirs. You didn’t ask a dumb question. You asked the one question the game is set up to dodge. So here are their numbers, from their own pages.
 
 ## How much does it cost to have someone design my website, start to finish?
 
 Anywhere from a few hundred dollars to $14,376, by the sellers’ own pages:
 
 - Build it yourself. Eleven at night, the laptop fan whirring, the photo box snapping back for the fourth time. Squarespace’s Core plan, its plan for service businesses, is $29 to $39 a month on its pricing page (https://www.squarespace.com/pricing), and that bill never ends. Miss a payment and its help center (https://support.squarespace.com/hc/en-us/articles/207849197-My-site-is-past-due) says that if the charge still fails 15 days after the renewal date, the site is marked expired and can’t be seen by visitors or search engines.
+- Hire by the hour. The invoice that lands in your slowest week. Upwork’s cost guide (https://www.upwork.com/hire/web-designers/cost/) puts full custom site design at $45 to $75+ an hour, for anywhere from 10 hours on a very small project to several dozen on a large one.
+- Pay for a flat build. One flat-price web shop sells a $2,499 site with five pages. Want a page for every service or every town you serve? Each extra page is $199, and writing the words is another $349.
+- Sign the lease. The same $599 leaving your account every month for two years, slow season included. One agency’s package is $599 a month for 24 months, $14,376 in total. Its page says the site is yours after 12 payments. The bill still runs for 24.
+You’ve signed a lease before: the storefront, the van, the espresso machine, the booth in somebody else’s salon. Every one of them spelled out the same three lines in ink. How much a month. How many months. What happens when it ends. So read every website quote like a lease and ask for the three-year number: what you pay the first month, what you’ll have paid by the end of year three, and who owns the site the whole time. A designer who can’t name the month you stop paying is renting you a site, not selling you one.
 
-- Hire by the hour. The invoice that lands on a rain day, when nothing poured. Upwork’s cost guide (https://www.upwork.com/hire/web-designers/cost/) puts full custom site design at $45 to $75+ an hour, for anywhere from 10 hours on a very small project to several dozen on a large one.
+Need something bigger, with more pages and more moving parts? Same rule, bigger number: get it whole, in writing, before you sign. Website Designer Near Me Now builds for any business, from small business websites to big custom builds. Ours, for a small business site: from $149 a month, no setup fee, and after payment 12 the site and its files are yours, on a domain in your name from day one.
 
-- Pay for a flat build. One contractor-site shop sells a $2,499 site with five pages. Want one page for stamped patios and another for driveways? Each extra page is $199, and writing the words is another $349.
-
-- Sign the lease. The same $599 leaving your account every month for two years, slow season included. One agency that builds only for home-services contractors charges $599 a month for 24 months, $14,376 in total. Its page says the site is yours after 12 payments. The bill still runs for 24.
-So bid it like a slab: ask for the three-year number. What do you pay in month one, in month 36, and who owns it in between? A designer who can’t name the month you stop paying is renting you a site, not selling you one.
-
-Your slab stays put when the payments stop. A rented website can vanish 15 days after one declined card.
-
-Website Designer Near Me Now starts at $149 a month with no setup fee. Twelve payments, then the site is yours. Keeping it online after that is $49 a month, or we hand you the files. Every month after the twelfth, you’re paying to keep a site you own online, not renting one.
+Every lease you’ve ever signed told you what you’d own at the end, so make every website designer tell you too.
 
 ## Is the cheapest website builder really the cheapest?
 
 Only if your nights are worth nothing. The builder’s price is printed big on the button. The hours are printed nowhere.
 
-You’re a concrete contractor, not a web designer, and hitting publish is where the chores start. You’re on hold with your domain company, gray dust still in the creases of your knuckles, reading record names off a help page. Squarespace’s instructions (https://support.squarespace.com/hc/en-us/articles/205812378-Connecting-a-third-party-domain-to-your-Squarespace-site) for a domain bought elsewhere have you add four A records and two CNAME records, and if one CNAME is entered wrong, the domain unlinks from your site after 15 days. Then the stamped-patio photos straight off your phone make the page crawl. Google’s standard (https://web.dev/articles/lcp) is that the biggest image or block of text shows up in 2.5 seconds or less. Your customer is on one bar of signal, watching a blank screen.
+You run a bakery, a salon or a moving company, not a web design studio, and hitting publish is where the chores start. You’re on hold with your domain company, the hold music looping in one ear, reading record names off a help page. Squarespace’s instructions (https://support.squarespace.com/hc/en-us/articles/205812378-Connecting-a-third-party-domain-to-your-Squarespace-site) for a domain bought elsewhere have you add four A records and two CNAME records, and if one CNAME is entered wrong, the domain unlinks from your site after 15 days. Then the photos straight off your phone, the cakes, the cuts, the finished jobs, make the page crawl. Google’s standard (https://web.dev/articles/lcp) is that the biggest image or block of text shows up in 2.5 seconds or less. Your customer is on one bar of signal, watching a blank screen.
 
-Every hour of that is an hour not bidding, setting forms or home. That’s the part we take. We do the complicated for you: your site runs on Cloudflare’s network, we handle the settings that make it work, and we crop your photos to fit. The laptop stays shut, and the kitchen table goes back to tomorrow’s bids.
+Every hour of that is an hour not with a customer, not on the next order, not home. That’s the part we take. We do the complicated for you: your site runs on Cloudflare’s network, we handle the settings that make it work, and we crop your photos to fit. The laptop stays shut, and the kitchen table goes back to being a kitchen table.
 
-See your concrete site before you pay a dollar. Type your company name on the concrete design and it shows up on your phone in about two seconds. No call, no budget question. Put your name on the concrete design (https://websitedesignernearmenow.com/?t=concrete#make)
+See your site before you pay a dollar. Type your business name on a design close to what you do, and it shows up on your phone in about two seconds. No call, no budget question. Put your name on a design (https://websitedesignernearmenow.com/#make)
 If you own the business, you should end up owning the site. Twelve payments, then it’s yours. Plans start at $149 a month with no setup fee, and the domain is registered in your name from the first day. See the whole price up front (https://websitedesignernearmenow.com/#pricing)
 
-Sign up, then answer our welcome email with your logo, your two main brand colors and the phone photos you already pull up when a homeowner asks what a broom finish looks like: the driveways, the patios, the truck. We change everything that’s yours, from the services and the towns you pour in to your prices, or we take the prices off if you’d rather bid every job on site. It’s live in about a week of getting all of it.
+Sign up, then answer our welcome email with your logo, your two main brand colors and the phone photos you already show people who ask what you do: the plates, the cuts, the finished rooms, the truck with the ramp down. We change everything that’s yours, from your services and the towns you serve to your prices, or we take the prices off if you’d rather quote every customer yourself. It’s live in about a week of getting all of it.
 
 ## So what is a fair price to pay for a website designer?
 
-One you can see in full before you sign, for a site you own when the payments end. Write it on the back of a bid sheet if you have to, gray thumbprint and all, or copy this and text it to every designer who quotes you:
+One you can see in full before you sign, for a site you own when the payments end. Write it on the back of a receipt if you have to, or copy this and text it to every designer who quotes you:
 
 “Before I sign: 1. What’s my total over three years, build and monthly? 2. Whose name is the domain registered in? 3. What does a change cost after launch? 4. What happens to the site the month I stop paying?”
 
-Any answer that starts with “it depends” is the bid with no base prep in it. It looks cheaper on paper and cracks the first winter. “Gone in 15 days” is an answer. So is “we hand you the files.”
+Send those four to us too. Here’s what comes back. 1. Say you pick the plan that starts at $149, with no setup fee: 12 payments of $149 is $1,788, and the site is yours. Keep it online with us through month 36 for $49 a month, another $1,176, or take the files and pay us nothing more. That’s $2,964 for three years on that plan, plus the domain you pay for in your own name. 2. Yours, from the first day. 3. Up to 30 minutes of small edits a month for the first 12 months, then $60 per half hour. 4. Leave early and you pay what’s left of the 12; once they’re paid, the site is yours and we hand you the files if you’re moving on.
+
+Any answer that starts with “it depends” is a lease with the last page torn out. It looks cheaper right up until the term ends and you find out what you own. “Gone in 15 days” is an answer. So is “we hand you the files.”
 
 What it costs
 From the sellers’ own pages: $29-$39 a month to build it yourself, $15-$30 an hour typical for web designers on Upwork and $45-$75+ for full custom design, $2,499 for a flat five-page build, and $14,376 for one agency’s 24-month lease. Who does the work, how many pages you need and whether the payments ever end move it most.
 
-That neighbor in her slippers will never know what you paid. She’ll only know whether your name pulled up a company still pouring concrete.
+Your customers will never know what you paid for the site. They’ll only know whether your name pulled up a business that looks open.
 
 People are asking
 
 ### What makes a good website design?
-Simple and familiar. In Google’s study (https://research.google/blog/users-love-simple-and-familiar-designs-why-websites-need-to-make-a-great-first-impression/), people built a gut feeling about a site in less than 50 milliseconds, and strongly preferred designs that looked both simple and familiar. For a concrete company that means a real photo of a slab you poured, the towns you work and your phone number big enough to press with a gloved thumb.
+Simple and familiar. In Google’s study (https://research.google/blog/users-love-simple-and-familiar-designs-why-websites-need-to-make-a-great-first-impression/), people built a gut feeling about a site in less than 50 milliseconds, and strongly preferred designs that looked both simple and familiar. For any business that means a real photo of your own work, the towns you serve and a phone number big enough to press with one thumb.
 
 ## Frequently asked questions
 
@@ -92,7 +89,7 @@ The one that shows you the whole price before any call, registers the domain in 
 It’s a designer’s rule of thumb: a stranger should know who you are, what you do and how to call you in about three seconds. Google’s speed bar sits right next to it: the largest image or text block on screen should show in 2.5 seconds or less.
 
 ### What should a web designer’s quote include?
-The build price, the monthly price after launch, the rate for changes, whose name the domain is in, and what happens when you stop paying. You’d never hand a homeowner a slab bid without the base prep on it.
+The build price, the monthly price after launch, the rate for changes, whose name the domain is in, and what happens when you stop paying. It’s the same list you’d want on any lease before you put your name on it.
 
 ---
 
@@ -156,53 +153,113 @@ Putting a stock photo of somebody else’s crew where your own work belongs. A h
 
 ---
 
-# Is It Cheaper to Build or Buy a Website? Count Your Sundays
+# What HVAC Websites Cost, and What You Own When You Stop Paying
+URL: https://websitedesignernearmenow.com/blog/how-much-does-an-hvac-website-cost/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-19  |  Updated: 2026-12-19
+
+Q: How much do websites cost for HVAC business?
+A: Depends how you pay. Squarespace’s pricing page lists Core, its plan for service businesses, at $29 to $39 a month, and you do the building. The Bureau of Labor Statistics puts web developers’ median pay at $47.85 an hour. Ours starts at $149 a month with no setup fee, and after 12 payments the site is yours.
+
+“Website expired.” Two words on a homeowner’s phone in July, her AC dead since noon, right after she typed your name off the side of your truck.
+Squarespace’s help center says that’s what people see when a site’s plan is canceled. Sweat at her collar, the hallway thermostat creeping up, she backs out and calls the next shop. Your phone never rings, so you never find out.
+The price to start is always printed big. What you still own the day you stop paying is buried in the fine print. That’s the rent-forever game, and it was built for the seller, not for you.
+
+## How much do people charge for a company website?
+Most charge one of three ways: rent by the month, a bill by the hour, or a lease. Each one hides a different cost.
+Rent. After dark, the last no-cool call finished, you’re at the kitchen table dragging boxes around a builder screen with a thumb still black from a capacitor swap. That’s rent: you build it and pay for the software. Squarespace’s pricing page (https://www.squarespace.com/pricing) lists Core, the plan it aims at service businesses, at $29 to $39 a month. Then read its help page on leaving (https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content). The export file can only be in a WordPress format, and the list of what doesn’t export includes your style settings and custom CSS. You keep your words and your pictures. The look you paid for every month stays behind. And the Bureau of Labor Statistics (https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm) says HVAC techs may be on call for emergencies and work overtime or irregular schedules during peak heating and cooling seasons, so the weeks your website matters most are the weeks you have no evenings left to build one.
+By the hour. An hour on your belly in a crawlspace, flashlight in your teeth, pays $29.33 at the BLS median for HVAC techs. The BLS puts web developers and digital designers (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) at $47.85. That’s what they earn, not what a shop bills, so get the total hours in writing before the first one starts.
+The lease. Plenty of web shops won’t show a price until you’re on a video call sharing your budget. Then comes a 24-month lease where they hold the site and the domain. It lands as a PDF you scroll with a greasy thumb between calls: a monthly number, two years of it, and their name where yours should be. If they need your budget to name a price, the price is your budget. And whoever holds the domain gets its warnings: ICANN’s rules (https://www.icann.org/resources/pages/errp-2013-02-28-en) send the expiration notices to the registered name holder, about a month and again about a week before it expires.
+Ask every web seller one question before you say a number: if I stop paying in month 14, what do I walk away with?
+
+## What is a fair price to pay for a website?
+A fair price is one you can read before anybody asks your budget, one that ends, and one that leaves the domain in your name.
+You already run it that way. A homeowner leans on your tailgate in a hot driveway, clipboard in her hand, and signs a maintenance agreement where every line is filled in before the pen touches paper. Hold a web seller to the same three lines, in writing, before you say a number: the total to own it, the payment it ends on, and the monthly cost after that.
+Here are ours, laid out like a data plate. Total to own it: 12 payments, starting at $149 a month, with no setup fee. It ends on payment 12; leave early and you pay what’s left of the 12. After that, $49 a month to keep it online with us, or we hand you the files. The domain is registered in your name from the first day, and when you leave, it leaves with you.
+Then cross off any line item that promises a higher spot in Google’s local results. Google’s own help page (https://support.google.com/business/answer/7091?hl=en) says there’s no way to request or pay for a better local ranking. It ranks local results mainly on relevance, distance and how well known a business is, and it says that last part comes partly from how many other websites point to yours and how many reviews you have. You earn the reviews on the job.
+See your shop on a finished design before anybody asks what you can spend. Type your business name and it shows up on a design made for heating and cooling shops in about two seconds, on your own phone. Try it with your shop’s name (https://websitedesignernearmenow.com/?t=hvac#make)
+If you run the trucks, the domain should carry your name. Twelve payments and the site is yours, and the domain is yours from the first day. See every price up front (https://websitedesignernearmenow.com/#pricing)
+Like what you see? Sign up, then reply to our welcome email with your logo, your two main brand colors, your prices if you post them, and five to ten photos from your phone: the work, the truck, you. We change everything that’s yours, your name, your phone, the towns you work, your services and your prices, or we take the prices off. The new site is live in about a week of getting it all.
+
+## How to build an HVAC website that works in July and January
+Put three things above everything else: your phone number big enough to press with a sweaty thumb, the towns you cover, and the season you’re in.
+A homeowner standing in a hot hallway in July is hunting for “AC out?” The same homeowner under two blankets in January wants “No heat?” Your top line should change when she does. With us that swap is a small edit, and your first 12 months include up to 30 minutes of small edits a month: text, your phone number, your hours, photo swaps. After that, edits are $60 per half hour, only when you ask.
+People are asking
+
+### What is the best website design for HVAC companies?
+The one a homeowner can work one-handed while the house heats up: built for the phone first, your number big at the top of every screen, one press to call, nothing to pinch or zoom. Every design of ours is checked at phone width before it ships. Then your own photos: a phone photo of a job you actually did beats a stock picture of somebody else’s crew.
+Then show what lets a stranger trust you in her hallway. The BLS notes that the EPA requires nearly all HVAC technicians to be certified in proper refrigerant handling, and that some states and localities require a license too. If you hold them, say so up top.
+Keeping it running
+
+### How much money is needed to run a website?
+Running one means paying for three things: where it lives, the domain, and whoever changes it. On Squarespace, Core runs $29 to $39 a month, before your own hours. With us: from $149 a month for the first 12 payments, no setup fee, then $49 a month to keep it online and $60 per half hour for edits when you ask. What moves the number most is whether the payments ever end.
+
+## Frequently asked questions
+
+### How much does it cost to get someone to set up a website?
+Here, nothing up front. Instead of a setup fee, we spread the build across your first 12 payments, starting at $149 a month. Wherever you shop, get the setup number in writing before you share a budget: a number you say out loud first has a way of becoming the quote.
+
+### How much does it cost to get a website designer?
+Ask for one number: the total, in writing, including what happens when the payments end. A quote that only shows up after a budget call was built around your answer. Ours is public: from $149 a month, no setup fee, 12 payments, then the site is yours.
+
+### How much should it cost to update a website?
+For an HVAC shop, the updates that matter are small and seasonal: the top line, your hours, a fresh photo. Ours are included for the first 12 months, up to 30 minutes of small edits a month. After that, edits are $60 per half hour, only when you ask, so the July and January swaps stay a small bill.
+
+### How often should a website be redesigned?
+Whenever it stops looking like your business does today. Tastes move fast, and a site that looks stuck makes the business look stuck, however good the work is. An old copyright line and a dead Facebook icon read as closed to a homeowner with no heat, and she calls the next name.
+
+### Should an HVAC website list prices?
+Your call; either works with us. If a posted diagnostic price saves you calls from people who only wanted a number, post it and it goes in. If you’d rather talk first, skip it and the price blocks come out of the design. Don’t offer a service the design shows? We take it out.
+
+---
+
+# Count Your Sundays: Is It Cheaper to Build or Buy a Website?
 URL: https://websitedesignernearmenow.com/blog/is-it-cheaper-to-build-or-buy-a-website/
 Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-18  |  Updated: 2026-12-18
+Published: 2026-12-18  |  Updated: 2026-12-19
 
 Q: Is it cheaper to build or buy a website?
-A: In cash, building it yourself is cheaper: Squarespace’s pricing page lists its Basic plan at $19 to $25 a month. In hours, usually not. The Bureau of Labor Statistics puts plumbers’ median pay at $30.67 an hour and says most work nights and weekends. Price the Sundays a builder takes, and buying often wins.
+A: In cash, building it yourself is cheaper: Squarespace’s pricing page lists its Basic plan at $19 to $25 a month. In hours, usually not. The Bureau of Labor Statistics puts the median pay of web developers and digital designers at $47.85 an hour, and a builder hands you that job, unpaid. Price your Sundays, and buying often wins.
 
 How many Sundays has this website eaten? It’s eleven at night, the third Sunday in a row, and the laptop is the only light left on in the house. You drag the photo box left. It snaps back right. The coffee by the trackpad went cold somewhere in the font menu.
-Tomorrow’s first job starts at seven: a water heater in a basement that smells like wet cardboard before you reach the bottom step. You should be asleep. Instead you’re typing “Licensed and insured” into a text box for the third time, because the first two vanished when you hit Save.
+Monday doesn’t care how late you were up. The first client is in the chair at opening, or the oven has to be hot before the sky gets light, or the van has to be loaded by the time the help shows up. You should be asleep. Instead you’re typing your business hours into a text box for the third time, because the first two vanished when you hit Save.
 The do-it-yourself builder sold this as the cheap way. Its plan price was printed big. The hours weren’t printed anywhere.
 
 ## Is it worth paying someone to build a website?
-For most plumbers, yes, because a builder’s real price is the part its pricing page leaves off: the hours.
-The Bureau of Labor Statistics (https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm) puts the median pay for plumbers at $30.67 an hour and says most plumbers work full time, including nights and weekends, and are often on call for emergencies. The “spare” Sunday a builder counts on already belongs to the phone lighting up the nightstand at two in the morning.
-So price those Sundays. Tonight, write the hours on the back of a job ticket. Say it’s five a Sunday for three Sundays: 15 hours at $30.67 is $460.05, more than a full year of Squarespace’s Basic plan even at the higher of its two listed prices, $25 a month.
-And the plan is rent. Squarespace’s help center (https://support.squarespace.com/hc/en-us/articles/207849197-My-site-is-past-due) says that if a renewal charge still fails 15 days after it’s due, the site is marked expired and is no longer visible to visitors and search engines. Cancel, and visitors see a “Website expired” message. That visitor is somebody in wet socks, standing in an inch of water, typing your name.
-Lane Forman learned it the slow way. His first website took a whole day by hand, it still didn’t work right, and he hired a pro to make it work and look good. Website Designer Near Me Now, in Maryland Heights, Missouri, is that pro now. Questions first? Call Lane at (636) 243-1021.
+For most owners, yes, because a builder’s real price is the part its pricing page leaves off: the hours, and whose hours they are.
+A builder doesn’t make the web design work go away. It hands it to you. The people who do that work for a living earn a median $47.85 an hour, per the Bureau of Labor Statistics (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) figures for web developers and digital designers. On the builder, you’re doing their job, slower, for nothing, on the one night of the week that was supposed to be yours.
+So price those Sundays. Tonight, write the hours on the back of a receipt. Say it’s five a Sunday for three Sundays: 15 hours of web work at $47.85 is $717.75, more than two full years of Squarespace’s Basic plan even at the higher of its two listed prices, $25 a month. The builder didn’t make your website cheap. It made you the web designer, unpaid.
+And the plan is rent. Squarespace’s help center (https://support.squarespace.com/hc/en-us/articles/207849197-My-site-is-past-due) says that if a renewal charge still fails 15 days after it’s due, the site is marked expired and is no longer visible to visitors and search engines. Cancel, and visitors see a “Website expired” message. That visitor is a customer standing in her kitchen with your card in her hand, typing your name.
+Buying doesn’t have to mean renting forever, either. Ours starts at $149 a month with no setup fee, and after 12 payments the site is yours, on a domain registered in your name.
+Lane Forman learned it the slow way. His first website took a whole day by hand, it still didn’t work right, and he hired a pro to make it work and look good. Website Designer Near Me Now, in Maryland Heights, Missouri, is that pro now, for any kind of business. Questions first? Call Lane at (636) 243-1021.
 Nobody sends you an invoice for a Sunday, which is exactly why the builder looks cheap.
 
 ## Can ChatGPT build me a website?
-Yes, on a paid plan, but it won’t register your domain. OpenAI’s help center (https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) says ChatGPT Sites can create, preview, publish and share websites on ChatGPT Plus and Pro accounts and on Business and Enterprise workspaces, and that Sites does not register a domain for you: you must already own one and be able to change its DNS records. So it’s midnight again, and you’re copying DNS records into a settings screen like a parts diagram printed in a language you never took. The tool got faster. Your Sunday didn’t get any longer.
+Yes, on a paid plan, but it won’t register your domain. OpenAI’s help center (https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) says ChatGPT Sites can create, preview, publish and share websites on ChatGPT Plus and Pro accounts and on Business and Enterprise workspaces, and that Sites does not register a domain for you: you must already own one and be able to change its DNS records. So it’s midnight again, and you’re copying DNS records into a settings screen like flat-pack furniture instructions printed in a language you never took. The tool got faster. Your Sunday didn’t get any longer.
 
 ## How much does hiring a website designer cost?
-The people who do the work earn a median $47.85 an hour, per BLS figures for web developers and digital designers (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm), but that’s their pay, not your price. The price is where it gets slippery.
+The median $47.85 an hour that the Bureau of Labor Statistics lists for web developers and digital designers is their pay, not your price. The price is where it gets slippery.
 Plenty of web shops won’t show you a number until you’re on a video call sharing your budget. Then comes a 24-month lease where they hold the site and the domain. You know the moment: the little green camera light, the friendly rep leaning in, “So what kind of budget are we working with?” and the knot under your ribs, because whatever you say just became the number.
-You’d never quote a repipe that way. Before anybody books that call, ask four questions from the driveway:
+You’d never price your own work that way. Before anybody books that call, ask four questions by text:
 
 - What’s the whole price, in writing?
 - Whose name is the domain registered in?
 - What happens to the site the day I stop paying?
 - Can I see it with my name on it before I pay?Our answers, so you can hold us to them. The whole price is on the page, starting at $149 a month with no setup fee. The domain is registered in your name from the first day. Leave early and you pay what’s left of the 12 payments; once they’re paid, the site is yours. And yes, you see it first.
-See your shop on a finished plumbing design before you pay a cent. Type your business name and it shows up in about two seconds, and nobody asks about your budget. Try your competitor’s name too. We can’t see what you type. Put your name on the plumbing design (https://websitedesignernearmenow.com/?t=plumbing#make)
-If you run the truck, you should own the website. Twelve payments, then it’s yours, and the domain stays in your name the whole way. See the whole price up front (https://websitedesignernearmenow.com/#pricing)
-And the next part doesn’t cost you a Sunday either. Sign up, then reply to our welcome email with your logo, your two brand colors, a few photos of your truck and your work, and your prices if you post them. We change the colors, the photos, your services, your towns and your prices, or take the prices off the page. Your new site is live in about a week of getting it all.
+See your business on a finished design before you pay a cent. Type your business name and it shows up in about two seconds, and nobody asks about your budget. Try your competitor’s name too. We can’t see what you type. Put your name on a design (https://websitedesignernearmenow.com/#make)
+If you run the place, you should own the website, files and all. Twelve payments, then it’s yours, and the domain stays in your name the whole way. See the whole price up front (https://websitedesignernearmenow.com/#pricing)
+And the next part doesn’t cost you a Sunday either. Sign up, then reply to our welcome email with your logo, your two brand colors, a few photos of your work, your place and you, and your prices if you post them. We change the colors, the photos, your services, your towns and your prices, or take the prices off the page. Your new site is live in about a week of getting it all.
 
 ## When building it yourself is the right call
-If you like this kind of work, your Sundays really are spare, and one page with your number on it is all you need, build it. Register the domain in your own name first, so whatever you build stays yours. Then count the hours honestly, the way you’d count them on a job ticket.
-
-And count past the last Sunday, because a finished site still isn’t online. You’re a plumber, not a web designer, and this is the part the builder’s ads never show. Where will the site live, and who pays for that? Which DNS records go in which box, and how do you know they’re the right ones before your email stops arriving? Do you need a CDN, and what is one? And those full-size photos straight off your phone: will they leave a customer on one bar of signal staring at a blank screen? Google’s standard for a good page is that its largest image or block of text shows up in 2.5 seconds or less (https://web.dev/articles/lcp). Every one of those questions is another night with the laptop. With us, none of them are yours: your site runs on Cloudflare’s network, and we handle the settings that make it work.
+If you like this kind of work, your Sundays really are spare, and one page with your number on it is all you need, build it. Register the domain in your own name first, so whatever you build stays yours. Then count the hours honestly, the way you’d count them on a customer’s bill.
+And count past the last Sunday, because a finished site still isn’t online. You run a business, not a web design studio, and this is the part the builder’s ads never show. Where will the site live, and who pays for that? Which DNS records go in which box, and how do you know they’re the right ones before your email stops arriving? On Squarespace, by its own setup guide (https://support.squarespace.com/hc/en-us/articles/205812378-Connecting-a-third-party-domain-to-your-Squarespace-site), one CNAME record entered wrong and the domain unlinks from your site after 15 days. Do you need a CDN, and what is one? And those full-size photos straight off your phone: will they leave a customer on one bar of signal staring at a blank screen? Google’s standard for a good page is that its largest image or block of text shows up in 2.5 seconds or less (https://web.dev/articles/lcp). Every one of those questions is another night with the laptop. With us, none of them are yours: your site runs on Cloudflare’s network, and we handle the settings that make it work.
 Three price tags
 
 ### How much should a website designer cost?
 Do it yourself: Squarespace’s pricing page lists its Basic plan at $19 to $25 a month, plus every Sunday you put in. Hire by the hour: you’re paying for people whose median pay is $47.85 an hour. Ours: from $149 a month for 12 payments, no setup fee, then it’s yours. What moves the number most is whether you’re paying for hours, for rent or for something you end up owning.
 
 ## What owning it looks like after the 12 payments
-The first 12 months include up to 30 minutes of small edits a month. After the 12, keep it online with us for $49 a month, with edits at $60 per half hour when you ask. Moving on? We hand you the files and your domain goes with you. Every plan includes forwarding, so mail sent to info@yourbusiness.com lands in the inbox you already check between jobs.
+The first 12 months include up to 30 minutes of small edits a month. After the 12, keep it online with us for $49 a month, with edits at $60 per half hour when you ask. Moving on? We hand you the files and your domain goes with you. Every plan includes forwarding, so mail sent to info@yourbusiness.com lands in the inbox you already check between customers.
 People are asking
 
 ### Is AI replacing web designer?
@@ -217,13 +274,82 @@ Ask for the setup fee by name before anything else, because a fee buried in the 
 No plan price answers that on its own. Before you pick a builder, add the two numbers its pricing page never prints: the hours you’ll spend building the site, and what happens to it the month you stop paying. The cheapest plan with three Sundays attached is rarely the cheapest website you can own.
 
 ### How do I set up a website for my small business?
-Start with the domain, registered in your own name. Put your phone number big at the top of every screen. List the towns you work and the jobs you do, with photos of real jobs, not somebody else’s crew. Then decide who builds it: you, on Sundays, or someone who shows you the finished design with your name on it first.
+Start with the domain, registered in your own name. Put your phone number big at the top of every screen. Say what you do or sell and the towns you serve, with photos of your real work, not a stock picture of somebody else’s. Then decide who builds it: you, on Sundays, or someone who shows you the finished design with your name on it first.
 
 ### Can ChatGPT create a business website?
 It can build and publish one on paid plans, according to OpenAI’s help center. A business site needs more than pages, though: a domain in your name, your Google profile pointed at it, and somebody to keep it current. ChatGPT Sites doesn’t register domains, so those jobs stay on your list, usually on a Sunday.
 
 ### How fast can a website be live if I buy one?
-Ours goes live in about a week of getting your logo, photos, two main brand colors and prices. You see the real site on a private preview first: on your phone, in the truck, between jobs. Nothing goes live until you say so, and if you send everything the same day, nothing waits on you.
+Ours goes live in about a week of getting your logo, photos, two main brand colors and prices. You see the real site on a private preview first, on your phone, between customers. Nothing goes live until you say so, and if you send everything the same day, nothing waits on you.
+
+---
+
+# Paying $25 a Month for a Website You’ll Never Own?
+URL: https://websitedesignernearmenow.com/blog/how-much-does-a-small-business-website-cost-per-month/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-18  |  Updated: 2026-12-19
+
+Q: How much does a small business website cost per month?
+A: Squarespace’s two lower plans run $19-$39 a month, per its pricing page as we write this, and you do the building yourself. Done for you costs more: Website Designer Near Me Now starts at $149 a month with no setup fee, and after 12 payments the site is yours.
+
+Paid off: the oven, the chair, the van, the register. The website? Still billing.
+
+$25. It sits on the card statement you’re scrolling in the car outside your own shop after close, between the gas station and the supply run, the flour or the shampoo or the packing tape, small enough that your thumb slides right past it. The heater is still ticking, the coffee in the cup holder went cold an hour ago, and $25 doesn’t feel like anything. Monthly prices are built to feel that way.
+That $25 is the top price Squarespace lists for its Basic plan on its pricing page (https://www.squarespace.com/pricing) as we write this: $19 or $25 a month, with a discount if you pay for the year. Keep paying and it keeps charging. Stop, and its own help page (https://support.squarespace.com/hc/en-us/articles/207849197-My-site-is-past-due) says what happens: if the charge still fails 15 days after the renewal date, your site “will no longer be visible to visitors and search engines.”
+That isn’t one company being cruel. That’s renting, and renting was built for the seller, not for you: the payments have no finish line, and the day they stop, you walk away with nothing. The builder you pay forever, the agency lease that keeps your domain in its name, the web guy who built it and then quit answering your texts: they all lead with the monthly number. None of them leads with the other one. What’s yours when the payments stop?
+
+## Do I have to pay a monthly fee to have a website?
+Yes. Somebody pays, every month or every year, because a site needs a domain that renews and a server that keeps it running. The choice you actually get is whether those payments ever stop buying you something.
+You’ve met the renewal email. It lands while you’re flipping the sign to Open or loading the van, and the number is bigger than you remember. Sometimes that’s a first-year deal running out. Squarespace includes a year of domain registration with its yearly plans, and its fine print says those domains “will renew at our standard rate, plus applicable taxes, after the first year.” It’s printed right there. It just isn’t the number on the big button.
+So before you sign anything, ask for three numbers in writing: the total for a year, the price after year one, and what you keep the day you stop paying.
+Per month is only half a price; the other half is how many months, and what’s yours when they end.
+
+## How much would it cost to own a website?
+With us, it’s 12 payments, starting at $149 a month with no setup fee, and then the site is yours. Yes, that’s a commitment. But you know the most you’ll ever owe on day one, and every payment buys part of something you keep. Leave early and you pay what’s left of the 12, never more: paid 3, you pay the other 9. That’s the opposite of renting.
+You already know this from cars. A lease feels lighter every month. Then the term ends, you hand back the keys to a car that still smells like your coffee, and you start over with nothing. A car you paid off is different. Dented, loud, yours. The month the last payment clears, that money stays in your pocket.
+Month 13 is where the deals split:
+
+- Rented from a builder: month 13 is another bill, and a failed renewal charge starts that 15-day clock.
+- Leased from an agency: month 13 can be month 13 of 24, on a site and a domain they hold.
+- Paid off with us: month 13 is the first month there’s nothing left to pay on it. The files are yours, the domain is in your name, and you choose: $49 a month if you want us to keep it online, or we hand you the files and you take it anywhere you like. The $49 is optional.Owning doesn’t mean it never costs a dime again. A site still has to live on a server somewhere. It means the thing on that server belongs to you, and the domain was registered in your name from the first day.
+Lane Forman built his first website in 1995. It took him a whole day, by hand, and it still didn’t work right, so he hired a pro. Now we’re the pros you hire, a web shop in Maryland Heights, Missouri, and we built the deal to end. Got a question? Call Lane at (636) 243-1021.
+Look at it before anybody asks you for a dollar. Type your business name, pick the design closest to what you do, and see it in about two seconds, on the phone in your hand. Put your name on a design (https://websitedesignernearmenow.com/#make)
+If you own the business, you should own the website, too. The whole price is right there, up front, and nobody asks for your budget first. See the whole price (https://websitedesignernearmenow.com/#pricing)
+Your name on the design is only the first two seconds. Sign up, then reply to our welcome email with your logo, two main brand colors, your prices and the photos still sitting in your camera roll: the cake before the first cut, the fade you’re proudest of, the kitchen you just finished. We change everything that’s yours: the colors, the photos, the towns you work, your services, and your prices, or we leave the prices off if you’d rather not post them. Your new site is live in about a week of getting all of it.
+
+## Who owns it when the payments stop?
+Whoever’s name is on the domain, and whoever holds the files. Ask about both before you sign, or tonight, about the site you already have.
+Start with the domain. Not “we take care of that.” A name. That address is printed on your business cards, your menus or flyers, the side of the van, the sign in your window. If it’s registered to someone else, they hold the address your whole business points to.
+Then ask what happens to the site the day you stop paying, and get the answer in writing before you ever need it.
+Last, do the math nobody does for you. Pull last year’s card statements, find every line with your web company’s name on it, and add them up. Now multiply by the years you plan to stay in business. That’s the real price of renting, and it’s usually a number you’ve never said out loud.
+What it costs
+Build it yourself on Squarespace and its plans run $19-$139 a month; the Core plan it aims at service businesses is $29 or $39 a month, with a discount for paying by the year. Have it built for you and you’re paying for someone’s hours: our plans start at $149 a month for 12 payments, then $49 a month only if you keep it online with us. What moves the price: who does the work, yearly or monthly billing, and whether the payments ever end.
+
+## How much should it cost to update a website?
+A small update, like a new phone number, holiday hours or a photo of the best thing you made this week, should take minutes. On our plans, the first 12 months include up to 30 minutes of small edits a month, and after that edits are $60 per half hour, only when you ask for one.
+The real cost of an update is usually the wait. You text the guy who built your site. Delivered. Then nothing for a week, while your old number sits at the top of the page and rings a phone you don’t carry anymore. Changing your own phone number shouldn’t take a manhunt.
+So when you price a website, price the edits too: who makes the change, how fast, and what it costs.
+People are asking
+
+### How much does it cost to develop a website for a small business?
+It depends on whose hours build it. Do it yourself and the cash cost is the builder plan, but you pay the rest in nights at the kitchen table. Hire it out and you’re buying a professional’s time: the median web developer earned $92,650 a year, per the Bureau of Labor Statistics (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm). That’s the worker’s pay, not the shop’s bill.
+
+## Frequently asked questions
+
+### What is a fair price to pay for a website?
+A fair price is one you can see whole before you sign: the monthly number, how many months, the price after year one, and what you own at the end. If a company won’t show you the total until you’ve shared your budget on a video call, that tells you something about the rest of the deal.
+
+### Is paying for a website a tax write-off?
+Ask your tax preparer about your own return. Here’s the test the IRS gives in its small-business tax guide, Publication 334 (https://www.irs.gov/publications/p334): to be deductible, a business expense must be “both ordinary and necessary.” The same guide lists advertising among the other expenses you may be able to deduct.
+
+### What is the cheapest business website builder?
+The lowest sticker isn’t always the cheapest to live with. Compare the yearly total, what the domain renews at after the first year, and the evenings you’ll spend building it yourself after a full day on your feet. Then ask the question that settles it: what do you keep if you leave?
+
+### How much does a 100 page website cost?
+Nobody can price that honestly without seeing the pages, and most small businesses never need a hundred. A site earns its keep with a few: what you do, the towns you serve, photos of your real work, and a phone number that dials with one touch. Really need a hundred? That’s a custom build. Get the whole price in writing. We build those too.
+
+### Do I have to pay thousands up front for a website?
+No. Builders charge by the month, and so do we. Website Designer Near Me Now has no setup fee, plans start at $149 a month, and after 12 payments the site is yours. You see your own business name on a real design before you pay anything, so there’s no guessing what you’re buying.
 
 ---
 
@@ -310,72 +436,3 @@ Their time is the expensive part. The Bureau of Labor Statistics (https://www.bl
 
 ### Can I see my website before I pay for it?
 At most web shops, no: you won’t see a price until you’re on a video call sharing your budget. Website Designer Near Me Now flips that. Type your business name and see it on a real design in about two seconds, then approve the finished site on a private page before anything goes live.
-
----
-
-# Paying Every Month for a Website You’ll Never Own? What It Should Cost
-URL: https://websitedesignernearmenow.com/blog/how-much-does-a-small-business-website-cost-per-month/
-Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-18  |  Updated: 2026-12-18
-
-Q: How much does a small business website cost per month?
-A: Squarespace’s two lower plans run $19-$39 a month, per its pricing page as we write this, and you do the building yourself. Done for you costs more: Website Designer Near Me Now starts at $149 a month with no setup fee, and after 12 payments the site is yours.
-
-$25. It sits on the card statement between the gas station and the shingle order, small enough that your thumb scrolls right past it. The truck heater is still ticking, the coffee in the cup holder went cold an hour ago, and $25 doesn’t feel like anything. Monthly prices are built to feel that way.
-That’s the top price Squarespace lists for its Basic plan on its pricing page (https://www.squarespace.com/pricing) as we write this: $19 or $25 a month, with a discount if you pay for the year. Keep paying and it keeps charging. Stop, and its own help page (https://support.squarespace.com/hc/en-us/articles/207849197-My-site-is-past-due) says what happens: if the charge still fails 15 days after the renewal date, your site “will no longer be visible to visitors and search engines.”
-That isn’t one company being cruel. That’s renting. The builder you pay forever, the agency lease that keeps your domain in its name, the web guy who built it and then quit answering your texts: they all lead with the monthly number. None of them leads with the other one. What’s yours when the payments stop?
-
-## Do I have to pay a monthly fee to have a website?
-Yes. Somebody pays, every month or every year, because a site needs a domain that renews and a server that keeps it running. The choice you actually get is whether those payments ever stop buying you something.
-You’ve met the renewal email. It lands while the truck’s warming up, and the number is bigger than you remember. Sometimes that’s a first-year deal running out. Squarespace includes a year of domain registration with its yearly plans, and its fine print says those domains “will renew at our standard rate, plus applicable taxes, after the first year.” It’s printed right there. It just isn’t the number on the big button.
-So before you sign anything, ask for three numbers in writing: the total for a year, the price after year one, and what you keep the day you stop paying.
-Per month is only half a price; the other half is how many months, and what’s yours when they end.
-
-## How much would it cost to own a website?
-With us, it’s 12 payments, starting at $149 a month with no setup fee, and then the site is yours. Yes, that’s a commitment. But you know the most you’ll ever owe on day one, and every payment buys part of something you keep. Leave early and you pay what’s left of the 12, never more: paid 3, you pay the other 9. That’s the opposite of renting.
-You already know this from trucks. A lease feels lighter every month. Then the term ends, you hand back the keys to a cab that still smells like your coffee, and you start over with nothing. A truck you paid off is different. Dented, loud, yours. The month the last payment clears, that money stays in your pocket.
-Month 13 is where the deals split:
-
-- Rented from a builder: month 13 is another bill, and a failed renewal charge starts that 15-day clock.
-- Leased from an agency: month 13 can be month 13 of 24, on a site and a domain they hold.
-- Paid off with us: month 13 is the first month there’s nothing left to pay on it. The files are yours, the domain is in your name, and you choose: $49 a month if you want us to keep it online, or we hand you the files and you take it anywhere you like. The $49 is optional.Owning doesn’t mean it never costs a dime again. A site still has to live on a server somewhere. It means the thing on that server belongs to you, and the domain was registered in your name from the first day.
-Lane Forman built his first website in 1995. It took him a whole day, by hand, and it still didn’t work right, so he hired a pro. Now we’re the pros you hire, a web shop in Maryland Heights, Missouri, and we built the deal to end. Got a question? Call Lane at (636) 243-1021.
-Look at it before anybody asks you for a dollar. Type your company’s name and see it on the roofing design, built for a made-up Florissant crew, in about two seconds, on the phone in your hand. Put your name on the roofing design (https://websitedesignernearmenow.com/?t=roofing#make)
-If you own the business, you should own the website, too. The whole price is right there, up front, and nobody asks for your budget first. See the whole price (https://websitedesignernearmenow.com/#pricing)
-
-Not a roofer? See our other designs (https://websitedesignernearmenow.com/#templates), with more coming soon, or tell us your niche (https://websitedesignernearmenow.commailto:get@websitedesignernearmenow.com).
-Your name on the design is only the first two seconds. Sign up, then reply to our welcome email with your logo, two main brand colors, your prices and the job photos still sitting on your phone from the last tear-off. We change everything that’s yours: the colors, the photos, the towns you work, your services, and your prices, or we leave the prices off if you’d rather not post them. Your new site is live in about a week of getting all of it.
-
-## Who owns it when the payments stop?
-Whoever’s name is on the domain, and whoever holds the files. Ask about both before you sign, or tonight, about the site you already have.
-Start with the domain. Not “we take care of that.” A name. That address is cut in vinyl on your truck door and printed on every yard sign you’ve pushed into a customer’s lawn. If it’s registered to someone else, they hold the address your whole business points to.
-Then ask what happens to the site the day you stop paying, and get the answer in writing before you ever need it.
-Last, do the math nobody does for you. Pull last year’s card statements, find every line with your web company’s name on it, and add them up. Now multiply by the years you plan to stay in business. That’s the real price of renting, and it’s usually a number you’ve never said out loud.
-What it costs
-Build it yourself on Squarespace and its plans run $19-$139 a month; the Core plan it aims at service businesses is $29 or $39 a month, with a discount for paying by the year. Have it built for you and you’re paying for someone’s hours: our plans start at $149 a month for 12 payments, then $49 a month only if you keep it online with us. What moves the price: who does the work, yearly or monthly billing, and whether the payments ever end.
-
-## How much should it cost to update a website?
-A small update, like a new phone number, winter hours or a photo of the roof you finished Tuesday, should take minutes. On our plans, the first 12 months include up to 30 minutes of small edits a month, and after that edits are $60 per half hour, only when you ask for one.
-The real cost of an update is usually the wait. You text the guy who built your site. Delivered. Then nothing for a week, while your old number sits at the top of the page and rings a phone you don’t carry anymore. Changing your own phone number shouldn’t take a manhunt.
-So when you price a website, price the edits too: who makes the change, how fast, and what it costs.
-People are asking
-
-### How much does it cost to develop a website for a small business?
-It depends on whose hours build it. Do it yourself and the cash cost is the builder plan, but you pay the rest in nights at the kitchen table. Hire it out and you’re buying a professional’s time: the median web developer earned $92,650 a year, per the Bureau of Labor Statistics (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm). That’s the worker’s pay, not the shop’s bill.
-
-## Frequently asked questions
-
-### What is a fair price to pay for a website?
-A fair price is one you can see whole before you sign: the monthly number, how many months, the price after year one, and what you own at the end. If a company won’t show you the total until you’ve shared your budget on a video call, that tells you something about the rest of the deal.
-
-### Is paying for a website a tax write-off?
-Ask your tax preparer about your own return. Here’s the test the IRS gives in its small-business tax guide, Publication 334 (https://www.irs.gov/publications/p334): to be deductible, a business expense must be “both ordinary and necessary.” The same guide lists advertising among the other expenses you may be able to deduct.
-
-### What is the cheapest business website builder?
-The lowest sticker isn’t always the cheapest to live with. Compare the yearly total, what the domain renews at after the first year, and the evenings you’ll spend building it yourself after a full day on a roof. Then ask the question that settles it: what do you keep if you leave?
-
-### How much does a 100 page website cost?
-Nobody can price that honestly without seeing the pages, and a trade business rarely needs a hundred. A roofer’s site earns its keep with a few: what you do, the towns you work, photos of real jobs, and a phone number that dials with one touch. Pay for the pages that bring calls.
-
-### Do I have to pay thousands up front for a website?
-No. Builders charge by the month, and so do we. Website Designer Near Me Now has no setup fee, plans start at $149 a month, and after 12 payments the site is yours. You see your own business name on a real design before you pay anything, so there’s no guessing what you’re buying.
