@@ -11,6 +11,91 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
+# Concrete Contractors: Make Every Web Designer Bid It Like a Slab
+URL: https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-19  |  Updated: 2026-12-19
+
+Q: How much should a website designer cost?
+A: Get the whole number, not the first bill. On Upwork, web designers typically charge $15 to $30 an hour, and full custom design runs $45 to $75+. One home-services agency charges $599 a month for 24 months. Website Designer Near Me Now starts at $149 a month, no setup fee, and after 12 payments the site is yours.
+
+Your best advertisement is still wet, and her phone says you quit two summers ago.
+
+You pull the broom back across the new driveway in one long, even stroke, and the gray cream rolls into fine lines behind you. The ready-mix truck left an hour ago. Now it’s just the scrape of bristles and the itch on your forearms where the splash dried.
+
+The neighbor who watched the whole pour from her porch steps walks over in her slippers. “Who do I call for mine?” You tell her your company name. She types it in right there on the sidewalk and turns the phone around: a Facebook page whose last post is two summers old. She scrolls once, looks up and says she’ll think about it.
+
+That night you ask three web design companies what a site costs. The first says “it depends.” The second wants a video call. The third sends a form that asks for your budget. You’d lose the driveway job if you bid like that. You stand in the drive, run the tape and say a number before the homeowner finishes her coffee.
+
+That’s the it-depends game, and it’s built so the seller learns your number before you learn theirs. Here are theirs.
+
+## How much does it cost to have someone design my website, start to finish?
+
+Anywhere from a few hundred dollars to $14,376, by the sellers’ own pages:
+
+- Build it yourself. Eleven at night, the laptop fan whirring, the photo box snapping back for the fourth time. Squarespace’s Core plan, its plan for service businesses, is $29 to $39 a month on its pricing page (https://www.squarespace.com/pricing), and that bill never ends. Miss a payment and its help center (https://support.squarespace.com/hc/en-us/articles/207849197-My-site-is-past-due) says that if the charge still fails 15 days after the renewal date, the site is marked expired and can’t be seen by visitors or search engines.
+
+- Hire by the hour. The invoice that lands on a rain day, when nothing poured. Upwork’s cost guide (https://www.upwork.com/hire/web-designers/cost/) puts full custom site design at $45 to $75+ an hour, for anywhere from 10 hours on a very small project to several dozen on a large one.
+
+- Pay for a flat build. One contractor-site shop sells a $2,499 site with five pages. Want one page for stamped patios and another for driveways? Each extra page is $199, and writing the words is another $349.
+
+- Sign the lease. The same $599 leaving your account every month for two years, slow season included. One agency that builds only for home-services contractors charges $599 a month for 24 months, $14,376 in total. Its page says the site is yours after 12 payments. The bill still runs for 24.
+So bid it like a slab: ask for the three-year number. What do you pay in month one, in month 36, and who owns it in between? A designer who can’t name the month you stop paying is renting you a site, not selling you one.
+
+Your slab stays put when the payments stop. A rented website can vanish 15 days after one declined card.
+
+Website Designer Near Me Now starts at $149 a month with no setup fee. Twelve payments, then the site is yours. Keeping it online after that is $49 a month, or we hand you the files. Every month after the twelfth, you’re paying to keep a site you own online, not renting one.
+
+## Is the cheapest website builder really the cheapest?
+
+Only if your nights are worth nothing. The builder’s price is printed big on the button. The hours are printed nowhere.
+
+You’re a concrete contractor, not a web designer, and hitting publish is where the chores start. You’re on hold with your domain company, gray dust still in the creases of your knuckles, reading record names off a help page. Squarespace’s instructions (https://support.squarespace.com/hc/en-us/articles/205812378-Connecting-a-third-party-domain-to-your-Squarespace-site) for a domain bought elsewhere have you add four A records and two CNAME records, and if one CNAME is entered wrong, the domain unlinks from your site after 15 days. Then the stamped-patio photos straight off your phone make the page crawl. Google’s standard (https://web.dev/articles/lcp) is that the biggest image or block of text shows up in 2.5 seconds or less. Your customer is on one bar of signal, watching a blank screen.
+
+Every hour of that is an hour not bidding, setting forms or home. That’s the part we take. We do the complicated for you: your site runs on Cloudflare’s network, we handle the settings that make it work, and we crop your photos to fit. The laptop stays shut, and the kitchen table goes back to tomorrow’s bids.
+
+See your concrete site before you pay a dollar. Type your company name on the concrete design and it shows up on your phone in about two seconds. No call, no budget question. Put your name on the concrete design (https://websitedesignernearmenow.com/?t=concrete#make)
+If you own the business, you should end up owning the site. Twelve payments, then it’s yours. Plans start at $149 a month with no setup fee, and the domain is registered in your name from the first day. See the whole price up front (https://websitedesignernearmenow.com/#pricing)
+
+Sign up, then answer our welcome email with your logo, your two main brand colors and the phone photos you already pull up when a homeowner asks what a broom finish looks like: the driveways, the patios, the truck. We change everything that’s yours, from the services and the towns you pour in to your prices, or we take the prices off if you’d rather bid every job on site. It’s live in about a week of getting all of it.
+
+## So what is a fair price to pay for a website designer?
+
+One you can see in full before you sign, for a site you own when the payments end. Write it on the back of a bid sheet if you have to, gray thumbprint and all, or copy this and text it to every designer who quotes you:
+
+“Before I sign: 1. What’s my total over three years, build and monthly? 2. Whose name is the domain registered in? 3. What does a change cost after launch? 4. What happens to the site the month I stop paying?”
+
+Any answer that starts with “it depends” is the bid with no base prep in it. It looks cheaper on paper and cracks the first winter. “Gone in 15 days” is an answer. So is “we hand you the files.”
+
+What it costs
+From the sellers’ own pages: $29-$39 a month to build it yourself, $15-$30 an hour typical for web designers on Upwork and $45-$75+ for full custom design, $2,499 for a flat five-page build, and $14,376 for one agency’s 24-month lease. Who does the work, how many pages you need and whether the payments ever end move it most.
+
+That neighbor in her slippers will never know what you paid. She’ll only know whether your name pulled up a company still pouring concrete.
+
+People are asking
+
+### What makes a good website design?
+Simple and familiar. In Google’s study (https://research.google/blog/users-love-simple-and-familiar-designs-why-websites-need-to-make-a-great-first-impression/), people built a gut feeling about a site in less than 50 milliseconds, and strongly preferred designs that looked both simple and familiar. For a concrete company that means a real photo of a slab you poured, the towns you work and your phone number big enough to press with a gloved thumb.
+
+## Frequently asked questions
+
+### Can ChatGPT design my website?
+It can draft one. OpenAI’s help center (https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) says ChatGPT Sites is available on Plus and Pro accounts and Business and Enterprise workspaces. It doesn’t register a domain for you: you must already own one and add the DNS records yourself.
+
+### How much will it cost to design a website?
+On Upwork, full custom site design runs $45 to $75+ an hour, from 10 hours on a very small project to several dozen on a large one. Website Designer Near Me Now starts at $149 a month with no setup fee, and after 12 payments the site is yours.
+
+### Which company is best for web designing?
+The one that shows you the whole price before any call, registers the domain in your name, lets you see your own site before you pay and tells you the month the payments end. If any of those comes back “it depends,” keep looking.
+
+### What is the 3 second rule in web design?
+It’s a designer’s rule of thumb: a stranger should know who you are, what you do and how to call you in about three seconds. Google’s speed bar sits right next to it: the largest image or text block on screen should show in 2.5 seconds or less.
+
+### What should a web designer’s quote include?
+The build price, the monthly price after launch, the rate for changes, whose name the domain is in, and what happens when you stop paying. You’d never hand a homeowner a slab bid without the base prep on it.
+
+---
+
 # Is It Cheaper to Build or Buy a Website? Count Your Sundays
 URL: https://websitedesignernearmenow.com/blog/is-it-cheaper-to-build-or-buy-a-website/
 Author: Lane Forman, Website Designer Near Me Now
