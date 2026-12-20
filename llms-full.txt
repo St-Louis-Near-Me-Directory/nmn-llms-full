@@ -86,6 +86,67 @@ It runs from a builder’s monthly fee, paid in your own hours, to one home-serv
 
 ---
 
+# Mowing Till Dark, Building Till Midnight: Your Lawn Care Website
+URL: https://websitedesignernearmenow.com/blog/lawn-care-business-website/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-20  |  Updated: 2026-12-20
+
+Q: How do I create a website for my lawn care business?
+A: Register the domain in your own name first, then build one page that does three jobs: your phone number big, the towns and services you cover, and photos of lawns you actually cut. Build it in the slow months, or have it built for you, so it’s finished before the first warm week brings the calls.
+
+Monday, 4:40 p.m. The leaf blower is still roaring on your back when she leans out the screen door, one hip holding it open. “You got a website? My sister two streets over needs somebody.” You shout the number off the side of the trailer and watch her thumb it in wrong.
+Monday, 11:50 p.m. Grass still packed in your boot treads under the kitchen table. The builder ad said drag, drop, done by dinner. Dinner was five hours ago. Your best striped lawn keeps landing on top of your phone number, the page still says Your Headline Here, and the last box wants something called an MX record so quote requests can reach your new email.
+Tuesday, 10:15 a.m. Between yards, phone propped on the mower deck, engine ticking as it cools. The new inbox is empty. Google’s own setup page (https://support.google.com/a/answer/140034?hl=en) explains it in one line: new MX records, the DNS entries that direct email to a mail server, can take up to 72 hours to be recognized. Three days of not knowing whether her sister wrote.
+You run a lawn crew, not a web studio. That’s the do-it-yourself pitch: the plan price in big print, your evenings in no print at all. It was written to sell plans, not to give you your Saturdays back.
+
+## Can I make my own website by myself?
+Yes, you can, and if you like this kind of work, you should. Just pick the right season for it.
+The Bureau of Labor Statistics (https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm) says grounds maintenance workers may be busier or work longer hours in the spring, summer and fall, when planting, mowing and trimming are most frequent, and that some pick up snow removal in the winter months. So the season you’d have time to build is the season nobody calls. The best month to build a lawn care website is a month when nothing grows. A site you finish in June is a flyer for a party that already happened.
+Wait for April and the build fights the crew for the same evenings you need for quotes, invoices and sharpening blades. Something gives, and it’s usually the website, half done, while the phone rings for whoever finished theirs in February.
+Winter is for building the website. Spring is for answering it.
+
+## How do I set up a website for my small business?
+Get three things ready before anybody builds anything, you included: the domain in your name, the photos and the towns.
+
+- The domain. Register it in your own name, and ask what it renews at before you pay. Registries and ICANN set the base price for registration and renewal; whatever a registrar charges on top of that is its markup. Give the registrar an email that isn’t on that domain, like your Gmail, as ICANN’s expired registration policy (https://www.icann.org/resources/pages/errp-2013-02-28-en) tells registrars to advise, so renewal reminders still reach you.
+- The photos. Shoot them in June, when the stripes are sharp. Crouch at the curb where her sister would stand, clippings stuck to your knee, and get the lawn from the street. Then one cleanup before and after, the trailer with your name on it, the crew mid-job, and you.
+- The towns. You think in miles: “I go about fifteen out.” Google doesn’t. Its service area help page (https://support.google.com/business/answer/9157481?hl=en) says you can’t set a service area as a radius around your business. It wants cities or ZIP codes, up to 20 of them, inside about 2 hours of driving time from your base. So tonight, on the tailgate with the engine still warm, write down the 20 towns you actually want to mow, best streets first. That one list goes on your website and on your Google profile.Then whoever builds it, get two answers in writing: whose name goes on the domain, and what happens to the site when the payments stop. Ours, in numbers: from $149 a month, no setup fee, 12 payments, then the site is yours. That’s the difference between paying off a mower and renting one forever. After that, $49 a month to keep it online with us, or we hand you the files. The domain is registered in your name from the first day.
+Want to see it finished before you crop a single photo? Type your business name and it shows up on a design made for outdoor crews in about two seconds, on your own phone. Try it with your business name (https://websitedesignernearmenow.com/?t=outdoor#make)
+If you run the crew, why rent the site? Twelve payments, then it’s yours, with the domain in your name the whole way. See the whole price first (https://websitedesignernearmenow.com/#pricing)
+If it looks right, here’s the whole job on your end. Sign up, then reply to our welcome email with your logo, your two main brand colors, your prices if you post them, and five to ten photos from your phone: the work, the truck, you. Those June photos. We change everything that’s yours, your name, your phone, the towns you work, your services and your prices, or we take the prices off. The new site is live in about a week of getting it all.
+Sticker price, then the real one
+
+### What is the cheapest business website builder?
+By sticker, the do-it-yourself builders. One of the big ones lists its Basic plan at $19 to $25 a month, and its yearly plans include a domain for the first year, which then renews at its standard rate. The evenings are extra. Ours starts at $149 a month for 12 payments with no setup fee, then the site is yours; keep it online for $49 a month or take the files. What moves the real number is who spends the spring nights.
+
+## What is the fastest way to get clients?
+Ask the customers you already have for a Google review, today, then make sure your Google profile points to a site that puts your number first.
+Google’s help page on local ranking (https://support.google.com/business/answer/7091?hl=en) says local results are based mainly on relevance, distance and how well known a business is, and that how well known comes partly from how many reviews you have and how many other websites point to yours. It says more reviews and positive ratings can help your local ranking. So the neighbor leaning on her rake, telling you her yard has never looked this good, is the fastest marketing you’ll get all week. Ask her before you load the mower.
+Then give that review somewhere to send people. A Google profile only gets a homeowner halfway: one box in a stack of three, same stars, same buttons. Your site is where she sees your stripes, your towns and your number, and decides in one look.
+People are asking
+
+### Can ChatGPT actually create a website?
+Yes, on a paid plan. OpenAI’s help center (https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) says ChatGPT Sites can create, preview, publish and share websites for ChatGPT Plus and Pro accounts and for Business and Enterprise workspaces. It also says Sites does not register a domain for you: you must already own one and be able to change its DNS records. Which puts you right back in that settings box, after dark.
+
+## Frequently asked questions
+
+### How to build a lawn care website?
+Lead with your phone number, big. Then the work you really sell, whether that’s weekly mowing, edging or spring cleanups, and the towns or streets you cover. Add photos of lawns you cut, not stock grass, and one plain way to ask for a quote. Register the domain in your own name before you build anything.
+
+### When should I build my lawn care website?
+In your slow months, and finished before the first warm week. The Bureau of Labor Statistics says grounds work runs busier in spring, summer and fall, so a site you start in April fights the crew for your evenings. If spring is already here, have someone else build it and spend your nights on the work.
+
+### How should a website look?
+Like your work, on a phone. Customers size up a website the way they size up whoever shows up at the door: one look. So show real lawns you cut, put your number at the top, list the towns you cover, and leave nothing to pinch or zoom. A site stuck in another year makes a good crew look closed.
+
+### What is the best website for small business?
+The one that’s finished before your busy season and that you end up owning. A beautiful site you’re still building in May answers nobody, and a rented one goes offline when the payments stop. Ours is built for you, runs on Cloudflare’s network, and is yours after 12 payments.
+
+### How much should a website designer cost?
+Depends how they bill. By the hour, you’re paying for people whose median pay is $47.85 an hour, per the Bureau of Labor Statistics, so get the hours in writing. A flat monthly price is easier to check: ours starts at $149 a month for 12 payments, no setup fee, with the domain in your name from day one.
+
+---
+
 # Concrete Contractors: Make Every Web Designer Bid It Like a Slab
 URL: https://websitedesignernearmenow.com/blog/is-500-reasonable-for-a-website/
 Author: Lane Forman, Website Designer Near Me Now
