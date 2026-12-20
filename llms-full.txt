@@ -147,6 +147,81 @@ Depends how they bill. By the hour, you’re paying for people whose median pay 
 
 ---
 
+# Nail Techs: Your Appointment Cards Print an Address You May Not Own
+URL: https://websitedesignernearmenow.com/blog/how-much-does-a-salon-website-cost/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-20  |  Updated: 2026-12-20
+
+Q: How much does a salon website cost?
+A: It depends on who does the work. One big do-it-yourself builder lists its Basic plan from $19 a month, and you build it yourself. One web agency says a custom salon site typically costs $14,000-$22,000. Website Designer Near Me Now starts at $149 a month with no setup fee, and after 12 payments the site is yours.
+
+Flip one over. The appointment card from the little dish by your register, glitter stuck to one corner, somebody’s next fill penciled on the back in your handwriting.
+Under your salon’s name sits a web address. You paid for it. You slide it across the station all week.
+So answer the question nobody asked when it was set up: whose name is that address registered in?
+It matters more than anything a site costs. Under ICANN’s renewal rules (https://www.icann.org/en/contracted-parties/consensus-policies/expired-registration-recovery-policy/expired-registration-recovery-policy-28-02-2013-en), the company that holds a domain must warn the registered name holder at least twice before it expires: about a month before, and again about a week before. If the friend or the web guy who set yours up put it in his own name, both warnings land in his inbox. Not yours.
+The first you hear of it is a regular in bed at midnight, your card in one hand, thumbing in the address and getting nothing. She doesn’t text to ask why. She books the next name.
+You didn’t do anything wrong. A setup that parks your address in someone else’s name was built for the person holding it, not for the one doing the sets.
+The renewal warning goes to whoever’s name is on the address. Everybody else finds out from a blank screen.
+
+## What is a fair price to pay for a website?
+One you can see whole before you sign: every payment, what it renews at, and whose name the address is in the day you stop paying. The only bad price is the one you can’t see the end of.
+Start with the address, because you can check it today between clients. ICANN’s page for domain owners (https://www.icann.org/registrants) says registrants manage their domain name settings through their registrar, and it points you to ICANN’s Lookup tool to find yours. Type in the address off your card. Then try logging in to that registrar yourself. If you can’t, find out who can, and ask them to put it in your name while they still answer your texts.
+Then read the fine print on the tools you may already pay for. One salon booking app lists its Standard plan at $23.99 a month as an “exclusive rate for the first 6 months,” next to $30. Another booking app says it costs $34.99 a month, plus $20 a month for each additional team member.
+That’s honest fine print. It’s also rent. Hire your second nail tech, plug her lamp in at the station next to yours, and on that second app’s published pricing the bill goes up $20 a month before she files her first set.
+And rent ends the way rent ends. One big builder’s help page says that when you cancel a site, a “Website expired” message appears when you visit it from any of your domains. Every glitter shot and price list, out of sight the day you cancel.
+So before you pay anyone, us included, get four answers in writing:
+
+- The total. Every payment until the last one, added up.
+- The real rate. What it costs after any intro price runs out.
+- The registrant. Whose name the domain is registered in. It should be yours.
+- The exit. What you keep the day you stop paying: the site, the files, or nothing.Fair is fair, so here are ours. The total is 12 payments, from $149 a month, with no setup fee. The whole price is on our page, up front, and nobody asks your budget first. The registrant is you, from the first day. And once the 12 are paid, the site is yours: keep it online with us for $49 a month, or we hand you the files.
+Put your salon’s name on a real design before anybody asks you for a dollar. Type it in and see it on our nail design, built for a made-up Kirkwood studio, in about two seconds, on the phone in your apron pocket. Put your name on the nail design (https://websitedesignernearmenow.com/?t=nails#make)
+If you run the chair, you should own the site. Leave early and you pay what’s left of the 12, at your monthly rate. That’s the whole catch. Read the whole price (https://websitedesignernearmenow.com/#pricing)
+
+## Can I make my own website by myself?
+Yes. One big do-it-yourself builder lists its Basic plan from $19 a month, and that price is printed big. The hours are printed nowhere.
+They come after close, when your feet throb and the shop smells like acetone and the mop bucket. Laptop balanced on the pedicure bench. You drag a photo into the box and it snaps back. Then the chores start. Where does the site live? Which DNS records go in which box, and does your email still arrive if one is wrong?
+Then the photos. Your sets are the whole pitch, and full-size phone photos are exactly what makes a page crawl. Google’s bar for a good experience is the biggest image or text block on screen showing in 2.5 seconds or less (https://web.dev/articles/lcp). A gallery of glitter shots straight off the camera can blow past that on one bar of signal.
+You’re a nail tech or a stylist, not a web designer. We do the complicated for you. Nothing to learn.
+People are asking
+
+### How much should it cost to update a website?
+A new price or this week’s best set should take minutes, not a week of chasing. On our plans, your first 12 months include up to 30 minutes of small edits a month: text, your phone number, your hours, photo swaps. After that, edits are $60 per half hour, only when you ask.
+
+## How do I attract customers to my salon?
+Make the yes easy: your real sets, your prices and how to reach you, in one look, without asking anybody anything.
+“Hey, how much for a full set?” lands in your DMs while you’re bent over a client’s ring finger, e-file whining, white dust settling on your gloves. You can’t answer with her hand in yours. By the time the gloves come off, it’s been most of an hour.
+She may not wait that long. In one survey of more than 1,200 US consumers, 75% took less than 30 minutes to decide which local business to use, and for 28% the decision took under five minutes.
+Instagram is a beautiful portfolio and a terrible front desk. A website closes the rest without you: your price list, your hours, the street you’re on, and a phone number she can press with one thumb. The DM gets answered before she ever sends it.
+Salon site prices, side by side
+
+### How much do people charge for a professional website?
+Anywhere from $19 a month to five figures, depending on whose hands do the work. A big do-it-yourself builder lists its Basic plan at $19 to $25 a month, and you do the building. One web agency says a custom salon site typically costs $14,000-$22,000. Ours starts at $149 a month for 12 payments, then it’s yours, with $49 a month only if you keep it online with us.
+After you sign up, reply to our welcome email with your logo, two main brand colors, photos of real sets and your prices if you post them.
+We swap in everything that’s yours, and it’s live in about a week of getting it all.
+
+## Frequently asked questions
+
+### How do I create a website for my hair salon?
+Three ways. Build it yourself on a builder and give it your nights. Hire an agency and wait on a quote. Or type your salon’s name into one of our designs, see it in about two seconds, and have us finish it with your photos and colors. Whichever you pick, register the domain in your own name.
+
+### How much does it cost monthly to own a website?
+On a builder, it’s the plan price above, plus your nights. With us it starts at $149 a month for 12 payments, no setup fee. After that the site is yours, and keeping it online with us is $49 a month. Or take the files and host it anywhere.
+
+### What do web design companies do?
+The good ones take the chores off your plate. Ours: we build the site, it runs on Cloudflare’s network, and we handle the settings that make it work. We register the domain in your name and point your Facebook, Instagram and Google listing at the new site.
+
+### What are the top 10 web design mistakes to avoid?
+For a salon, three matter most. An address registered in someone else’s name, so the renewal warnings never reach you. Full-size photos that blow past Google’s 2.5-second bar. A phone number too small to press. Fix those three and most of the other seven stop mattering.
+
+### Is AI replacing web design?
+Not the chores. OpenAI’s help page (https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) says ChatGPT Sites will create and publish a site you describe. The same page says it does not register a domain for you: you must already own one and be able to change its DNS records.
+
+### Should I post my prices on my salon website?
+If your prices are steady, yes. A posted price list answers “how much for a full set?” at midnight without you, and the clients who book already know the number. If you quote every set by length and art, leave them off. We’ll take the price blocks out entirely.
+
+---
+
 # Concrete Contractors: Make Every Web Designer Bid It Like a Slab
 URL: https://websitedesignernearmenow.com/blog/is-500-reasonable-for-a-website/
 Author: Lane Forman, Website Designer Near Me Now
