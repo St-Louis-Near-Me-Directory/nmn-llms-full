@@ -76,7 +76,7 @@ Like a well-run front counter: everything sits where the hand reaches for it. On
 ## Frequently asked questions
 
 ### How much should a website designer cost?
-Start with what the work pays. The Bureau of Labor Statistics (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) puts median pay for web developers and digital designers at $47.85 an hour. Then ask for the whole price in writing, setup fee included. Ours has no setup fee: from $149 a month for 12 payments, then the site is yours.
+Start with what the work pays. The Bureau of Labor Statistics (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) puts median pay for web developers and digital designers at $47.85 an hour. Then ask for the whole price in writing, setup fee included. Ours has no setup fee: from $149 a month for 12 payments, then the site is yours. Full answer: How much should a website designer cost? (https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/)
 
 ### What are some basic questions about web design?
 Three cover most of it. Who is it for: your customer on a phone, in a parking lot between errands. What do they need to do: see your work and call or book you. What gets in the way: slow photos, a small phone number, and pages that make them pinch and zoom. Design answers those three first.
@@ -168,7 +168,7 @@ Yes. OpenAI’s help center (https://help.openai.com/en/articles/20001339-creati
 Ask what “set up” covers, because the pages are the easy part. Ours is from $149 a month with no setup fee, and it covers the wiring: your domain registered in your name, your Google listing pointed at the new site, and forwarding, so mail to your business address lands in the inbox you already check.
 
 ### How much should a website designer cost?
-Enough for the work, with every line shown. Some web designers charge $15 to $30 an hour. Then get the same three answers in writing.
+Enough for the work, with every line shown. Some web designers charge $15 to $30 an hour. Then get the same three answers in writing. Full answer: How much should a website designer cost? (https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/)
 
 ### Can you fix my old website instead?
 No. We build new ones: a new site on your own domain, not another patch on the old one. Send us the address. If the site is still live, it gets transferred to us and we’ll tell you exactly what to ask for. If it’s been down a while, we can often build from your old pages in the Internet Archive.
@@ -244,7 +244,7 @@ Not if it’s a one-line quote. The build can be one payment, but the site still
 Anywhere from a builder’s monthly plan to five figures. At the top end, one web agency lists a standalone site at $599 a month for 24 months, $14,376 in all. A professional price comes with professional paperwork: the monthly bill, the change rate and the domain’s owner, in writing.
 
 ### How much should a website designer cost?
-Compare the hour, not just the total. Some web designers charge $15 to $30 an hour, and the Bureau of Labor Statistics puts median pay for web developers at $47.85. A low total can leave out hours you’ll be billed for later, so run the one-change test before you sign.
+Compare the hour, not just the total. Some web designers charge $15 to $30 an hour, and the Bureau of Labor Statistics puts median pay for web developers at $47.85. A low total can leave out hours you’ll be billed for later, so run the one-change test before you sign. Full answer: How much should a website designer cost? (https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/)
 
 ### Do I need an LLC to run a website?
 No. The Small Business Administration (https://www.sba.gov/business-guide/launch-your-business/choose-business-structure) says you’re automatically a sole proprietorship if you do business without registering as any other kind of business. What an LLC changes is liability: per the SBA, a sole proprietor can be held personally liable for the business’s debts. That’s a question for your accountant, not your web designer.
@@ -325,7 +325,7 @@ One that works on a phone first, loads the main photo fast, puts a call button w
 Start with four. Who registers the domain, and in whose name? What does it cost after launch, every month? Who makes changes, and at what rate? What do I keep if I stop paying? Any honest builder or designer can answer all four in writing before you spend a dollar.
 
 ### How much does it cost to get a website designer?
-It runs from a builder’s monthly fee, paid in your own hours, to one home-services agency’s $599 a month for 24 months. Ours starts at $149 a month with no setup fee for 12 payments, then the site is yours. After that, keeping it online with us is $49 a month, and edits are $60 per half hour.
+It runs from a builder’s monthly fee, paid in your own hours, to one home-services agency’s $599 a month for 24 months. Ours starts at $149 a month with no setup fee for 12 payments, then the site is yours. After that, keeping it online with us is $49 a month, and edits are $60 per half hour. Full answer: How much should a website designer cost? (https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/)
 
 ---
 
@@ -386,7 +386,7 @@ Like your work, on a phone. Customers size up a website the way they size up who
 The one that’s finished before your busy season and that you end up owning. A beautiful site you’re still building in May answers nobody, and a rented one goes offline when the payments stop. Ours is built for you, runs on Cloudflare’s network, and is yours after 12 payments.
 
 ### How much should a website designer cost?
-Depends how they bill. By the hour, you’re paying for people whose median pay is $47.85 an hour, per the Bureau of Labor Statistics, so get the hours in writing. A flat monthly price is easier to check: ours starts at $149 a month for 12 payments, no setup fee, with the domain in your name from day one.
+Depends how they bill. By the hour, you’re paying for people whose median pay is $47.85 an hour, per the Bureau of Labor Statistics, so get the hours in writing. A flat monthly price is easier to check: ours starts at $149 a month for 12 payments, no setup fee, with the domain in your name from day one. Full answer: How much should a website designer cost? (https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/)
 
 ---
 
@@ -535,7 +535,7 @@ On a phone, the first one is a number too small to press. Chrome’s Lighthouse 
 ## Frequently asked questions
 
 ### How much does it cost to get a website designer?
-Some web designers charge $15 to $30 an hour, and full custom design runs $45 to $75+. The rate is only half the bid. The hours are the other half, so get both in writing before you sign.
+Some web designers charge $15 to $30 an hour, and full custom design runs $45 to $75+. The rate is only half the bid. The hours are the other half, so get both in writing before you sign. Full answer: How much should a website designer cost? (https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/)
 
 ### What does a $10,000 website look like?
 A bigger pour, not a different kind of slab: more pages, more custom design, a lot more hours. A large custom design can run several dozen hours. Hold it to the same seven blanks.
@@ -740,7 +740,7 @@ Running one means paying for three things: where it lives, the domain, and whoev
 Here, nothing up front. Instead of a setup fee, we spread the build across your first 12 payments, starting at $149 a month. Wherever you shop, get the setup number in writing before you share a budget: a number you say out loud first has a way of becoming the quote.
 
 ### How much does it cost to get a website designer?
-Ask for one number: the total, in writing, including what happens when the payments end. A quote that only shows up after a budget call was built around your answer. Ours is public: from $149 a month, no setup fee, 12 payments, then the site is yours.
+Ask for one number: the total, in writing, including what happens when the payments end. A quote that only shows up after a budget call was built around your answer. Ours is public: from $149 a month, no setup fee, 12 payments, then the site is yours. Full answer: How much should a website designer cost? (https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/)
 
 ### How much should it cost to update a website?
 For an HVAC shop, the updates that matter are small and seasonal: the top line, your hours, a fresh photo. Ours are included for the first 12 months, up to 30 minutes of small edits a month. After that, edits are $60 per half hour, only when you ask, so the July and January swaps stay a small bill.
@@ -796,7 +796,7 @@ And count past the last Sunday, because a finished site still isn’t online. Yo
 Three price tags
 
 ### How much should a website designer cost?
-Do it yourself: one big builder lists its Basic plan at $19 to $25 a month, plus every Sunday you put in. Hire by the hour: you’re paying for people whose median pay is $47.85 an hour. Ours: from $149 a month for 12 payments, no setup fee, then it’s yours. What moves the number most is whether you’re paying for hours, for rent or for something you end up owning.
+Do it yourself: one big builder lists its Basic plan at $19 to $25 a month, plus every Sunday you put in. Hire by the hour: you’re paying for people whose median pay is $47.85 an hour. Ours: from $149 a month for 12 payments, no setup fee, then it’s yours. What moves the number most is whether you’re paying for hours, for rent or for something you end up owning. Full answer: How much should a website designer cost? (https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/)
 
 ## What owning it looks like after the 12 payments
 The first 12 months include up to 30 minutes of small edits a month. After the 12, keep it online with us for $49 a month, with edits at $60 per half hour when you ask. Moving on? We hand you the files and your domain goes with you. Every plan includes forwarding, so mail sent to info@yourbusiness.com lands in the inbox you already check between customers.
@@ -963,16 +963,16 @@ I build these out of Maryland Heights, Missouri, for crews in any town where a h
 ## Frequently asked questions
 
 ### What is the best website for a construction company?
-The one a homeowner can use standing in a driveway. It opens fast on a phone, puts your number big at the top so one press calls you, shows jobs you actually did and names the towns you work. Fancy features come last. A plain site that answers beats a pretty one that spins.
+The one a homeowner can use standing in a driveway. It opens fast on a phone, puts your number big at the top so one press calls you, shows jobs you actually did and names the towns you work. Fancy features come last. A plain site that answers beats a pretty one that spins. Full answer: What is the best website builder for a construction company? (https://websitedesignernearmenow.com/blog/best-website-builder-for-construction-company/)
 
 ### What is one of the top mistakes to avoid with your website?
 Letting someone else register your domain. If the web guy or the agency put it in their own name, they control your address, and leaving can mean starting over with a new one. Ask whoever built your site, in writing, whose name the domain is in, and get the login before you need it.
 
 ### How much do websites cost for HVAC business?
-About what any trade pays: $19 to $25 a month to build it yourself on one of the big builders, $2,499 flat from one contractor-site shop, and far more on a two-year agency lease. There’s a heating and cooling design in our lineup too, on plans from $149 a month with no setup fee.
+About what any trade pays: $19 to $25 a month to build it yourself on one of the big builders, $2,499 flat from one contractor-site shop, and far more on a two-year agency lease. There’s a heating and cooling design in our lineup too, on plans from $149 a month with no setup fee. Full answer: How much do websites cost for HVAC business? (https://websitedesignernearmenow.com/blog/how-much-does-an-hvac-website-cost/)
 
 ### How much does it cost to get a website designer?
-Their time is the expensive part. The Bureau of Labor Statistics (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) puts median pay for web developers and digital designers at $47.85 an hour, and that’s the worker’s wage, not the shop’s bill. Before you hire anyone, get a flat price in writing and ask what each extra page costs.
+Their time is the expensive part. The Bureau of Labor Statistics (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) puts median pay for web developers and digital designers at $47.85 an hour, and that’s the worker’s wage, not the shop’s bill. Before you hire anyone, get a flat price in writing and ask what each extra page costs. Full answer: How much should a website designer cost? (https://websitedesignernearmenow.com/blog/how-much-should-a-website-designer-cost/)
 
 ### Can I see my website before I pay for it?
 At most web shops, no: you won’t see a price until you’re on a video call sharing your budget. Website Designer Near Me Now flips that. Type your business name and see it on a real design in about two seconds, then approve the finished site on a private page before anything goes live.
