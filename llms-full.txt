@@ -92,6 +92,89 @@ Two parts, so ask about both: the domain and the site files. With us, the domain
 
 ---
 
+# Chrome Warns New Customers About Your Site. It Never Warns You
+URL: https://websitedesignernearmenow.com/blog/does-my-website-need-a-redesign/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-21  |  Updated: 2026-12-21
+
+Q: How do I know if my website needs a redesign?
+A: Check it on a phone that has never opened it, because Chrome warns new visitors, not regulars. It needs more than a patch if Chrome shows “Not secure” by the address, your number won’t dial when pressed, the page bottom is years out of date, or ICANN’s lookup shows the domain isn’t yours. Fail two, start over.
+
+Your phone sits face up by the register, and it doesn’t light up.
+
+Across the street, a woman at the bus stop has just read your name off the window and typed your address into her phone. If your site still runs without HTTPS, then before she sees one photo of your work, Chrome stops her and asks if she really wants to go on. Her thumb goes back to the search results and lands on the next name.
+
+On your own phone, the site looks fine. Same photos, same phone number, same hours, right there on your screen most mornings while the coffee goes cold beside the register. The guy who built it stopped answering texts, and he still has the logins, but the thing loads, so you leave it alone.
+
+Here’s the turn. On Google’s security blog (https://security.googleblog.com/2025/10/https-by-default.html), the Chrome security team said that with Chrome 154, in October 2026, Chrome would turn on “Always Use Secure Connections” by default and ask permission before the first visit to any public site without HTTPS. Visit a site regularly and Chrome stops warning you. It warns on a new, or not recently visited, site.
+
+So the one person Chrome never warns about your website is you. Every stranger who types your address can get the warning: the woman at the bus stop, the bride who took your card at a wedding show, the man who read your name off the side of your van at a red light. The ones who backed out and called the next name never came back to tell you.
+
+That’s the patch job, and it works for whoever holds the logins, not for you: a site somebody else built, nursed along with a new phone number here and a photo swap there, while it quietly turns away the people who don’t know you yet. You run a bakery, a salon, a moving company, not a web design studio. You shouldn’t need to be a web designer to know when it’s time to start over.
+
+## How often should a website be redesigned?
+
+Not on a calendar. When it fails on a stranger’s phone. So borrow one tonight, your kid’s, your sister’s, any phone that has never opened your site, and type your address exactly the way it’s printed on your card.
+
+The address bar goes first. If it says Not secure next to your address, in gray, Chrome’s help page (https://support.google.com/chrome/answer/95617) says that means the site doesn’t use a private connection, and that the site owner must fix it with HTTPS. Not the customer. The owner.
+
+Then your thumb. Press the phone number. If the page jumps and zooms instead of dialing, that’s a fail. Web.dev (https://web.dev/articles/accessible-tap-targets) recommends buttons around 48 pixels square, about 9 mm, roughly a finger pad. If your number is a thin gray line in the corner, it fails.
+
+Then the bottom of the page: an old copyright year, a team photo with two people who moved on, a special that ended seasons ago.
+
+Then the keys. Look your address up in ICANN’s registration data lookup (https://lookup.icann.org/en), which shows the current registration data for a domain name. If the name on it isn’t yours, and it isn’t an account you can sign into, you don’t hold the keys to the address on your own sign.
+
+Four checks. Fail one, and a patch might hold. Fail two, and you’re past patching.
+
+Then, on the same borrowed phone, type your business name into our home page. About two seconds later it’s your name across the top of a real design and your phone number big at the top of the screen, before you pay anything. It runs from $149 a month with no setup fee, the domain is registered in your name from the first day, and after 12 payments the site is yours: keep it with us for $49 a month, or we hand you the files.
+
+## What is one of the top mistakes to avoid with your website?
+
+Patching one that’s already failed. Nobody red-tags a website, so the patch job just keeps going: another night on hold with a hosting company you never picked, another photo swap, another “you there?” to the guy with the logins. Every patch lands on his account and his settings, and the address on your sign may still be in his name.
+
+Chrome saves its warning for strangers, so the one person who never sees your website’s warning is you.
+
+So start over. With Website Designer Near Me Now, it starts when you send us the address.
+
+If check four failed, send one text tonight, in writing, instead of a fourth “you there?”: “Please send me the Auth-Code for our domain and remove the transfer lock.” ICANN’s FAQ (https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en) says the registrar creates that code to identify the domain holder, you need it to move the domain to another registrar, and registrars must give holders a reasonable way to remove the lock. Leave the registrant name and email alone until the move is done, because changing them can lock the domain from moving for 60 days. The address on your sign, your cards and your van is the one part of the old site you keep.
+
+See a new website with your name on it tonight. Type your business name into one of our designs and it’s on your phone in about two seconds. No meeting to book, and nothing goes live until you say so. Put your name on a design (https://websitedesignernearmenow.com/#make)
+If you own the business, own the new site too. Plans start at $149 a month with no setup fee, and after 12 payments the site is yours. When you leave, the domain leaves with you. See every line of the price (https://websitedesignernearmenow.com/#pricing)
+
+Like it? After you sign up, reply to our welcome email with your logo, your two main brand colors, your prices if you post them, and five to ten photos from your phone: your best work, your storefront or your van, you. We crop them to fit and change everything that’s yours, from your name to the towns you work. Rather quote in person? The price blocks come out. Before launch you look it over, with two rounds of changes included.
+
+## How much is a typical website redesign?
+
+There isn’t a typical one, so ask what the quote buys: a patch over the old site, or a new one. For scale, one web agency lists a standalone site at $599 a month for 24 months, $14,376 in total, against our 12 payments from $149. And if your business needs more than a small business website, we build for any business in the US, from small business websites to big custom builds.
+
+Whoever you hire, get three answers in writing. Is this a new build or the old site patched? Whose name is the domain registered in? What does a change cost after launch? A designer who won’t write those down is selling you another patch.
+
+People are asking
+
+### How long do website redesigns take?
+At some shops, months. That same agency puts it at 60 to 90 days from kickoff to launch. A new site from us is live in about a week of getting your logo, photos, two main brand colors and prices.
+
+Next time a stranger types your address off a business card, let the first thing she sees be your work and your number big at the top of the screen, not a question from Chrome about whether to trust you.
+
+## Frequently asked questions
+
+### How much should it cost to update a website?
+On a site we build, small updates come with the plan: for your first 12 months it covers up to 30 minutes of small edits a month, like text, your phone number, your hours and photo swaps. After that, edits are $60 per half hour. On an old site, ask whoever holds the logins for the rate in writing.
+
+### Can ChatGPT actually create a website?
+Yes. OpenAI’s help center (https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) says ChatGPT Sites lets you create, preview, publish and share websites, on Plus, Pro, Business and Enterprise accounts. It also says Sites doesn’t register a domain for you: you must already own one and be able to change its DNS records. That part, and every night it takes, is still yours.
+
+### How much does it cost to get someone to set up a website?
+Ask what “set up” covers, because the pages are the easy part. Ours is from $149 a month with no setup fee, and it covers the wiring: your domain registered in your name, your Google listing pointed at the new site, and forwarding, so mail to your business address lands in the inbox you already check.
+
+### How much should a website designer cost?
+Enough for the work, with every line shown. Some web designers charge $15 to $30 an hour. Then get the same three answers in writing.
+
+### Can you fix my old website instead?
+No. We build new ones: a new site on your own domain, not another patch on the old one. Send us the address. If the site is still live, it gets transferred to us and we’ll tell you exactly what to ask for. If it’s been down a while, we can often build from your old pages in the Internet Archive.
+
+---
+
 # Quoted $1,500 for a Website? Find Out Whose Name It's In First
 URL: https://websitedesignernearmenow.com/blog/is-1500-a-good-price-for-a-website/
 Author: Lane Forman, Website Designer Near Me Now
