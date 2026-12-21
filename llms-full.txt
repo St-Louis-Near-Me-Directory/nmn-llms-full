@@ -11,6 +11,87 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
+# Walk Away If Your Web Designer Says These Five Words
+URL: https://websitedesignernearmenow.com/blog/questions-to-ask-a-web-designer/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-21  |  Updated: 2026-12-21
+
+Q: What are some good questions to ask a web designer?
+A: Ask whose name the domain is in, who holds the logins, what it costs every month after launch, what happens if you leave, whether you can see it before you pay, how long until it’s live, and who answers when it breaks. Good answers come in writing, with names and numbers. Vague answers are the warning.
+
+“Don’t worry, we handle that.”
+Five words, said warmly, when you asked whose name your web address would be registered in. It sounds like service. It’s the answer that should make you close the laptop, because “we handle that” can turn into “we hold that” the day you want to leave.
+You’d never answer your own customers that way. The client in your chair with foil in her hair asks what happens if she hates the color. The couple at the venue walk-through, looking up at the bare rafters, asks what happens if it rains. The woman at the moving estimate, one hand flat on her grandmother’s dresser, asks who pays if it gets scratched. You answer every one, plainly, because that’s how trust gets built.
+Now you’re the one hiring, and nobody handed you the list. The sales call wants your budget first. The lease hides who holds the domain. None of that is on you. It’s how the business was set up. So start with the question that costs the most when the answer is wrong, and check it tonight: type the web address printed on your business card into lookup.icann.org (https://lookup.icann.org/) and read the Registrar field. If that company means nothing to you, and the web guy who set it up quit answering texts, you just found the question you should have asked him first.
+
+## What happens to my domain if my web designer disappears?
+If it’s in your name, you can still take it. If it isn’t, the trouble shows up on a Monday morning. A customer who copied your address off the card by your register types it in and gets a page that won’t load. Her booking request bounces. You’re texting a number that doesn’t text back, and the login page asks for an email address you’ve never seen.
+ICANN’s rules for domain holders (https://www.icann.org/resources/registrars/transfers/name-holder-faqs) put real things in your corner. Your registrar must give you the Auth-Code, the code that moves a domain, within five calendar days of your request. Ask tomorrow before you open, and that five-day clock starts. Registrars must provide a readily accessible and reasonable means for name holders to remove the lock status. If they say no, they’re required to specify a reason, and if you don’t agree with it, you can file a formal Transfer Complaint (https://forms.icann.org/en/resources/compliance/complaints/transfer/form) with ICANN.
+Almost nobody tells an owner this: you may not have to move the domain at all to move the website. ICANN notes you may be able to change web-hosting providers instead of registrars, and skip the transfer and its lock altogether. One trap: change the registrant name or email first, and the domain can’t move to a different registrar for 60 days. Transfer first.
+So here’s the text to send tonight, word for word, after the last customer leaves and before you turn off the lights: “Please send me the Auth-Code for our domain, the login for the registrar account, and the name it’s registered under.” If he goes quiet and the domain is in your name, ask the registrar yourself. They get five calendar days.
+You’d never let somebody else open your business bank account in their own name. Don’t let a web guy register your domain in his.
+
+## What should I ask a web designer before I pay?
+These seven, in writing, before anybody sees your card. I’m Lane, and I’ve sat on your side of this: I built my first website in 1995, it took me a whole day by hand, and it still didn’t work right, so I hired a pro. For each question: the answer that lets you breathe, the one that means walk, and ours, so you can hold us to it.
+
+- Whose name is the domain registered in?
+Good: yours, and they show you where to check.
+Walk: “Don’t worry, we handle that.”
+Ours: your name from the first day, and you pay for it.
+- Who holds the logins and settings?
+Good: you get a copy.
+Walk: “You won’t need them.”
+Ours: we run the settings, and if you move on we send you a copy and keep them running for 60 days so your email keeps working.
+- What does it cost every month, all in, before you ask my budget?
+Good: one number, on the page.
+Walk: “Let’s get on a call first.”
+Ours: from $149 a month for 12 payments, no setup fee, then $49 a month to keep it online, and nobody asks for your budget.
+- What happens if I leave?
+Good: you take the domain and the files. You paid for them.
+Walk: a long lease where they keep both.
+Ours: leave early, pay what’s left of the 12 payments, and the files are yours. The domain goes with you either way.
+- Can I see it before I pay?
+Good: yes, with your business name on it, the way a caterer sets out a tasting before anybody signs.
+Walk: after the deposit.
+Ours: type your business name into our home page and it’s on a real design in about two seconds, before you pay, and nothing goes live until you say so.
+- How long until it’s live?
+Good: a time tied to what you send.
+Walk: a shrug.
+Ours: about a week of getting your logo, photos, two main brand colors and prices.
+- Who answers when it breaks? You’ll be mid-appointment, gloves on, when a customer texts that your site won’t load.
+Good: a person with a name and a phone number.
+Walk: a ticket form.
+Ours: me, Lane. Call (636) 243-1021.Your business name on a real design takes about two seconds. Type it in and look at it on your phone, the way a customer would, before anybody asks you for a dollar. See your name on a design (https://websitedesignernearmenow.com/#make)
+If you run the business, you should own the website. Plans start at $149 a month with no setup fee, and after 12 payments the site is yours. Read the whole price, up front (https://websitedesignernearmenow.com/#pricing)
+Once you sign up, reply to our welcome email with your logo, your two main brand colors, phone photos of your real work and your real place, and your prices if you post them. We change everything that’s yours: colors, photos, services, the towns you work and your prices, or we take the prices off. It’s live in about a week of getting it all.
+
+## Should a web designer tell me the price before asking my budget?
+Yes, in writing, before any call. Most web shops won’t show a price until you’re on a video call sharing your budget, and then comes a 24-month lease where they hold the site and the domain. Ours is on the page: from $149 a month, 12 payments, then the site is yours, and $49 a month to keep it online with us after that.
+Need more than a small business website? We’re a website designer for any business in the US, from small business websites to big custom builds. The seven questions don’t change with the size of the job.
+People are asking
+
+### How should a website look?
+Like a well-run front counter: everything sits where the hand reaches for it. On a phone, that means your number big at the top of every screen, nothing to pinch or zoom, and real photos of your own work, not a stock picture of somebody else’s. Google’s web.dev (https://web.dev/articles/lcp) sets the bar for a good page at its largest image or text block showing in 2.5 seconds or less.
+
+## Frequently asked questions
+
+### How much should a website designer cost?
+Start with what the work pays. The Bureau of Labor Statistics (https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) puts median pay for web developers and digital designers at $47.85 an hour. Then ask for the whole price in writing, setup fee included. Ours has no setup fee: from $149 a month for 12 payments, then the site is yours.
+
+### What are some basic questions about web design?
+Three cover most of it. Who is it for: your customer on a phone, in a parking lot between errands. What do they need to do: see your work and call or book you. What gets in the way: slow photos, a small phone number, and pages that make them pinch and zoom. Design answers those three first.
+
+### What is one of the top mistakes to avoid with your website?
+Signing before you know who owns the domain. Everything else can be fixed later: the photos, the words, the colors. A domain in somebody else’s name can’t move registrars for 60 days after the owner’s name changes, under ICANN’s rules.
+
+### How often should a website be redesigned?
+When it fights how people use it, not just because it looks dated. If customers can’t find your number, can’t see recent work, or wait on a slow page, it’s time. Our plan covers small edits like text, hours and photo swaps for the first 12 months.
+
+### Who owns my website?
+Two parts, so ask about both: the domain and the site files. With us, the domain is registered in your name from the first day and goes with you if you leave. The site files stay ours until the 12 payments are made. Leave early, pay what’s left of the 12, and they’re yours.
+
+---
+
 # Quoted $1,500 for a Website? Find Out Whose Name It's In First
 URL: https://websitedesignernearmenow.com/blog/is-1500-a-good-price-for-a-website/
 Author: Lane Forman, Website Designer Near Me Now
