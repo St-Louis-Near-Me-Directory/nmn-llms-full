@@ -11,6 +11,79 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
+# Your Website Bill Is One Line. Your Tax Preparer Needs Four.
+URL: https://websitedesignernearmenow.com/blog/is-a-website-a-tax-write-off/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-22  |  Updated: 2026-12-22
+
+Q: Is paying for a website a tax write-off?
+A: It can be. The build and the part that keeps the site online can be treated differently, so your preparer needs them apart. Our bill shows the split: $149 a month for the first 12 payments, which carry the build, then $49 a month to keep it online. Ask your tax preparer how to treat each part.
+
+Which part of your website bill was the build?
+February, your preparer’s office, the space heater ticking by her feet. Her pen has stopped on a line that says Website Package and knocks on it twice. You lean in, flour in your cuticles, or hair color on your wrist, or bleach spots on your jeans from the morning’s houses, and read it with her. One line, one number, the same every month on your card statement. She needs four: the build, the domain, the hosting and the care.
+You don’t know. Nobody ever told you. The web company knows what the build cost. It just never printed it on your bill. Call it what it is: the one-line bill. It’s the same kind of line that rides on the 24-month leases where the web shop keeps the domain, and it leaves your preparer to work out what you bought. None of that is on you. Most web bills were never laid out with your preparer in mind.
+I’m not a tax preparer, and this isn’t tax advice. It’s what the bill should show, and what the IRS already wrote down.
+Start with what it wrote down about owners like you. In the IRS Statistics of Income table of what sole proprietors deduct (https://www.irs.gov/pub/irs-soi/23sp02is.xls), all nonfarm industries together, about 31.1 million returns deducted about $16.9 billion for meals.
+Every one of those lunches came with a receipt that lists what was on the plate. Does your website bill list what was in the build?
+
+## Is three years of hosting paid up front a write-off this year?
+December, kitchen table, the hosting renewal open on the laptop: one year, or three years up front at today’s price. Here’s the line almost nobody quotes on this question, from IRS Publication 538 (https://www.irs.gov/publications/p538): “An expense you pay in advance is deductible only in the year to which it applies, unless the expense qualifies for the 12-month rule.”
+In plain words: pay ahead for something that runs past the earlier of 12 months after it begins or the end of the next tax year, and it generally comes off over the years it covers, not the year you swiped the card. The IRS’s own example is a 3-year insurance policy, $3,000 paid, starting July 1: $500 deductible the first year, $1,000 in each of the next two, and the last $500 in the fourth.
+Three years of hosting looks like the same shape of bill. Whether it is, that’s your preparer’s call. Here’s the catch: if the renewal hides inside one Website Package number, nobody can tell which part was paid ahead. One more thing a one-line bill leaves out. Ask before you click it, not in February.
+Three steps, starting tonight:
+
+- Tonight: open last month’s card statement and find the web company’s line. One flat number, every month?
+- Tomorrow morning: send the web company the email below, word for word.
+- At your tax appointment: hand over the folder further down and ask two questions. “Do I write off the build this year or over time?” and “Does a prepaid hosting renewal fit the 12-month rule?”
+
+## What a $100 drop on the bill shows
+It shows where the build was hiding. This is our own bill, on our $149 plan:
+Payment 12 of 12  ·  your web company  ·  $149.00
+First payment after the 12  ·  your web company  ·  $49.00
+Our home page (https://websitedesignernearmenow.com/#pricing) says that instead of charging for the build up front, we spread it over your first 12 payments. Once the 12 are paid, keeping the site online with us is $49 a month. $149 less $49 is $100, and over 12 payments that gap adds up to $1,200: the build, plus the up to 30 minutes of small edits a month that come with your first 12 months. The $49 is what keeps it online.
+Why would your preparer care? Think about what you already buy. The $49 is like the light bill: used up every month. The build is closer to the oven in a bakery, the chair in a salon or the truck a mover drives: bought once, working for years. Which side a build falls on is her call. What you can hand her is the gap between $149 and $49, on paper, instead of a guess.
+Your lunch receipt says what you ate. Your web bill should say what you bought.
+
+## The one email that makes any web company show the split
+You’d never hand a customer a ticket that just says Color, or Move, or Wedding. At the salon the receipt printer chatters out the cut, the gloss and the toner on their own lines. On a mover’s invoice pad, the hours, the stairs and the boxes each get one. Ask any web company for the same, us included. Copy this and send it before anybody takes your card:
+Before I sign, please send me a sample invoice that lists the website build, the domain name, the hosting and the monthly care on separate lines, says how many months the agreement runs and what the monthly price becomes after that, gives the date the site goes live, and says whose name the domain is in.
+Your web company knows to the dollar what your build cost. Make it print the number. A company that won’t write that down before you pay won’t untangle it for your preparer in February.
+
+## What to hand your preparer, and how long to keep it
+A folder on the passenger seat, the cheap kind with the elastic band. Three things in it:
+
+- The invoice, with the build, the domain, the hosting and the care on their own lines.
+- The date the site went live, written on the invoice in pen.
+- The card statements, with every web payment circled.Why the paper and the statement both? IRS Publication 583 (https://www.irs.gov/publications/p583) says proof of payment, by itself, does not establish you’re entitled to a deduction, and to keep documents such as invoices to show you incurred the cost. The statement proves you paid. The invoice has to prove what you bought.
+Don’t shred that invoice with the rest of the year’s paper. If your preparer treats the build as property, the IRS page on how long to keep records (https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records) says to generally keep records relating to property until the period of limitations expires for the year you dispose of it. In the usual case, it says keep records for 3 years, counted from when the return was filed. So the build invoice stays in the folder as long as the site is up, then 3 more years after the return for the year it comes down.
+Then ask your tax preparer how to treat each part.
+See your business name on a real website before anybody asks you for a dollar. Type it in from your phone and it’s on the page in about two seconds. No meeting to book, and nobody asks for your budget. Put your business name on a design (https://websitedesignernearmenow.com/#make)
+If you run the business, the site is yours after twelve payments, and the bill drops to $49. Plans start at $149 a month with no setup fee, and the domain is registered in your name from the first day. See what each plan costs (https://websitedesignernearmenow.com/#pricing)
+If it looks like your business, sign up, then reply to our welcome email with your logo, your two main brand colors, phone photos of your work, your place and you, and your prices if you post them. We change everything that’s yours: colors, photos, services, the towns your customers come from and your prices, or we take the prices off. It’s live in about a week of getting it all, and that day is the date your preparer will ask for.
+People are asking
+
+### What do web design companies do?
+Two jobs, and they bill for both: the build, done once, and keeping the site online every month. Your site runs on Cloudflare’s network and we handle the settings, then we wire it up: your domain in your name, your Facebook and Instagram, and your Google listing pointed at the new site. Need more than a small business website? We’re a website designer for any business in the US, from small business websites to big custom builds.
+
+## Frequently asked questions
+
+### How much does it cost monthly to own a website?
+With us, plans start at $149 a month with no setup fee, for 12 payments, and then the site is yours. After that, keeping it online with us is $49 a month, and edits are $60 per half hour when you ask for one. The domain is registered in your name, and you pay for it.
+
+### How does an LLC owner pay themselves?
+That depends on how your LLC is taxed, and it’s a question for your preparer, not a web company. The part that touches your website: put the bill in the business’s name and pay it from the business card, so it lands on the business statement next to the rest of your business bills.
+
+### What if my LLC makes no money its first year?
+The bills still come, and the website is one of them. Keep the invoice and the card statement for every payment anyway, and write down the day the site went live. A slow first year is exactly when you don’t want your preparer guessing what a Website Package was.
+
+### What is the $800 LLC fee?
+It’s California’s. The California Franchise Tax Board (https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html) says every LLC doing business or organized in California must pay an annual tax of $800, due even if you aren’t doing business, until you cancel the LLC. Other states set their own fees. Keep that receipt in the same folder as the web invoice.
+
+### What if my old website bill never split out the build?
+Ask the company for an itemized invoice for what you already paid: the build, the domain, the hosting and the care on separate lines, with the date the site went live. Staple it to the card statements for your preparer. If they won’t split it, that tells your preparer something too.
+
+---
+
 # Meta Can Restrict Your Business Posts Without You Breaking a Rule
 URL: https://websitedesignernearmenow.com/blog/do-i-need-a-website-if-i-have-a-facebook-page/
 Author: Lane Forman, Website Designer Near Me Now
@@ -1020,7 +1093,7 @@ It depends on whose hours build it. Do it yourself and the cash cost is the buil
 A fair price is one you can see whole before you sign: the monthly number, how many months, the price after year one, and what you own at the end. If a company won’t show you the total until you’ve shared your budget on a video call, that tells you something about the rest of the deal.
 
 ### Is paying for a website a tax write-off?
-Ask your tax preparer about your own return. Here’s the test the IRS gives in its small-business tax guide, Publication 334 (https://www.irs.gov/publications/p334): to be deductible, a business expense must be “both ordinary and necessary.” The same guide lists advertising among the other expenses you may be able to deduct.
+Ask your tax preparer about your own return. Here’s the test the IRS gives in its small-business tax guide, Publication 334 (https://www.irs.gov/publications/p334): to be deductible, a business expense must be “both ordinary and necessary.” The same guide lists advertising among the other expenses you may be able to deduct. Full answer: Is paying for a website a tax write-off? (https://websitedesignernearmenow.com/blog/is-a-website-a-tax-write-off/)
 
 ### What is the cheapest business website builder?
 The lowest sticker isn’t always the cheapest to live with. Compare the yearly total, what the domain renews at after the first year, and the evenings you’ll spend building it yourself after a full day on your feet. Then ask the question that settles it: what do you keep if you leave?
