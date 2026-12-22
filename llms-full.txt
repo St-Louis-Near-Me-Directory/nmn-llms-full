@@ -78,6 +78,79 @@ No. A website doesn’t touch your Page, your followers or the reviews people le
 
 ---
 
+# Your Website Went Up Saturday. Will It Still Work on Day 15?
+URL: https://websitedesignernearmenow.com/blog/can-i-build-a-website-in-a-day/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-22  |  Updated: 2026-12-22
+
+Q: Can I build a website in a day?
+A: A page, yes. A site that brings calls takes longer: one big builder says a connected domain can take 24 to 48 hours to start working, and Google says crawling can take a few days to a few weeks. Ours goes live in about a week of getting your logo, photos, colors and prices.
+
+Saturday night, close to midnight, and you press Publish.
+The laptop fan has been whining since dinner. The coffee by your elbow went cold hours ago, next to the receipts you meant to sort. On the screen it finally looks done: your name across the top, your best photo, your phone number. You text the address to your sister, shut the lid and go to bed feeling, for once, caught up.
+Sixteen days later, a woman on her couch types that address into her phone. She’s ready to book. A white screen. A wheel that spins and spins. Then a gray line: the site can’t be reached. She sighs, goes back and presses the next name on the list.
+Nobody tells you. The phone just doesn’t ring that week.
+Builder ads promise a small business website in minutes. That’s the one-day promise. It sells you the part you can see on Saturday night and stays quiet about the clocks that start after it. It was built to sell plans, not to fill your week, and we’re against it. You run a business, a salon or a bakery or a moving company, not a web design studio, and every night at the laptop is a night that doesn’t come back.
+A one-day website is a lit OPEN sign on a street nobody can find yet.
+I learned that the slow way. I built my first website in 1995. It took me a whole day, by hand, and it still didn’t work right, so I hired a pro to make it work and look good. So here’s our Saturday part, labeled honestly: type your business name on our home page and you’ll see it on a real design in about two seconds, before anybody asks you for a dollar. The clocks after that are our job, not yours. Who owns the address? Our home page answers in one line: “You do. It’s registered in your name and you pay for it, so it’s yours from day one.” Questions? Call me: (636) 243-1021.
+
+## Day 15: when the address lets go of your site
+Back to the woman on the couch. Your site worked Sunday morning, when you checked it over breakfast. Two weeks later she got the white screen, and you got a quiet week.
+Here’s one way it happens. On one of the big builders, when you connect an address you bought somewhere else, the first record you add carries a long code. Its help center says that record “verifies you own the domain using a unique code,” and if it’s missing or entered incorrectly, the domain disconnects from your site after 15 days. One character off. Nothing breaks Saturday. Nothing breaks that week. Then it does, and the one-day promise never mentioned it.
+Four checks for tonight, on any builder, phone in one hand:
+
+- Turn off Wi-Fi and type your address exactly as it’s printed on your cards, your window or your truck. That’s how she’ll type it. Do it on Day 2, when the connection should be working, and again once Day 15 has passed.
+- Search your domain at ICANN’s lookup (https://lookup.icann.org/) and read whose company it’s registered with. If it’s the old web guy’s, fix it now: ICANN’s rules block a move to another registrar for 60 days after the owner’s name changes.
+- Open the domain’s DNS records where you bought it and match the long verification code to the one your builder shows, one character at a time.
+- Leave the MX records alone. The same page says MX records connect your email address, and deleting them could interfere with your email service. That’s the inbox your bookings and orders land in.Then send this to the owner down the street who bragged about building a site in an afternoon. That clock runs on a calendar nobody behind a counter is watching.
+
+## How long until a new website brings a call?
+Longer than the build. Here are the clocks, in plain words.
+
+- The sign: Saturday night. The page. It looks done the minute you press Publish, the way a lit sign looks open. It’s the only part the ad talks about.
+- The address: the next day or two. You copy a handful of codes and number strings into the company that sold you the address, then wait. One big builder’s help center says it can take 24 to 48 hours for the connection to start working properly.
+- Day 15: the address can let go. The one that empties your phone, above.
+- The map: a few days to a few weeks, maybe never. Google’s own help page (https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl) says crawling can take anywhere from a few days to a few weeks, and that asking for a crawl doesn’t guarantee you’ll show up in search results instantly or even at all.
+- Our clock: about a week. Live in about a week of getting your logo, photos, two main brand colors and prices. You read the real site on a private web address first, and nothing goes live until you say so.Nobody hurries Google’s clock, us included. What you control is whether the site is right when that wait starts, so the day Google finally comes down your street, the door opens.
+
+## Is it worth paying someone to build a website?
+It is if your hours are worth more on your own work than at a laptop.
+Here’s where the hours go: Sunday night at the kitchen table, the house asleep, your best photo stuck halfway uploaded, the first customer of the week due in the morning. And when you finally close the laptop, you’ve lit the sign. The address and the map are still ahead of you.
+Your business name on a real design takes about two seconds. Type it in and look at it on the phone in your pocket. No meeting to book, and nobody asks for your budget. Try your name on a design (https://websitedesignernearmenow.com/#make)
+If you own the business, own the website too. Plans start at $149 a month with no setup fee, and after 12 payments the site is yours. Read every price before you pick (https://websitedesignernearmenow.com/#pricing)
+Here’s our clock. Sign up and reply to our welcome email with your logo, two main brand colors, phone photos of your own work, and your prices if you post them. We change everything that’s yours, from colors and photos to services, towns and prices, or take the prices off. Before launch you get two rounds of changes, read on your phone between customers.
+
+## What a one-day site leaves for day two
+
+- Register the domain in your own name, before anybody builds anything.
+- Put your phone number at the top of every screen, big enough to hit with one thumb while the other hand holds a coffee.
+- Use photos of your own work, shrunk first. Full-size phone photos make a page crawl, and Google’s bar for a good page (https://web.dev/articles/lcp) is its biggest image or block of text on screen in 2.5 seconds or less.
+- Point your Google listing, Facebook and Instagram at the new site.
+- Ask Google to crawl it.The one-day promise leaves every one of those to you, a night at the kitchen table each. With us, everything but Google’s wait comes off your plate. We do the complicated for you, and we wire it up: the domain in your name, your Google listing, Facebook and Instagram pointed at the new site.
+People are asking
+
+### What if my LLC makes no money its first year?
+In California, it still owes. The Franchise Tax Board (https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html) says every LLC doing business or organized there must pay an annual tax of $800, due even if you are not conducting business, until you cancel the LLC. The first payment is due by the 15th day of the 4th month after you file with the Secretary of State. Other states set their own fees, so look yours up before the paperwork.
+
+## Frequently asked questions
+
+### How much does it cost monthly to own a website?
+With us, plans start at $149 a month for 12 payments, with no setup fee, and then the site is yours. After that, keeping it online is $49 a month, or take the files and host it anywhere you like. Edits after the first year are $60 per half hour.
+
+### Can ChatGPT actually create a website?
+It can build one. OpenAI’s help center (https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) says ChatGPT Sites lets you create, preview, publish and share websites, on Plus and Pro accounts and Business and Enterprise workspaces. It also says Sites does not register a domain for you: you must already own one and be able to change its DNS records. The address clock is still yours.
+
+### What do web design companies do?
+Ours does the parts a one-day page leaves on your kitchen table: your domain registered in your name, your phone number big at the top of every screen, your photos cropped to fit, and your Facebook, Instagram and Google listing pointed at the new site. You pick the design and say yes. We do the rest.
+
+### What are the top 10 web design mistakes to avoid?
+Whatever you sell, three cost the most calls. A domain in somebody else’s name, since ICANN’s rules block a move to another registrar for 60 days after the owner’s name changes. Full-size phone photos that miss Google’s 2.5 second bar. And deleted MX records, which can interfere with the email your bookings and orders arrive in.
+
+### What is the $800 LLC fee?
+It’s California’s annual LLC tax. The Franchise Tax Board says every LLC doing business or organized in California must pay $800 a year, until it’s canceled. Other states charge their own amounts, so check yours before you file.
+
+---
+
 # Walk Away If Your Web Designer Says These Five Words
 URL: https://websitedesignernearmenow.com/blog/questions-to-ask-a-web-designer/
 Author: Lane Forman, Website Designer Near Me Now
