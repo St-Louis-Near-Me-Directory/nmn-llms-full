@@ -3,11 +3,72 @@
 Website Designer Near Me Now is a website designer for any business, anywhere in the US: small business websites and bigger custom builds (it builds new sites; it does not repair old ones). An owner types their business name on the home page and sees it on a real design before paying.
 Plans: Active $149 a month, Static $199 a month, WOW $297 a month. No setup fee. Just 12 payments, then the site is yours. Leave early? Pay what's left of the 12. After the 12 payments: hosting is $49 a month, edits are $60 per half hour, and if you move on you get the files.
 Every plan includes a logo (five options to choose from), a domain registered in the owner's name, email forwarding, hosting on Cloudflare's network, and up to 30 minutes of small edits a month for the first 12 months. Not on any plan: an online store, a photo shoot, ad spend, or a mailbox subscription.
-Designs: roofing, plumbing, heating and cooling, electrical, auto repair, concrete, tree service, patio and outdoor living, kitchen remodeling, painting, nail salon, pet grooming, hair salon, braiding and natural hair, barber shop, lawn care, auto detailing, house cleaning, commercial cleaning, carpet cleaning, flooring, gutter, moving company, handyman, bakery, cafe, general contractor, home builder, pressure washing, event venue, photography, DJ, catering, junk removal, fence and deck, personal training.
+Designs: roofing, plumbing, heating and cooling, electrical, auto repair, concrete, tree service, patio and outdoor living, kitchen remodeling, painting, nail salon, pet grooming, hair salon, braiding and natural hair, barber shop, lawn care, auto detailing, house cleaning, commercial cleaning, carpet cleaning, flooring, gutter, moving company, handyman, bakery, cafe, general contractor, home builder, pressure washing, event venue, photography, DJ, catering, junk removal, fence and deck, personal training, CPA and tax prep.
 Owner: Lane Forman. A registered fictitious name of Popular Products Club, LLC. 12685 Dorsett Rd 31367, Maryland Heights, MO 63043. Phone (636) 243-1021.
 
 Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignernearmenow.com/blog/
 
+
+---
+
+# Your Domain’s Reset Email Goes to the Web Guy Who Quit
+URL: https://websitedesignernearmenow.com/blog/do-i-own-my-domain/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-23  |  Updated: 2026-12-23
+
+Q: Do I actually own my domain?
+A: Only if your name is on the registrant line. The registrant is the one who enters into a contract with the registrar, and ICANN’s rules send the expiration notices and the yearly data reminder to the registered name holder. If your web guy registered it in their name, the contract and every warning belong to them.
+
+“I’ll put the domain in my name for now. Easier that way.”
+Maybe not those exact words, but you remember the handshake, and you remember being glad somebody else would deal with it. Years later, on a Saturday morning, coffee going cold beside the laptop and the first customer due at nine, all you want is your new hours on your own website. You open the registrar, hit “forgot password,” and the screen shows you where the reset email went: one letter, a row of stars, and the tail end of a company name you half remember. His. From a business he ran before he stopped answering your calls.
+You’d have company. ICANN received 2,104 Transfer complaints about domain registrars in 2025, per its own compliance dashboard (https://compliance-reports.icann.org/compliance/dashboard/2025/complaints-approach-process-registrars.html). ICANN files them (https://compliance-reports.icann.org/compliance/dashboard/2025/1225/top-5-by-volume.html) under rules “related to the transferring of domain names from one registrar to another, and to modifying Registrant information.” Moving a domain, or changing whose name is on it.
+Of those 2,104, about 4 in 5 were closed before a first inquiry or notice went out, so plan on the login in your own hands, not on a complaint form.
+That’s the “in my name for now” deal, and we’re against it. It was built for whoever keeps the login, not for the owner whose name the customers say out loud. It feels like help for years. Then one Saturday it’s a wall.
+Here’s the tell nobody mentions: if you’ve never once gotten an email about your own domain, somebody else has been getting them for you. ICANN’s rules send the expiration notices, and a yearly reminder to check the registration details, to the registered name holder.
+Ask us who owns the domain and our home page answers in one line: “You do. It’s registered in your name and you pay for it, so it’s yours from day one.” Leave us someday and we send you a copy of the settings and keep them running for 60 days, so your email keeps working while you move.
+
+## Why can’t I look up who owns my domain?
+Because the rules let the registrar hide it. Since 21 August 2025, ICANN’s Registration Data Policy (https://www.icann.org/resources/pages/registration-data-policy-2024-02-21-en) lets a registrar redact when it has a commercially reasonable purpose, and Registrant Name is on the list it must then leave out. The public screen has to say the value is redacted. So you type your domain into lookup.icann.org (https://lookup.icann.org/), scroll down a plain white page to where a name belongs, and read a word that tells you nothing. Your name or his, it looks the same.
+One line does help. ICANN’s FAQ for registrants (https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en) says the “Registrar” field shows who your registrar is. Write that company down. It holds the account, and it’s who you contact to change the name on it.
+
+## Get the login before you need it
+Ask the web guy for two things, in writing: the registrar account login, and a change of registrant into your name. Send this, word for word, from the car between customers if that’s where you are:
+Hi [name], please send me the login for the [registrar] account that holds [yourdomain.com]. Please also start a change of registrant there, to [your business name], with [an email you control] as the registrant email. [Registrar] will email you to confirm. Please approve it within the days it gives you. Thanks.
+When the login lands, open it and read three lines: registrant name, registrant email, expiration date. Your name or your company’s on the first one? It’s yours. His? You found out on a quiet week, which is the cheap way.
+
+## What if he never answers?
+Then go around him. Skip the hold music and email the company the lookup named, so there’s a record, say you own the business the domain is named for and the listed registrant can’t be reached, and ask for its written instructions. ICANN’s registrant benefits page (https://www.icann.org/resources/pages/benefits-2013-09-16-en) says registrants are entitled to instructions explaining a registrar’s processes, transferring and restoring included.
+Know the clocks before you start:
+
+- A change of registrant waits on a yes from the registered name holder, usually by email. If that yes doesn’t come within the days the registrar sets, never more than 60, the change doesn’t go through.
+- Once the name is yours, moving it to another registrar takes an Auth-Code, also called a transfer code. Your registrar must hand it over within five calendar days of your request.
+- Changing the registrant locks the domain at its registrar for 60 days, unless the registrar offers an opt-out.
+- A registrar can charge a transfer fee, but it can’t deny a transfer because that fee hasn’t been paid.Denied for a reason you don’t agree with? ICANN’s FAQ says to submit a formal Transfer Complaint with ICANN. Its complaint page (https://www.icann.org/compliance/complaint) lists a Transfer complaint for “the transfer of a domain name to a different registrar and/or registrant.” That’s the row those 2,104 landed in, and you know how most of them ended.
+File it if you have to. Check tonight so you don’t.
+See your name on the next site before you pay. Type your business name and it shows up on a finished design in about two seconds, right on your phone. Try it with your business name (https://websitedesignernearmenow.com/#make)
+If you run the business, the domain should say so. We register it in your name, and after 12 payments the site is yours too. See the whole price up front (https://websitedesignernearmenow.com/#pricing)
+Pick a design and sign up, then reply to our welcome email with your logo, your two main brand colors, your prices if you post them and a handful of phone photos: the work, your place, you. We change everything that’s yours, your name, your phone, the towns you work, your services and your prices, or we take the prices off. The new site is live in about a week of getting it all.
+People are asking
+
+### What should you avoid in your domain name?
+Avoid anyone’s name but yours on the registration, and avoid a registrant email that lives on the same domain. ICANN’s expiration policy has the registrar send one more expiration notice within five days after the name expires. If your email rides on that dead domain, that notice has nowhere to land.
+
+## Frequently asked questions
+
+### Do I need LLC in my domain name?
+No. ICANN defines a registrant as an individual or entity, so the name on the registration can be yours or your company’s, and the address itself can be any name you like. Pick the one customers already say. Whether to form an LLC is a question for your accountant.
+
+### What is the best ending to a domain name?
+Usually .com, the one customers type from memory. The company that runs .com registration services announced its annual wholesale fee for each new and renewal .com goes from $10.26 to $10.97 effective Nov. 1, 2026. Whatever the ending, whose name sits on it matters more.
+
+### How much does it cost monthly to own a website?
+Two bills. The domain is the small one: a .com’s wholesale fee is $10.97 a year. The site with Website Designer Near Me Now starts at $149 a month, no setup fee, 12 payments, then it’s yours, and $49 a month to keep it online with us. Moving on instead? We hand you the files.
+
+### What is a cool domain name?
+Short, easy to say on the phone, spelled the way customers say it, and registered in your name. Short beats clever when someone types it with one thumb in a checkout line.
+
+### What happens to my email if my domain expires?
+It can stop. Under ICANN’s expiration policy, the registrar interrupts the domain’s DNS for a stretch after it expires, so the site and any email on that domain go quiet. After deletion, most endings offer a 30-day redemption period, often with an extra fee to restore it.
 
 ---
 
