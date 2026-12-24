@@ -3,11 +3,74 @@
 Website Designer Near Me Now is a website designer for any business, anywhere in the US: small business websites and bigger custom builds (it builds new sites; it does not repair old ones). An owner types their business name on the home page and sees it on a real design before paying.
 Plans: Active $149 a month, Static $199 a month, WOW $297 a month. No setup fee. Just 12 payments, then the site is yours. Leave early? Pay what's left of the 12. After the 12 payments: hosting is $49 a month, edits are $60 per half hour, and if you move on you get the files.
 Every plan includes a logo (five options to choose from), a domain registered in the owner's name, email forwarding, hosting on Cloudflare's network, and up to 30 minutes of small edits a month for the first 12 months. Not on any plan: an online store, a photo shoot, ad spend, or a mailbox subscription.
-Designs: roofing, plumbing, heating and cooling, electrical, auto repair, concrete, tree service, patio and outdoor living, kitchen remodeling, painting, nail salon, pet grooming, hair salon, braiding and natural hair, barber shop, lawn care, auto detailing, house cleaning, commercial cleaning, carpet cleaning, flooring, gutter, moving company, handyman, bakery, cafe, general contractor, home builder, pressure washing, event venue, photography, DJ, catering, junk removal, fence and deck, personal training, CPA and tax prep.
+Designs: roofing, plumbing, heating and cooling, electrical, auto repair, concrete, tree service, patio and outdoor living, kitchen remodeling, painting, nail salon, pet grooming, hair salon, braiding and natural hair, barber shop, lawn care, auto detailing, house cleaning, commercial cleaning, carpet cleaning, flooring, gutter, moving company, handyman, bakery, cafe, general contractor, home builder, pressure washing, event venue, photography, DJ, catering, junk removal, fence and deck, personal training, CPA and tax prep, daycare, pest control, towing.
 Owner: Lane Forman. A registered fictitious name of Popular Products Club, LLC. 12685 Dorsett Rd 31367, Maryland Heights, MO 63043. Phone (636) 243-1021.
 
 Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignernearmenow.com/blog/
 
+
+---
+
+# She Pressed Your Name. Google’s AI Now Sends Her to Your Website
+URL: https://websitedesignernearmenow.com/blog/will-websites-go-away-with-ai/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-24  |  Updated: 2026-12-24
+
+Q: Will websites go away with AI?
+A: No. SEO consultant Lily Ray compared 64 “best software” searches in Google’s AI Overviews. In June, 37% of the cited sources were lists where a company included its own product. By December, 2%. Companies’ own product pages and homepages rose from 12% to 45%. The AI is pointing at websites, not past them.
+
+Her thumb stops on your name at a quarter to ten.
+She’s on the couch with the TV muted, phone a few inches from her face, and she just asked Google who’s good at what you do. There you are in the answer. She presses your name, and it opens onto a Facebook page last posted in March. Her thumb slides back up to the next name.
+That’s exactly where Google just moved. SEO consultant Lily Ray ran the comparison on 64 “best software” searches in Google’s AI Overviews, June against December, and sorted what the AI cited:
+
+- Lists a company wrote about itself, usually with its own product at number one: 37% of the sources in June. 2% by December.
+- The companies’ own product pages and homepages: 12% in June. 45% by December.On her phone, that’s your name opening onto somebody’s list, or onto your own front door. Screenshot those two lines. They’re your answer to the next person who tells you websites are dead. The page Google’s AI started sending people to is the one owners were told they didn’t need: the company’s own.
+
+## What did Google’s AI actually change?
+It stopped sending people to the list and started sending them to the business. Ray wrote that most of the jump appears to come from Google pointing each company’s name in the AI answer straight at that company’s own site. Rajan Patel, Google’s vice president of engineering for Search, answered her in public: “Yes, lots of changes over the course of the year to improve here.”
+Her searches were software, things like “best payroll software,” not “best bakery near me.” We build websites, so you’d expect us to stretch that. We won’t: nobody should tell you those numbers are about your street. What they do show is which way Google’s AI is pointing. One agency tracking 783 business sites it manages saw search visits to their blog pages fall a median 53% in two years; home pages, 8%. So no, websites aren’t going away with AI.
+Then comes the pitch, after close. You’re sweeping a drift of hair out from under the barber chair, scraping dough off a steel table with your forearms dusted white, or sitting in the truck with the engine ticking.
+Get into the “best of” roundup. Get on the big lead site. Get onto the lists the AI reads. And lately: websites are dying, so don’t waste money on one.
+That’s the list game, and it only ever sold one thing: a front door you rent. You get your name in row six, five competitors above you on the same little screen, a bill every month to stay there. Stop paying and your row is gone by morning. And it eats your nights: one more profile to fill out, one more login, one more sales call during the lunch rush. You didn’t fall for anything. You were told it was the only way in.
+Google’s AI didn’t kill the website. It killed the shortcut around it.
+
+## What should your name open onto?
+A page that’s yours, with everything she needs to call. Run the two-screen test tonight, in about five minutes:
+
+- Screen one: what she sees now. Search your business name, then ask Google who’s good at what you do in your town. Where does your name open: your own site, a list, that Facebook page, or nothing? Screenshot it.
+- Screen two: what she could see. Type your business name on one of our designs. In about two seconds your name is across the top of a real design. No meeting, and nobody asks your budget. Screenshot that too.
+- Put them side by side. Which one would you call at a quarter to ten?Screen two is our whole offer. Its terms, in writing: from $149 a month, no setup fee, the site yours after 12 payments, and the domain in your name from the first day. When you leave, it leaves with you.
+Then check the one thing the list game never mentions: whose name your web address is registered in. Type it into ICANN’s lookup tool (https://lookup.icann.org/en). If the name is hidden, ask whoever bills you for the domain to show you the registrant in writing. If it isn’t you, you’re still renting your front door, just from a different landlord.
+We do the wiring: your Facebook and Instagram, your Google listing pointed at the new site. You run the shop. The settings are our job. Your Google profile only gets her halfway: one box in a stack of three, same stars, same buttons, Google’s uniform. Your site is where you dress yourself.
+
+## Are local searches still sending people to websites?
+Yes, by that same agency’s count: in its Google data, local searches brought business websites 66% of the clicks they brought in 2023, and how-to searches 14%. It says its sites aren’t a random sample of the web.
+You can feel that split. One person at a desk types “how to fix a leaky faucet,” reads the AI’s answer and closes the tab. Another stands in her kitchen in wet socks, water spreading across the floor, typing “plumber near me” with dripping fingers. The first click is vanishing from websites. The second one still happens, and it lands on somebody’s front page. The list game wants that front door to be theirs, with you in row six.
+See the page your name would open onto, before you pay a dollar. Pick a design close to what you do, type your business name, and look at it on your phone. Put your name on a design (https://websitedesignernearmenow.com/#make)
+If you run the business, you should own its front door. After 12 payments the site and its files are yours. Keep it online with us for $49 a month after that, or take the files and go. See the whole price (https://websitedesignernearmenow.com/#pricing)
+Like what you see? Sign up, then reply to our welcome email with your logo, your two main brand colors, your prices if you post them, and the photos you already show people: the fresh fade, the three-tier cake, the new roof from the street. We change everything that’s yours, your services, the towns you work and your prices, or we take the price blocks out. It’s live in about a week of getting it all.
+Then, when her thumb stops on your name at a quarter to ten, there’s a page of yours behind it.
+People are asking
+
+### Can a business survive without a website?
+Some do, on word of mouth alone. But a referral is only a name until somebody types it into a phone. By December, 45% of the sources Google’s AI cited in Ray’s software searches were the companies’ own pages, up from 12% in June. A name with no site behind it gives that answer nowhere to send her.
+
+## Frequently asked questions
+
+### Are websites still relevant?
+The page with your name on it is holding up better than the pages around it. In one agency’s Google data, a blog page in the same search position kept a median 27% of its old click rate after three years. Home pages kept 72%.
+
+### Is it worth having a website anymore?
+Yes, if it’s yours. A spot on somebody else’s list can shrink fast: in Ray’s searches, lists companies wrote about themselves went from 37% of the sources Google’s AI cited to 2% in about six months. A site on a domain registered in your name stays where you put it.
+
+### What can I use instead of a website?
+Nothing you own outright. A Google Business Profile, a Facebook page and a spot on a lead site can all help her find you, but each one is a front door you rent, under somebody else’s rules. We point your Google profile at your new site, on a domain in your name.
+
+### Is it worth having a website for a small business?
+It is when the price has an end and the address is yours. After 12 payments, ours is yours. For the first 12 months the plan covers up to 30 minutes of small edits a month: your hours, a new photo.
+
+### Do you really need a website?
+If people look you up before they call, yes. In the same agency’s data, blog pages drew 20% of search visits but only 3% of the search leads it could trace to a first page. Most of the traffic that left was never the traffic that calls.
 
 ---
 
