@@ -11,6 +11,91 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
+# You Get Paid After the Milk Guy: How LLC Owners Pay Themselves
+URL: https://websitedesignernearmenow.com/blog/how-does-an-llc-owner-pay-themselves/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-24  |  Updated: 2026-12-24
+
+Q: How does an LLC owner pay themselves?
+A: Most LLC owners take an owner’s draw: they move money from the business account to their own. The IRS says the individual owner of a single-member LLC generally isn’t its employee and pays self-employment tax on the profit instead. Payroll comes in when the LLC elects S corporation status, which requires reasonable compensation as wages before other distributions.
+
+The milk guy gets paid Tuesday. The roaster gets paid on the 15th. The landlord gets paid on the 1st. You get paid whenever there’s something left.
+
+Sunday night. The chairs are upside down on the tables, the grinder is brushed out, and the room smells like spent grounds and the bleach water in the bus tub. The tip jar sits tipped out on the counter in damp ones, waiting to be split. Your thumb hangs over the transfer button on the business account while you guess at a number. Too much and the roaster’s payment bounces. Too little and your own rent comes up short.
+
+That guess is your paycheck. And ahead of you in line sits one bill that never ends: the website you’ve paid on since the week you opened.
+
+## The Sunday transfer, in the right order
+
+For a one-owner LLC on default tax rules, the order is:
+
+- The bills due this week. Milk, beans, cups and lids, the roaster, rent, the website.
+- The tax pile. About 14% of the week’s profit, plus your best guess at income tax, into a separate account you don’t touch.
+- You. What’s left is your draw. Move it to your own account and write it down.
+Why 14%? The IRS sets the self-employment tax rate at 15.3%, 12.4% for Social Security and 2.9% for Medicare, and applies it to 92.35% of your self-employment earnings. Multiply the two: about one in seven dollars of profit. A week that leaves $1,000 of profit puts $141.30 in that pile. Every dollar the website takes in step one never even reaches it, or you.
+
+Leave every dollar in the business account and you still owe on it: the IRS taxes the profit, not the transfer.
+
+## Two IRS rules that put money back in step three
+
+You can skip the January check. Estimated payments come due April 15, June 15, Sept. 15 and Jan. 15 of the following year, and the January one covers your holiday rush, due when the tip jar is light. IRS Publication 505 says if you file your return by January 31 and pay the rest of the tax you owe, you don’t need to make the January 15 payment.
+
+The tip jar has its own credit. Hire your first barista and, as the employer, you pay Social Security and Medicare on the tips they report. The IRS gives food and beverage places a way back: Form 8846 claims a credit for those taxes. Ask your tax preparer about it the first quarter you have tipped staff.
+
+## How much should you take out of an LLC?
+
+Whatever step three leaves you. The tax pile isn’t up for debate, so the honest way to pay yourself more is a shorter list in step one. The espresso machine loan ends. Milk and beans never end, and shouldn’t. The bills to cut are the ones that charge forever for something that should have been finished years ago, because each one gets paid in step one, before the tax pile and before you.
+
+Quick check: what’s the last payment on your website? If you can’t name the month, it doesn’t have one. That’s the builder that bills until you stop paying, then takes the site down with it. The agency lease that keeps your domain in its name. The web guy who built it, quit answering, and kept the logins. That’s the rent game, and it was built for the seller, not for you. Then the hours: Sunday nights fighting a builder, your latte art photo snapping back where it was, unpaid. You run a cafe, not a web design studio.
+
+## A website bill with a last payment
+
+Ask any web designer three things before you sign: whose name is the domain in, which payment is the last one, and what do I walk away with if I leave? Our answers: Website Designer Near Me Now starts at $149 a month, with no setup fee. Your domain is registered in your name from the first day. Just 12 payments, then the site is yours, and if you leave early you pay what’s left of the 12. Do the math on the counter: 12 payments from $149 is $1,788, and then nothing is left to pay for the build. After payment 12 the line drops to $49 if we keep it online, so $100 a month moves from step one of your Sunday list to step three. Yours. Or we hand you the files.
+
+Type your cafe’s name and see it on a real design in about two seconds, before anybody asks you for a dollar. No budget question. Put your cafe’s name on it (https://websitedesignernearmenow.com/?t=cafe#make)
+
+If you run a cafe, this is the bill with an end: 12 payments, and the site is yours. After the 12th, it’s $49 a month only if we keep it online, or we hand you the files. See how the 12 payments work (https://websitedesignernearmenow.com/#pricing)
+
+After you sign up, you reply to our welcome email with your logo, photos of the bar and pastry case, your two main brand colors, and your menu prices if you post them. We change everything that’s yours: your name, your phone, the neighborhoods you serve, your services and your prices, or we take the prices off. You’re live in about a week of getting it all.
+
+## When the tax pile comes due
+
+The IRS says individuals, including sole proprietors, partners and S corporation shareholders, generally have to make estimated tax payments if they expect to owe $1,000 or more when they file. You figure them on Form 1040-ES. A short payment can bring a penalty even if you’re due a refund. That’s why the pile lives in its own account, away from the register.
+
+The draw itself isn’t taxed, and it isn’t a deduction. IRS guidance for sole proprietors, which is how a one-owner LLC is taxed by default, says you can’t deduct your own salary or any personal withdrawals you make from your business. Take out $500 or $50,000: the tax lands on the profit either way.
+
+## Payroll or a draw: which one is yours?
+
+If you own a one-person LLC and never filed a tax election, it’s a draw. The IRS treats it as part of your own tax return and says the individual owner generally isn’t an employee of the LLC. Two owners or more? By default the IRS treats a multi-member LLC as a partnership, and it says plainly that partners are not employees. Each of you takes draws.
+
+Payroll enters when the LLC changes how it is taxed. Once a qualifying LLC elects S corporation status, S corporation rules apply: the IRS says it must pay a shareholder who works in it “reasonable compensation” before it makes other distributions. You go on payroll first, with withholding, and take what’s left as a distribution.
+
+Hiring changes one more thing. The IRS says a single-member LLC is required to use its own name and employer identification number (EIN) for reporting and payment of employment taxes, even when its profit lands on your personal return.
+
+## Frequently asked questions
+
+### Can the owner of an LLC pay himself through payroll?
+
+Yes, once the LLC elects S corporation status. A single-member LLC on default rules is part of the owner’s tax return, and the IRS says its individual owner generally isn’t its employee. Elect S corporation status and the IRS requires reasonable compensation as wages before other distributions.
+
+### Do I have to pay taxes if I pay myself from my business?
+
+Yes, but not because of the transfer. A default LLC owner owes tax on the business’s net earnings whether the money moves or stays put. Self-employment tax is 15.3% once net earnings reach $400.
+
+### What percentage should a business owner pay himself?
+
+Start from what’s left after the bills and a tax set-aside, not a percentage someone quoted you. For an S corporation salary, the IRS lists factors instead, among them your duties and responsibilities, the time and effort you put in, and what comparable businesses pay for similar services.
+
+### What are the disadvantages of an LLC?
+
+On default tax rules, one is self-employment tax: 15.3% on your net earnings, not just on what you take home. The rules also vary by state, and the IRS itself tells owners to check with their state.
+
+### When does the website bill come off my list?
+
+With Website Designer Near Me Now, after 12 payments: plans start at $149 a month with no setup fee, and then the site is yours. Keeping it online with us after that is $49 a month, or we hand you the files.
+
+---
+
 # She Pressed Your Name. Google’s AI Now Sends Her to Your Website
 URL: https://websitedesignernearmenow.com/blog/will-websites-go-away-with-ai/
 Author: Lane Forman, Website Designer Near Me Now
@@ -358,7 +443,7 @@ Two jobs, and they bill for both: the build, done once, and keeping the site onl
 With us, plans start at $149 a month with no setup fee, for 12 payments, and then the site is yours. After that, keeping it online with us is $49 a month, and edits are $60 per half hour when you ask for one. The domain is registered in your name, and you pay for it. Full answer: How much does it cost monthly to own a website? (https://websitedesignernearmenow.com/blog/monthly-cost-to-own-a-website-bakery/)
 
 ### How does an LLC owner pay themselves?
-That depends on how your LLC is taxed, and it’s a question for your preparer, not a web company. The part that touches your website: put the bill in the business’s name and pay it from the business card, so it lands on the business statement next to the rest of your business bills.
+That depends on how your LLC is taxed, and it’s a question for your preparer, not a web company. The part that touches your website: put the bill in the business’s name and pay it from the business card, so it lands on the business statement next to the rest of your business bills. Full answer: How does an LLC owner pay themselves? (https://websitedesignernearmenow.com/blog/how-does-an-llc-owner-pay-themselves/)
 
 ### What if my LLC makes no money its first year?
 The bills still come, and the website is one of them. Keep the invoice and the card statement for every payment anyway, and write down the day the site went live. A slow first year is exactly when you don’t want your preparer guessing what a Website Package was.
