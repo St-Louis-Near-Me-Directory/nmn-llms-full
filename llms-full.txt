@@ -2330,714 +2330,539 @@ At most web shops, no: you won’t see a price until you’re on a video call sh
 
 ---
 
-# HVAC website design: The furnace won't light. Which website gets the call?
+# HVAC website design: Her furnace quit. Your website already said No heat?
 URL: https://websitedesignernearmenow.com/hvac-website-design/
 Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-24  |  Updated: 2026-12-25
+Published: 2026-12-24  |  Updated: 2026-12-27
 
 Q: What makes a good HVAC website?
-A: A good HVAC website answers the panic before the caller has to ask. The problem in big words for the season, no heat or no AC. Your number on every screen, one press to dial. The towns you cover. A plain promise of when a person picks up. It’s built for the phone first, because that’s what’s in their hand.
+A: One that makes her realize you’re the only one to call. On our heating and cooling design, the front page reads the weather and asks her question first, No heat? or No AC?, the dial runs her night forward, and your number dials with one press from every screen.
 
-Two kids asleep in their hats. A furnace that clicks and won’t light. It’s the first hard freeze in Arnold, and their mom stands in the hallway with her phone and opens two heating and cooling sites. One shows a smiling tech, a row of brand logos and a phone number in small gray type at the bottom. The other says NO HEAT? in letters she can read without her glasses, with a red button that dials.
+Her breath shows in her own kitchen.
 
-She calls the second one. You never hear about that call. It just doesn’t come.
+The furnace clicked and went quiet hours ago. The kids are asleep under a quilt in their knit hats, and she opens your website in the dark. It already knows. The front page read the night’s weather and asks her question in letters she can read without her glasses: No heat? Under it: Coat on in your own kitchen? She is. She tells your dial when the heat quit and how cold it is outside, and it runs her night forward to 3 a.m. Then she presses Call now.
 
-Nobody looks up a furnace company while the furnace is working.
+Your phone buzzes on a basement floor. You’re on your knees at somebody else’s furnace, flashlight in your teeth, the burners just lit in a blue row and the first burn of dust coming off them. You wipe your hand on your jeans and answer. She already knows what you charge to come out tonight and how cold her house gets by morning. All that’s left to say is when you’ll be there.
 
-That afternoon you’d told the guy at the supply house counter, “I’ll get to the website in the slow season.” He laughed, because he can count: St. Louis averages 85 nights below freezing and 47 days over 90, by the National Weather Service’s 1991-2020 count. The weeks between are tune-up season.
+That’s what owning our heating and cooling design feels like.
 
-The slow season was never what held your site back. The usual way of getting one is. Most web shops won’t show you a price until you’re on a video call sharing your budget, and then comes a 24-month lease where they hold the site and the domain. Build it yourself and read the exit door first: one big website builder’s own help page says that when you cancel, a “Website expired” message appears on your site from any of your domains. Your name, on a dead page, the night somebody finally looks you up.
+You know the other version. Same freeze, same kitchen, cold fingers on a phone. She finds a shop whose site already says No heat? and dials with one press, and the furnace you tuned up last fall gets lit by his tech before morning. His hands aren’t steadier than yours. His website just answered her first.
 
-Ours runs the other way. Type your company’s name and see it on our heating and cooling design in about two seconds, on your phone, between calls. On the $149 plan, it’s 12 payments and the site is yours. Leave after 3 and you pay the other 9, and the domain goes with you either way.
+## An HVAC website that reads the weather before she calls
 
-## Our HVAC website design, live right now
+That’s the front page of our heating and cooling design, word for word. It reads today’s St. Louis weather. On a freezing night it opens on Cold out? No heat? On a July afternoon it turns itself to Hot out? No AC? Two buttons let you watch it switch: See it in January. See it in July.
 
-Dial Tone Heating & Cooling is made up, and it’s set in St. Louis because we are. The site is real, and it’s built for the two calls you get all year: no heat and no AC. Yours gets your name and your towns, wherever you work.
+Under it, the dial: How cold will it get in here? She tells it when the heat quit and how cold it is outside. It runs her night forward to 3 a.m., in numbers big enough to read across the room.
 
-- The headline reads the weather. The demo’s front page reads today’s St. Louis weather from the National Weather Service at Lambert airport, so a freezing night opens on NO HEAT? and a hot one turns to the no-AC side.
+The dial: the heat quit at nine, 19 outside, and her kitchen at 3 a.m.
+And WOW opens on a film of that night. A mother sits up in the dark wrapped in a quilt, frost on the window, her breath showing, her kids asleep beside her in knit hats. A row of blue flame lights in a basement. Then morning: all three asleep on the couch, still in their coats, a mug steaming on the side table. In July the film turns. An old man sweats through his undershirt beside a box fan, and by evening he’s asleep in a clean white T-shirt with a glass of ice water by the bed.
 
-- Help paying, and an insurance check. A table of the programs that help St. Louis families pay for heat, cooling and repairs, and a sample certificate of insurance to hold up against the next company’s.
+One more press, Hear Linh pick up, and she hears the call before she makes it: “Dial Tone, this is Linh. No heat. Okay. Is anybody in the house very little, or very old?” Further down, a sample certificate of insurance and one line she reads twice: Linh sends ours before the van pulls up. And at the bottom of every screen, two buttons: Call now. Text a photo of it.
 
-- On WOW, it comes alive in both seasons. In the cold, a short film of a dark bedroom, frost on the window, and the dial runs her night forward to 3 a.m. In the heat, the film turns to an orange afternoon, a box fan pushing hot air at a man sweating through his undershirt, and the dial runs the day forward instead. WOW also adds a day picker for tune-ups and other visits that can wait, and a hiring form for techs and night dispatchers.
+Let the shop with the billboard wonder who got her call.
 
-## What is the best website design for HVAC companies?
+## Three ways to answer the coldest night
 
-The best one is built for the moment the call happens, not the day the site gets approved. The person looking you up is cold or sweating, on a phone, often in the dark. So the problem goes up top in big words, your number sits on every screen and dials with one press, and the towns you cover are in plain sight. A stock photo and a row of brand logos don’t answer anything.
+Dial Tone Heating & Cooling is made up, and so are Linh, Darnell and their shop on New Halls Ferry in Florissant. Every phone below is our heating and cooling design with its name where yours goes.
 
-Then it has to look like you. We change everything that’s yours: your name, your phone, the towns you work, your services and your prices. Your own photos go in too. The van in your driveway, the tech on a ladder in sleet, the system you swapped out last week.
+WOW is the one with the film, the dial and Linh’s voice: $297 a month, about ten dollars a day, for the page she judges you by with her coat on, before your tech ever comes down her basement stairs.
 
-## Four questions to ask any web designer before you pay
+You didn’t learn to bring a dead furnace back in a freezing basement so you could spend your nights learning web design.
 
-Shortlist two or three. Talk to each one the way you’d talk to a new supplier, say plainly what you want, and write down what they say back.
+## You light the furnace. We build the site.
 
-- “Whose name is the domain registered in?” If it isn’t yours, your address belongs to them. Ours is registered in your name from the first day.
+So skip the nights. We do the complicated for you: the design, the film, the dial, your number on every screen, a domain registered in your name, the settings that keep it running. You keep doing what people pay you for: the row of blue flame, the blower kicking on, the first warm air hitting the vent by a crib. And when your phone rings at midnight, she’s already chosen you.
 
-- “What do I get to see before I pay?” A sales call isn’t a website. With us, you see your name on the design tonight.
+The terms are shorter than a service ticket. 12 payments, and it’s yours. Your first 12 months include up to 30 minutes of small edits a month. After the 12, keeping it online with us is $49 a month, edits are $60 per half hour when you ask, and if you’re moving on, we hand you the site files. Leave early? Pay what’s left of the 12.
 
-- “What does it cost to leave, and what leaves with me?” Get it in writing. Ours is on the pricing page, in plain words.
+Put your name where Dial Tone’s is. Type it and see it on the heating and cooling design in about two seconds, on your own phone, between calls. Put your name on the HVAC design (https://websitedesignernearmenow.com/?t=hvac#make)
 
-- “How long from my photos to a live site?” Ours is about a week of getting your logo, photos, two main brand colors and prices.
-
-See yours before you pay. Type your company’s name and look at it on this design, on your own phone, tonight. Put your name on the heating and cooling design (https://websitedesignernearmenow.com/?t=hvac#make)
-
-If you run the shop, you should own the site. No setup fee, plans from $149 a month, and after 12 payments it’s yours. See the whole price (https://websitedesignernearmenow.com/#pricing)
+No heat or no AC, one design. Active, Static or WOW, from $149 a month, each with your name on it before you pay. See all three plans (https://websitedesignernearmenow.com/#pricing)
 
 ## Frequently asked questions
 
-### How much does an HVAC website cost?
+### What is the best website design for HVAC companies?
 
-Ours starts at $149 a month with no setup fee. After 12 payments the site is yours, and after that keeping it running online with us is $49 a month. If you’re moving on, we hand you the site files. Your first 12 months include up to 30 minutes of small edits a month. After that, edits are $60 per half hour when you ask. The longer answer, with what you own when you stop paying, is in what HVAC websites cost (https://websitedesignernearmenow.com/blog/how-much-does-an-hvac-website-cost/).
-
-### Is there a website builder that can help me build an HVAC website?
-
-Yes, and then the building is yours: the pages, the photos, the settings, at night after the last call. Read its fine print on leaving before you start. With us, you put your name on our heating and cooling design, and we change everything that’s yours.
-
-### How to get more calls for HVAC business?
-
-Make the call easy at the exact moment someone needs you. The problem in big words, your number on every screen, and the towns you cover in plain sight. Then answer fast. The site gets the call. You win the job.
+One that changes with her weather. Our heating and cooling design opens a January night on No heat? and a July afternoon on No AC?, so she never hunts for her problem, and your number dials from every screen.
 
 ### What are the best HVAC websites?
 
-The ones a tired homeowner can use with one hand in the dark. The problem in big letters, the number one press away, a plain promise of when a person answers, the towns you serve, and real photos of your own vans and techs. Looks come second. Answers come first.
+The ones that show her the morning after. Our design’s film ends with her kids asleep on the couch in their coats, the house warm again, a mug steaming beside them. She sees it before she calls.
 
-### Do I own the website and the domain?
+### How to get more calls for HVAC business?
 
-The domain is registered in your name from the first day, and when you leave, it leaves with you. The site files are yours once the 12 payments are made. Leave early, pay what’s left of the 12, and they’re yours.
+Be the voice she hears before she dials. On our design she presses Hear Linh pick up and listens to the call she’s about to make, calm, at midnight, with Call now right under it.
+
+### Is HVAC getting replaced by AI?
+
+Not the hands. A cracked igniter at midnight still needs a tech on the basement floor with a flashlight. Your customer just asked ChatGPT who to call. It didn’t say your name. Our heating and cooling design gives it more to find: your towns, your prices, your hours, in plain words.
 
 ---
 
-# Lawn care website design: She asked what you charge. Your website couldn't say.
+# Lawn care website design: The HOA gave her until Thursday. Your website priced her yard at 9:52 p.m.
 URL: https://websitedesignernearmenow.com/lawn-care-website-design/
 Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-25  |  Updated: 2026-12-25
+Published: 2026-12-25  |  Updated: 2026-12-27
 
 Q: How do I create a website for my lawn care business?
-A: Build it around the first thing every homeowner asks: what does a yard like mine cost? Put a price by yard size up top, your number on every screen, one press to call or text, the towns you mow and the day you come. Or type your company’s name on our lawn design and see it in about two seconds.
+A: You don’t build it. You put your name on one that makes her realize you’re the only one to hire. On our lawn design, she picks the yard closest to hers, watches a mower lay the passes, reads her price on a door hanger with the day you come, and sends it to you with one button.
 
-The trimmer line snaps on the last fence post of the day. You’re feeding new line through the head, green to the ankles, gas and cut grass on your hands, when the woman next door leans on the chain-link. “What would you charge for one like mine?”
+Tuesday, 9:52 p.m. The envelope is on the arm of her couch.
 
-“Every yard’s different,” you tell her, the way you tell everybody. “Text me and I’ll come walk it.” She says she will.
+The homeowners association wants her grass cut, and out the window it’s gone to dandelion seed. So she’s on your website. Got the letter? By Thursday, it says across the top, and she lets out one short laugh, alone in the living room. She picks her yard size, 6,000 square feet, the button marked Most new builds. A little mower lays 28 passes across a drawing of a yard like hers, and the door hanger fills in: $50 a cut, about 30 cuts, Next cut: Thursday. She presses one button, and her price goes to you.
 
-Two Thursdays later the trailer rattles back onto her street. Her grass is cut. Not by you. The stripes run corner to corner, somebody else’s pattern, and a door hanger is still hooked on her porch rail with a price printed on it for a yard her size.
+Wednesday, 6:40 a.m. You read it with one boot on the trailer ramp.
 
-She never texted. She got a number without anybody walking her yard.
+Dew soaking through your laces, yesterday’s clippings caked green under the deck, two-stroke smoke curling off the trimmer you just yanked awake. Her whole yard is on your phone: the size, the price, the day. The yard you’d have driven over to walk is on Thursday’s route, and you didn’t have to play phone tag.
 
-Every yard is different. She still wants a number before anybody walks hers.
+That’s what owning our lawn care design feels like: your price in her hand the night the letter comes, and her yard on your route before you ever see it.
 
-## Every yard you stripe is an ad. The site has to close it.
+You know the other version. The notice sits on her counter while she means to call around. Then one night she finds a crew whose website put a price and a day on a yard her size. Thursday you pull onto her street for the yard next door, and there’s his trailer at her curb, his stripes going down. He’ll be back the Thursday after that, about 30 of them, April to October. His mower isn’t better than yours. His website just answered her first.
 
-In a Talker Research survey of 2,000 American homeowners with lawns, 76% said they feel they have to compete with their neighbors on curb appeal, and 46% said they can tell when a neighbor’s yard is done by a professional service. So the woman next door was watching your stripes all summer. That night she looked you up, and the site decided it.
+## A lawn care website that answers the letter by Thursday
 
-### How a website prices a yard it has never seen
+That’s the headline on our lawn design, word for word: Got the letter? By Thursday. Under it, the yard pricer asks what you hear over every fence: What does your yard cost? She picks the yard closest to hers, townhome to acre lot, or drags to its size. The mower lays her passes, the door hanger fills in the price, and one button sits under it: Text Jenna this price.
 
-You already do this in your head. You pull up, look at the lot, and you have a number before the mower’s off the trailer. A site that ends at “Call for a quote” can’t, and a web designer who has never priced a yard builds exactly that site. You won’t build a better one yourself in May. You’re on the mower until the light goes. Build it in January and read the exit door first: one big website builder’s own help page says that when you cancel, your address goes back to the builder’s long one, with its name in it, and its ads appear on your site. Cancel in November to save the winter, and that’s what the neighbor finds in March.
+The yard pricer: her yard, her passes, her door hanger.
+On WOW it opens on a film, with sound: a front yard gone long at dusk, a second notice from the homeowners association, the first cut taking only the top third, stripes laid down pass by pass, and on the second cut, the red ball lost in the grass, found. Further down, a year of one Wentzville yard, same house, same camera, March to December, ending on a line she can almost hear: Frosted blades snap under a boot. We text you in March.
 
-So our lawn design does your math for her. On the WOW plan she picks the yard closest to hers, townhome to acre lot, or drags to the size of her grass. A small mower lays the passes on a drawing of a yard: 28 passes of a 52 inch deck for 6,000 square feet, about 25 minutes. A door hanger fills in the rest. $50 a cut. About 30 cuts. $1,500 the season. It even settles the every-other-week argument: after June, it saves about $70 a season on that yard, not half, because each taller cut takes longer. One button texts the price to you, with her yard size already written in.
+And the papers, Licensed and insured, with one button: Text me both, the license number from you and the certificate from your agent. Her car sits in the driveway your deck runs past. That button is how she says yes.
 
-The yard pricer on our lawn design. Your prices go in, not these.
-The Static plan shows the same door hanger for the yard most people have, plus three yards and what each one costs. Every number is yours to set, and to change: raise your price in July and it’s a small edit, because your first 12 months include up to 30 minutes of small edits a month. We change everything that’s yours: your name, your phone, the towns you work, your services and your prices.
+## Three ways to be at her curb by Thursday
 
-## Three things to do tonight
+Thirty Thursdays Lawn Care is a made-up company in Wentzville, and Jenna and her two crews are part of the demo. Every phone below is our lawn design, with Thirty Thursdays where your name goes.
 
-- Write three lines. “Townhome yard, about 2,500 square feet: $__ a cut. New-build lot, about 6,000: $__. Half-acre, about 15,000: $__.” You quote those over the fence all season. Those three numbers are your door hanger.
+You didn’t learn to lay stripes a whole street slows down for so you could spend your nights learning web design.
 
-- Take three photos tomorrow. Your trailer, a yard you just striped, and your crew. Your own beat any stock picture.
+## You mow. We build the site.
 
-- List your towns. The ones you actually want to mow, best streets first. Not every town in the county: the ones where your trailer already parks twice a week.
+So skip the nights. We do the complicated for you: the design, the film, the yard pricer with your prices, a domain registered in your name, the settings that keep it running. You keep doing what people pay you for, the deck humming across wet fescue and the edger biting a clean line down her sidewalk. And when your phone buzzes on the mower seat, it’s somebody who already said yes to your price.
 
-## Our lawn care website design on all three plans
+Your competition drives past her stripes every Thursday. Let them wonder.
 
-Thirty Thursdays Lawn Care is made up, and it’s set in Wentzville, Missouri. Yours gets your name and the towns you mow, wherever that is. The name is the job: cool-season lawns should be mowed at least once a week while they’re growing, by the Missouri Botanical Garden’s advice, and the demo’s season runs about 30 cuts, April to October.
+WOW is the one with the film and the yard pricer: $297 a month, about ten dollars a day, for the page she judges you by before she ever hears your mower.
 
-- It opens on the letter. “Got the letter? By Thursday.” Anyone who just found a note about their grass tucked in the storm door knows what that means.
+12 payments, and it’s yours. Your first 12 months include up to 30 minutes of small edits a month. After the 12, keeping it online with us is $49 a month, edits are $60 per half hour when you ask, and if you’re moving on, we hand you the site files. Leave early? Pay what’s left of the 12.
 
-- Brown in August? Asleep, or eaten. Tug a handful. If it holds, it’s asleep. If it peels up like a loose rug, it’s grubs. A button under each one says “Text a photo”.
+Put your company’s name where Thirty Thursdays is. Type it and see it on the lawn design in about two seconds, on your own phone, between yards. Put your name on the lawn design (https://websitedesignernearmenow.com/?t=lawn#make)
 
-- On WOW, a film with sound. A yard gone too long at dusk, then the first cut that takes only the top third, stripes laid down pass by pass, and a red ball found in the grass on the second cut. WOW also adds the yard pricer and a hiring form for mowing crew and crew leads.
-
-See yours before you pay. Type your company’s name and look at it on this lawn design, on your own phone, between yards. Put your name on the lawn design (https://websitedesignernearmenow.com/?t=lawn#make)
-
-If you run a lawn crew, the site should be yours, not rented. The domain is registered in your name from the first day. Plans start at $149 a month with no setup fee, and after 12 payments the site is yours. What it costs, start to finish (https://websitedesignernearmenow.com/#pricing)
-
-## What she wants to know at 9:40 at night
-
-She’s on the couch with her phone, deciding who mows her yard this year. Here’s what she asks, and who answers.
-
-Her questionA site that ends at a phone numberOur lawn design
-What does a yard like mine cost?Call for a quote.A price on a door hanger. On WOW, for her own yard size.
-Which day do you come?Nothing.“Next cut: Thursday.” Same crew, same day, every week.
-Is my brown grass dead?Nothing.Asleep or eaten, how to tell, and a button to text a photo.
-Can your crew spray my yard?A badge that says licensed.The Missouri license, what it covers, and the certificate to ask for.
+Her yard, your name, your price. Active, Static or WOW, from $149 a month, each with your name on it before you pay. See all three plans (https://websitedesignernearmenow.com/#pricing)
 
 ## Frequently asked questions
 
-### How much does a landscaping website cost?
+### How much should monthly lawn care cost?
 
-Ours starts at $149 a month with no setup fee. After 12 payments the site is yours, and after that keeping it running online with us is $49 a month. If you’re moving on, we hand you the site files. Your first 12 months include up to 30 minutes of small edits a month. After that, edits are $60 per half hour when you ask. Before you pay anyone, ask what you own on the day you stop paying.
+On our lawn design she sees it before she asks: a 6,000 square foot yard, mowed every week and fed five times, $1,800 the season or $257 a month, April to October. Made-up prices. Yours go in their place.
 
-### What is the cheapest website design?
+### Is lawn care a good business to start?
 
-The one you build yourself, paid for in nights. In mowing season you don’t have those nights. Ours starts at $149 a month, you see your name on the lawn design before you pay, and after 12 payments it’s yours.
+You’d know that better than we would. What we know is the website side: your name on her phone at 9:52 at night, her yard priced on a door hanger, and her text waiting for you when the trailer’s loaded.
 
-### What is the 1/3 rule in lawn care?
+### What month should you not cut grass?
 
-Never cut off more than a third of the grass in one mowing. The Missouri Botanical Garden gives that rule for cool-season lawns. Our lawn design prints it right on the door hanger, so the site explains it to the homeowner before you have to.
+December, on our lawn design’s year of one yard: No visits. Frosted blades snap under a boot. We text you in March. She knows when you’re back before she has to ask.
 
-### Will AI replace lawn care?
+### Will AI replace lawn mowing?
 
-Not the mowing. AI doesn’t edge a sidewalk or pull a ball out of tall fescue. What it changes is how some people pick a crew: they ask ChatGPT or Google who mows near them, and the answer comes from what’s written down about you.
-
-### Can a lawn care website show prices if every yard is different?
-
-Yes, by yard size. Ours shows the price for the yard most people have, and on WOW the homeowner picks or drags to her own yard size and sees the cut, the season and extras like feeding. You set every number.
+Not the mowing. A clean edge down her sidewalk still takes a steady hand on the trimmer. Your customer just asked ChatGPT who to call. It didn’t say your name. Our lawn design gives it more to find: your yard sizes, your prices, your day, in plain words.
 
 ---
 
-# Hair salon website design: Paying an app for your own new client?
+# Hair salon website design: She saw her gray roots at 6:58 a.m. Your website priced the fix.
 URL: https://websitedesignernearmenow.com/hair-salon-website-design/
 Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-25  |  Updated: 2026-12-25
+Published: 2026-12-25  |  Updated: 2026-12-27
 
-Q: Do salons need websites?
-A: Yes, if you want new clients to find your name before a marketplace. One big booking app takes 20% of a marketplace client’s first appointment, and its own help page says that fee never applies to bookings from your website. Show your prices, your time in the chair and your number on every screen.
+Q: What is the best salon website design?
+A: One that makes her realize you’re the only one to hire. On our hair design, she answers four things about her hair and sees the line at her part, the visit that fits, how long she’ll sit, what it costs and when she’ll be back, then sends you her answers with one button.
 
-“I found you on the app.”
+Three quarters of an inch.
 
-She says it over the blow-dryer while you snap the cape at the back of her neck and lift her part under the station light. About three quarters of an inch of silver, and a warm brown below it that somebody else mixed. The next chair’s color bowl puts a sharp bite of developer in the air. She means it as a compliment. Do you know what it cost you?
+That’s what your website showed her at 6:58 in the morning, under the bathroom bulbs, comb still in her part. Four answers on her phone, and your page drew the line at her part and named the visit: gray blending, about 2 hours 30 minutes, from $165, back in 10 to 12 weeks. Not a touch-up. A blend. She pressed one button and sent you her answers, the comb still in her other hand.
 
-Here’s what one big booking app’s own pricing page says about her: a brand new client who finds you through its marketplace carries a one-time 20% commission, $6 at the least. Its help page says the 20% is figured on the total service price of her first appointment, and that the fee is non-refundable. Then the line nobody reads: the fee never applies to returning clients, or to bookings from your own website, Instagram or Facebook.
+You read it at the back bar, gloves on, the bite of developer in the air and a timer running on the client in your chair. It opens with hi and your name: “it’s been about 7 weeks since my last color, about half gray at the roots, hair to the shoulders. I’d like to blend it softer.” Everything you’d have asked her on the phone, answered before she’s dressed.
 
-So the app bills you once, for the one visit when you were a stranger to her.
+That’s what owning our hair salon design feels like.
 
-How many new faces said it last month? Open last month’s invoice from the app and add up the new client fees. If they come to more than $149, you spent more on introductions than a month of a website with us starts at. Not sure your app charges like this? Search its help center for “new client fee” and read it yourself. Then check where your Instagram bio sends your next client: to the app’s page, or to a site with only your name on it.
+You know the other version. She sat in your chair for a cut in the spring. Now she’s at the mirror with the stripe, and she searches the gray instead of your name. She finds a salon whose website reads her line, names the visit and prices it before she gets dressed, and the blend you’d have done beautifully goes into somebody else’s chair. That colorist’s brush isn’t steadier than yours. The website just read her line first.
 
-## Seven a.m., under the vanity bulbs
+## A hair salon website that reads her line
 
-Back up three weeks. She’s at her bathroom mirror before work, chin down, parting her hair with a comb. The stripe looks a mile wide. She isn’t shopping for a salon yet. She wants four answers: what is this called, how long will I sit, what does it cost, and when do I have to come back.
+Our hair design opens on her own question, word for word: Roots showing at your part? Then the line reader, and one button under her answer: Text Emina your answers.
 
-A price list can’t answer the first one. She doesn’t know if she needs a touch-up or a blend. That’s your call in the chair, and a web designer who has never stood behind one builds the price list anyway.
+The line reader, seven weeks in.
+And it opens on a film, with sound: a woman leaning into her bathroom mirror, holding her part open under the bulbs, the words Half an inch a month, then Emina behind her client with the hand mirror while the client laughs. Further down, a wedding Saturday that starts with the bride in your chair at 7, while the coffee is still hot.
 
-### How our hair design reads her line before she calls
+Let the salon across the parking lot wonder who does her color now.
 
-On the WOW plan she answers four things on her own phone: weeks since her last color, how much gray is at the roots, what she wants (cover every gray, blend it softer, go lighter or just freshen it) and how far her hair reaches. The tool shows the line at her part. Beside it, the answer names the visit that fits, how long she’ll sit, what it costs and when she’ll be back. Seven weeks, about half gray, hair to the shoulders, wants it softer: gray blending, about 2 hours 30 minutes, from $165, back in 10 to 12 weeks. One button texts you her answers.
+## Her line, read three ways
 
-The line reader on our hair design. Your visits and prices go in, not these.
-She walks in already knowing it’s a blend, not a touch-up, and what it costs. Nobody explains a price with color on their gloves.
+Half Inch Hair Studio is made up, and so is Emina and her two chairs in Chesterfield. Every phone below is our hair design with her name where yours goes.
 
-The app introduced her. You did the color. Only one of you sent a bill.
+WOW is the one with the film and the line reader: $297 a month, about ten dollars a day, for the page she judges you by before she trusts you with her color.
 
-The Static plan shows the same answer worked out for one client, seven weeks since her last color and about half gray, plus what other clients’ answers came to.
+You didn’t learn to read a client’s line from across the room so you could spend your nights learning web design.
 
-## Our hair salon website design on all three plans
+## You do the color. We build the site.
 
-Half Inch Hair Studio is made up, and it’s set in Chesterfield, Missouri, with a colorist named Emina. Yours gets your name, your chairs and the towns your clients drive in from. The name is the job: hair grows about half an inch a month, give or take, so the stripe at her part isn’t bad luck. It’s a clock.
+So skip the nights. We do the complicated for you: the design, the film, the line reader with your visits and your prices, a domain registered in your name, the settings that keep it running. You keep doing what people pay you for, the brush following the part, the round brush under the dryer’s roar, the hand mirror at the end. And when your phone buzzes at the back bar, it’s a client who already knows her visit.
 
-It opens on the question she asked the mirror. “Roots showing at your part?” On WOW a film with sound plays first: the brush on the line at 10:05, pins in at 7:20 a.m., the blow-dry at 11:00.
+The terms fit on a formula card. 12 payments, and it’s yours. Your first 12 months include up to 30 minutes of small edits a month. After the 12, keeping it online with us is $49 a month, edits are $60 per half hour when you ask, and if you’re moving on, we hand you the site files. Leave early? Pay what’s left of the 12.
 
-A touch-up, frame by frame. From $78, about 70 minutes, ending at 11:10 with the hand mirror. She sees the back of her head before she pays, and the formula goes on her card so the next visit matches.
+Tomorrow at 6:58, somebody else finds the stripe. Whose name is on the text she sends?
 
-Saturday hair. The trial ten weeks out, the color three weeks out, the gloss on Friday, and the bride in the chair at 7:00 a.m. while the coffee is still hot. WOW adds the line reader, the film and a hiring form: “Stylists, colorists and front desk: say hello to Emina.”
+Put your name where Half Inch Hair Studio’s is. Type your salon’s name, or your own, and see it on the hair design in about two seconds, on your phone, between clients. Put your name on the hair design (https://websitedesignernearmenow.com/?t=hair#make)
 
-## Rent the chair. Own the name.
-
-If you rent a chair, the sign out front isn’t yours, and neither is the salon’s website. The day you move to a suite across town, your regulars type your first name into Google. Give them something with your name on it to find. Try it on your phone between clients: your first name, the word hair and your town. Whose page comes up?
-
-With us, the domain is registered in your name from the first day, and when you leave, it leaves with you. No logo? We create five so you can choose the one you like best, at no extra cost, and the one you choose is yours forever. Your first 12 months include up to 30 minutes of small edits a month, so a new price or a new chair doesn’t wait on anybody.
-
-Put your name where she’s already looking. Type your salon’s name, or your own, and see it on this hair design, on your own phone, between clients. Put your name on the hair design (https://websitedesignernearmenow.com/?t=hair#make)
-
-If you run the chair, she should find your name, not a list with yours on it. Plans start at $149 a month with no setup fee, and after 12 payments the site is yours. After that, keeping it running online is $49 a month. See every price, start to finish (https://websitedesignernearmenow.com/#pricing)
+Same design, your chair, three ways. Active, Static or WOW, from $149 a month, each with your name on it before you pay. See all three plans (https://websitedesignernearmenow.com/#pricing)
 
 ## Frequently asked questions
 
-### How much does a salon website cost?
+### Do salons need websites?
 
-Ours starts at $149 a month with no setup fee. After 12 payments the site is yours, and after that keeping it running online with us is $49 a month. If you’re moving on, we hand you the site files. Your first 12 months include up to 30 minutes of small edits a month. After that, edits are $60 per half hour when you ask. Leave early and you pay what’s left of the 12.
-
-### What is the best salon website design?
-
-One that answers her before she calls: which visit she needs, how long she’ll sit, what it costs and when she’s back. Ours reads her line from four answers on WOW, shows your prices before she sits and puts your number on every screen.
-
-### Is AI replacing hair stylist?
-
-Not the hands. No software paints a root line or pins a veil under a knot. What shifts is the search: some people ask ChatGPT or Google who blends gray near them, and the answer can only use what’s written about you. So give it more to work with: your services, your prices and photos of your own work, on a site with your name on it, so it can recommend you.
+She decides at the mirror at 7 a.m., before she calls anyone. On our hair design she reads her own line right there, sees the visit, the time in the chair and the price, and sends you her answers.
 
 ### How do I attract customers to my salon?
 
-Answer her questions before she asks them. Put your real prices, your time in the chair and photos of your own work where she’s looking, and keep your number one press away on every screen.
+She stops on the page that asks the question she asked the mirror. Ours opens on it, Roots showing at your part?, then reads her line and prices her visit before she ever calls.
 
-### What makes a salon stand out?
+### Is AI replacing hair stylist?
 
-The careful thing only you do, written down where your next client can read it. On our demo it’s the formula Emina writes on a card so the next visit matches. Yours might be a grow-out taken a quarter inch at a time.
+Not the hands. No screen paints a root line or slides a veil comb in under a knot. Your customer just asked ChatGPT who to call. It didn’t say your name. Our hair design gives it more to find: your visits, your prices, your chair, in plain words.
 
 ---
 
-# General contractor website design: She’s reading your competition’s websites. Then yours.
+# General contractor website design: Can this wall come out? She asked your website first.
 URL: https://websitedesignernearmenow.com/general-contractor-website-design/
 Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-25  |  Updated: 2026-12-25
+Published: 2026-12-25  |  Updated: 2026-12-27
 
 Q: What is the best website for a construction company?
-A: The best construction company website answers the homeowner’s first question before she calls: can it be done, about what it costs, and how long she’ll live with the mess. Then it proves you’re safe to let in: license, insurance, real jobs, the towns you work. Your phone sits on every screen. It asks for three photos, not a form.
+A: One that makes her realize you’re the only one to hire. On our general contractor design, she reads her own wall from the couch, sees what it holds up, about what it costs and how many days her kitchen is down, then sends you three photos with one button.
 
-Two or three bids.
+“Can this wall come out?”
 
-That’s the minimum the Missouri Attorney General’s office tells homeowners to get: “Obtain at least two or three bids for any job.” Right under it: “Research the company before you sign a contract.” So when you say “All my work comes from word of mouth,” here’s what word of mouth really does. It hands her your name. Then she looks you up next to your competition.
+She’s asked the wall that for years, carrying plates around it from the stove to the table on the other side. Tonight she asks your website. It answers in two words, Usually, yes, and lets her read her own wall from the couch: bedrooms upstairs, joists running across it, 13 feet long, a light switch inside. It holds up the bedrooms. It can still come out. Then a price range, and the days her kitchen is down. She takes three photos, both sides of the wall and the basement ceiling under it, and presses one button to text them to you.
 
-So she stands in her kitchen with the plates stacked by the stove, looking at the wall she carries every dinner around, and opens three contractor websites on her phone. Your name came from her sister. The other two came from Google. One site is a logo, a slideshow of decks and a phone number in small gray type at the bottom. One won’t load. The third asks the question she’s been asking all along: Can this wall come out?
+You read them the next morning in somebody else’s gutted kitchen, a beam on your shoulder, drywall dust in the creases of your knuckles. Her wall, her answers, her three photos, and the price range she’s already seen. All that’s left is the day you climb into her attic.
 
-She calls the third one first. The first contractor in her driveway gets to explain what the wall is holding up. The other two get measured against that visit.
+That’s what owning our general contractor design feels like.
 
-Here’s a test you can run before your next estimate. Write down the first question homeowners ask you in the driveway, word for word. Not “quality craftsmanship.” Their words: “Can this wall come out?” “How long will my kitchen be torn up?” “Do I need a permit for this?” Then open your own website on your phone. If her question isn’t the first thing on the screen, with your answer under it, she’s reading the other two before she reads you. Our general contractor design puts her answer first, starts at $149 a month with no setup fee, and after 12 payments the site is yours, on a domain registered in your name from the first day.
+You know the other version. Same wall, same plates, same night on the couch. She finds a contractor whose website reads her wall for her and shows her the floor where it used to stand, and he’s the first one she lets in to look. The wall that could have been yours comes out with his crew. His beam isn’t any straighter than yours. His website just helped her believe it.
 
-## What a general contractor website has to answer first
+## A general contractor website that reads her wall
 
-A homeowner with a wall she hates, a bedroom she needs or a kitchen she can’t cook in isn’t shopping for a website. She’s trying to find out if her idea is crazy and roughly what it costs, before anybody walks through her house in boots. The site that answers those two things on the first screen earns the third: when can you come look?
+That’s our general contractor design, word for word. The headline asks her question, Can this wall come out?, and answers it: Usually, yes. Ruben reads your wall from the attic and the basement before anything comes down. Then the wall reader asks what she can see. What’s over the ceiling? Which way do the joists run? How long is the wall? What’s inside it? Where should the beam go? On its opening settings it answers $9,300 to $11,200 with the engineer’s letter and the county permit included, 6 working days on site. Those are the demo’s numbers until yours go in. Under it all, one button: Text Ruben a photo of your wall.
 
-## Our general contractor website design, live right now
+The wall reader on its opening settings: bedrooms upstairs, a 13-foot wall.
+And WOW opens on a film, with sound: the wall between her stove and her table, the words she’s been afraid of in big letters, a drawing that moves the weight to a beam and two posts, two carpenters lifting the beam on one count. Last frame: a mother at a new island where the wall stood, her son across the counter, daylight all the way to the dining room window.
 
-Jack & King Builders is a made-up general contractor in Manchester, Missouri. The site is real, and it was written the way a remodeler in St. Louis County talks to a homeowner. The demo even knows its permit comes from St. Louis County, after Manchester’s zoning review. Yours gets your name, your towns and your prices, wherever you build.
+Further down, the page talks the way her house sounds: Plates pile up by the stove, the table waits on the other side, and the cook hears dinner through drywall. The dust stays behind the zipper. School shoes stay out here. Where it stood, we weave the floor.
 
-### “Is it holding something up?”
+## Three ways to show her the wall coming out
 
-That’s the WOW design’s wall reader, and it works. She tells it what’s over the ceiling, which way the joists run, how long the wall is, what’s inside it, and where the beam should go. The page answers her in plain words. On its opening settings, bedrooms upstairs and a 13-foot wall, it reads “It holds up the bedrooms. It can still come out.” Under that: $9,300 to $11,200 with the engineer’s letter and county permit included, 6 working days on site, and an orange button that says Text Ruben a photo of your wall.
+Jack & King Builders is a made-up general contractor in Manchester, Missouri. Every phone below is our general contractor design with its name where yours goes.
 
-The wall reader on its opening settings. On WOW she changes the answers and the price moves with her.
-That’s the moment she stops being afraid of the job. She knows what you’ll look for in the attic, she has a number in her head, and the button to reach you sits right under her answer. She looks up from the phone at the wall, and for the first time it looks like a job instead of a wish.
+WOW is the one with the film and the working wall reader: $297 a month, about ten dollars a day, for the page she judges you by before she lets your crew take a wall out of her house.
 
-Word of mouth gets you on her list. Your website decides whether you’re first on it.
+You didn’t learn to hold a house up on temporary walls so you could spend your nights learning web design.
 
-### What each plan shows her
+## You frame it. We build the site.
 
-Active is a short page where nothing moves. Static is the whole page, standing still: temporary walls take the weight on day 1, three plies of beam go up on day 3, the dust stays behind a plastic wall with a zipper door, and where the wall stood, new oak gets woven in row by row so there’s no strip across the floor. WOW opens on a film, with sound, makes the wall reader work, and adds a hiring form headed “Carpenters, framers and estimators: work with Ruben.” A carpenter picks what they do best and when they can start, and the note goes to Ruben, not a staffing agency. If you’ve ever stood in a driveway at first light waiting on a framer who never showed, you know why it’s there.
+So skip the nights. We do the complicated for you: the design, the film, the wall reader with your prices, your number on every screen, a domain registered in your name, the settings that keep it running. You keep doing what people pay you for: three plies of beam going up on one count, the posts carried down to footings, new oak woven into the old floor until she has to hunt for the line.
 
-## What it costs, and what you own
+The terms fit on the back of a lumber ticket. 12 payments, and it’s yours. Your first 12 months include up to 30 minutes of small edits a month. After the 12, keeping it online with us is $49 a month, edits are $60 per half hour when you ask, and if you’re moving on, we hand you the site files. Leave early? Pay what’s left of the 12.
 
-From $149 a month, with no setup fee and no budget question. It’s 12 payments, then the site is yours. Leave early and you pay what’s left of the 12. After that, keeping it running online with us is $49 a month, with edits at $60 per half hour when you ask, and your first 12 months include up to 30 minutes of small edits a month. If you’re moving on, we hand you the site files. The domain is registered in your name from the first day, and when you leave, it leaves with you.
+Then your phone buzzes on the job, and it’s her three photos, her wall already read. Let the next contractor on her list drive past and wonder whose dumpster is in her driveway.
 
-Now read the exit door on the build-it-yourself route. One big website builder’s own help page says that after you cancel, your site address goes back to the builder’s own address, with its name in it, and its ads appear on your site. Your company name, on a page selling somebody else, the week a homeowner finally looks you up.
+Put your name where Jack & King’s is. Type it and see it on the general contractor design in about two seconds, on your own phone, between estimates. Put your name on the wall reader (https://websitedesignernearmenow.com/?t=gc#make)
 
-What we need from you is short. After you pay, you reply to our welcome email with your logo and your company details: your phone, the towns you work, your services, and your prices if you post them. We change everything that’s yours, and it’s live in about a week of getting your logo, photos, two main brand colors and prices.
-
-See yours before you pay. Type your company’s name and see it on the Jack & King design in about two seconds, on your own phone. Try any name, even a competitor’s. We can’t see it. Put your name on the general contractor design (https://websitedesignernearmenow.com/?t=gc#make).
-
-The whole price, on one page. From $149 a month, no setup fee, and after 12 payments the site is yours. Nothing is hidden behind a call. Read every line of the price (https://websitedesignernearmenow.com/#pricing).
+One wall, three ways to show it. Active, Static or WOW, from $149 a month, each with your name on it before you pay. See all three plans (https://websitedesignernearmenow.com/#pricing)
 
 ## Frequently asked questions
 
-### How much does a contractor website cost?
+### What does a $10,000 website look like?
 
-With us, from $149 a month, with no setup fee and no budget question. After 12 payments the site is yours, and after that keeping it running online is $49 a month. You see your company’s name on the design before you pay anything.
+To her, like her own wall, answered. Our general contractor design reads it, prices it and shows her the floor where it stood, and you see it with your name on it before you pay anything.
 
-### How many quotes should you get from contractors?
+### What makes a website look nice?
 
-The Missouri Attorney General’s office tells homeowners to get at least two or three bids for any job. So assume the homeowner who finds you is weighing you against two of your competitors, and she can read all three websites before calling anyone.
-
-### What are common website mistakes?
-
-For a general contractor, the big ones are a buried phone number, a gallery of finished rooms with no prices or timelines, no towns, and a contact form that asks for everything. She came to learn whether it can be done, and what it costs.
-
-### Is it worth hiring a web designer?
-
-It is if the site brings calls you’d otherwise lose to your competition, and you never have to touch it yourself. The risk is paying up front for a site you haven’t seen. With us, you see yours with your name on it first.
+To her, the floor where the wall used to be. Our design shows it: new oak woven into the old, row by row, a shade paler at first, until the sun catches it up and she has to hunt for the line.
 
 ### What is the best website builder for contractors?
 
-The one you never have to run. A builder hands you the tools and the late nights, and your evenings already belong to bids. We build it, and your first 12 months include up to 30 minutes of small edits a month.
+The one you never have to run. Ours comes built: her wall read, priced and her photos sent to your phone, with your name where Jack & King’s is, before you pay a dollar.
+
+### Can ChatGPT actually create a website?
+
+It can write a page of words. It can’t climb into her attic with a flashlight to see which way the joists run. Your customer just asked ChatGPT who to call. It didn’t say your name. Our general contractor design gives it more to find: your walls, your prices, your towns, in plain words.
 
 ---
 
-# House cleaning website design: Your best work happens in an empty house.
+# House cleaning website design: Bleach on her hands at 9:48. She just bought back 26 Sundays.
 URL: https://websitedesignernearmenow.com/house-cleaning-website-design/
 Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-25  |  Updated: 2026-12-25
+Published: 2026-12-25  |  Updated: 2026-12-27
 
-Q: How do I make a website for my cleaning business?
-A: Start with a design already built for house cleaning, then put your name, your face, your prices and your towns on it. Ours asks her the four questions you ask on the phone: bedrooms, bathrooms, pets and how often. Type your business name at the top of this page and see it on your own phone first.
+Q: What should a website have?
+A: Whatever makes her realize you’re the only one to hire. On our house cleaning design, she counts her bedrooms, bathrooms and the dog, sees her price and the Sundays she gets back, meets the same two cleaners every time, and sends you the quote with one button.
 
-Nobody sees it. That’s the job.
+Her knees are still red from the tub floor.
 
-The keypad beeps and the garage door grinds up. Inside, the dog does one lap of your ankles and goes back to his bed. You start at the ceiling, because dust falls: fan blades first, then the tops of the frames, then the nightstands. The shower glass goes from white haze to clear under the squeegee. On the way out you vacuum backward, so no footprint lands in the stripes, and you fold the end of the toilet paper into a point. That point is the only signature you leave.
+She spent her one day off scrubbing it, and the shower glass is already drying hazy again. Now it’s 9:48 on a Sunday night, and she’s on the couch, on your website. Get your Sunday back, it says. She counts the bedrooms, the bathrooms and the dog, picks every 2 weeks, and the answer lands: $180 a visit, two of your people, about 2 hours in her house. Then the line she reads twice: 26 Sundays a year. 104 hours, about 13 whole days that are yours again. She presses one button, and the quote goes to you.
 
-She walks in after work to lemon and quiet. She has never watched you clean, and she never will. That’s a house done right.
+You read it Tuesday at 9:35, on your knees in somebody else’s bathroom. Squeegee in one hand, the exhaust fan humming, the glass going from white haze to clear in one pull, lemon in the air. And her whole house is in your pocket: three bedrooms, two baths, one dog, every other week, the price. Her house is on your Tuesdays now, and you didn’t write a word.
 
-It’s also why the next client can’t find you. Nobody walks past your work the way they walk past a roofer’s ladder. Her neighbor looks you up on her phone at the kitchen table, deciding who gets the code to her garage.
+That’s what owning our house cleaning design feels like.
 
-Or she fills out one form on a lead site. One of the big ones for home services spells it out in its own help-center article on leads: each time a homeowner submits a project request, it matches her with no more than five pros. “The faster you respond, the better your chance of winning the job.” Leads “are not guaranteed jobs.” And this, in plain type: “You are charged for leads whether or not you open or respond to them.”
+You know the other version. Monday comes, the bleach smell fades, and she means to call around. Then one night she finds a cleaner whose website priced her house before she asked and showed her the same two people who’d come every time. Every other Tuesday after that, somebody else’s car is in her driveway. Their squeegee isn’t steadier than yours. Their website just answered her first.
 
-Where are your hands when that request lands? In somebody’s tub, in wet gloves, with the exhaust fan humming. By the time you peel them off and dry your thumb on your jeans, the cleaner who answered first is already talking to her, and a lead you never opened can still land on your bill.
+## A house cleaning website that hands her Sunday back
 
-## She isn’t one clean. She’s 26.
+That’s the headline on our house cleaning design, word for word: Get your Sunday back. Under it: See your price in 20 seconds. Then the four questions you ask on the phone, asked on her screen, and the line that settles it: Count the bedrooms, the bathrooms and the dog. That’s the whole quote, and it’s the number on the invoice. One button under the answer: Text Amra this quote.
 
-Every other week is 26 visits a year. Same house, same dog, same folded point, every other week for as long as she’s happy. So the request you miss while your gloves are wet isn’t one job. It’s a year of them, and it goes to your competition without a sound. You never even learn the phone should have rung.
+What will it cost: three bedrooms, two baths, one dog.
+And it opens on a film, with sound: a shower door hazed white going clear under a squeegee, a bedroom dusted from the ceiling down, and the living room she left at 7:30 waiting for her at 6, the rug in stripes. Then her Tuesday, hour by hour, from Lejla and Rosa ring once, then let themselves in, to Lock up, text you one photo, to the last line of the day: You walk in to lemon and quiet.
 
-Try this tonight with your calendar open. Take what you charge an every-other-week house and multiply it by 26. That’s what one regular is worth to you in a year. Now go down your list of regulars and count the ones who found you without a friend saying your name first.
+Further down sits the part she reads twice before she hands anyone her garage code: Insured and bonded, then Before anyone gets your key, and Keys tagged by number, never your address. That’s how she says yes to a key.
 
-If that count is close to none, everyone searching tonight is booking somebody else. A website does the one thing you can’t do from inside a bathtub: it answers her, with your face and your price, while you work.
+Let the cleaner across town wonder whose car is in her driveway every other Tuesday.
 
-See your name on a house cleaning design before your next lockbox. Type your business name and it’s on our design, on your own phone, in about two seconds. Put your name on the house cleaning design (https://websitedesignernearmenow.com/?t=housecleaning#make)
+## Three ways to be the one she lets in
 
-If you’re the one holding the mop, your site should answer while your gloves are wet. It starts at $149 a month with no setup fee. After 12 payments it’s yours, and after that keeping it running online is $49 a month. See every price, start to finish (https://websitedesignernearmenow.com/#pricing)
+Sunday Back is a made-up business in Creve Coeur, and Amra, Lejla and Rosa are part of the demo. Every phone below is our house cleaning design, with Sunday Back where your name goes.
 
-## She prices her own house before she calls
+WOW is the one with the film and the price that counts her rooms: $297 a month, about ten dollars a day, for the page she judges you by before she hands you a key.
 
-On the phone you ask her four things. Our house cleaning design asks them on her screen: bedrooms, bathrooms, pets and how often. “Count the bedrooms, the bathrooms and the dog,” it tells her. “That’s the whole quote, and it’s the number on the invoice.”
+You didn’t learn to clear hard-water haze off a shower door in one pull so you could spend your nights learning web design.
 
-Its opening answer is for a 3 bedroom, 2 bath house with one dog, every 2 weeks: $180 a visit, about 2 hours with two cleaners in the house. Then the line that does the selling: “26 Sundays a year. 104 hours, about 13 whole days that are yours again.” One button texts the quote to the owner.
+## You do the corners. We build the site.
 
-Two of her choices are one-time: a deep clean and a move-out. The move-out page sells on a clock most renters never think about. Missouri law gives a landlord thirty days after a tenancy ends to return the deposit or send an itemized list of the damages he kept it for. The design says so, then promises a photo of every room with the date on it.
+So skip the nights. We do the complicated for you: the design, the film, the price tool with your rooms and your prices, a domain registered in your name, the settings that keep it running. You keep doing what people pay you for, the squeegee squeaking down clear glass and the rug left in clean stripes behind you. And when your phone buzzes on her bathroom counter, it’s a house that already knows its price.
 
-The price tool on our house cleaning design. Your rooms and your prices go in, not these.
-Now read the 26 Sundays line again. She isn’t buying a clean tub. She’s buying back the day off she was going to spend on her knees in it, and the site says so in her words while you’re kneeling in somebody else’s. The Static plan shows the same answer standing still, beside what three typical houses cost.
+The terms are shorter than her chore list. 12 payments, and it’s yours. Your first 12 months include up to 30 minutes of small edits a month. After the 12, keeping it online with us is $49 a month, edits are $60 per half hour when you ask, and if you’re moving on, we hand you the site files. Leave early? Pay what’s left of the 12.
 
-## Our house cleaning website design on all three plans
+Put your name where Sunday Back’s is. Type it and see it on the house cleaning design in about two seconds, on your own phone, between houses. Put your name on the house cleaning design (https://websitedesignernearmenow.com/?t=housecleaning#make)
 
-Sunday Back is made up, set in Creve Coeur, Missouri. Amra answers the phone and still cleans on Saturdays, and Lejla and Rosa are the same two every time. Yours gets your name, your faces and the towns you actually drive to.
-
-It opens on what she gets back. “Get your Sunday back.” On WOW a short film with sound plays first: a hazed shower door squeegeed clear, a bedroom dusted from the ceiling down, a living room she left at 7:30 and walks into at 6.
-
-The visit, start to finish. The crew rings once, lets themselves in and works the house from the fan blades down, mopping by hand and backing out. At 11:00 they lock up and text her one photo.
-
-The deep clean, sold in one line. “In-laws land Friday? Your mother-in-law will run a finger along the top of the fridge. Let her.”
-
-Hiring, built in. WOW adds a form: “House cleaners and team leads: send Amra your name.” Its promise to them: “Nobody here will make you retype your resume into a portal.”
-
-## Take the lock-up photo twice
-
-You already take it. Last room done, you stand in the doorway with the rug in stripes and the counter catching the window, and you text her the proof. Tomorrow, take two. One for her, one for you. Ask if you can use yours with no address and no family photos in the frame.
-
-A month of those and a new client sees your work before she ever sees your face. On our design they go where the demo’s before-and-after rooms sit, under your name instead of Sunday Back’s.
-
-Your work is invisible on purpose. Your business can’t afford to be.
-
-## Yours after 12 payments
-
-The domain is registered in your name from the first day, and when you leave, it leaves with you. No logo? We create five so you can choose the one you like best, at no extra cost, and the one you choose is yours forever. Your first 12 months include up to 30 minutes of small edits a month, so a new town or a holiday price doesn’t wait on anybody.
+Pick the one that fits after you’ve seen yours. Active, Static or WOW, from $149 a month, each with your name on it before you pay. See all three plans (https://websitedesignernearmenow.com/#pricing)
 
 ## Frequently asked questions
 
-### How much does it cost to have someone design a website for your business?
+### How much is a 2 hour house clean?
 
-Ours starts at $149 a month with no setup fee. After 12 payments the site is yours, and after that keeping it running online with us is $49 a month. If you’re moving on, we hand you the site files. Your first 12 months include up to 30 minutes of small edits a month. After that, edits are $60 per half hour when you ask. Leave early and you pay what’s left of the 12. You see your own name on the design before you pay anything.
+On our house cleaning design she sees it before she asks: a 3 bedroom, 2 bath house with a dog, every 2 weeks, two cleaners for about 2 hours, $180 a visit. Made-up prices. Yours go in their place.
+
+### Is $300 for deep cleaning a lot?
+
+To her, it depends on what’s in it. Our design spells it out: every baseboard by hand, the grout, the tops of everything, about 3 hours and 30 minutes in a 3 bedroom, 2 bath house, from $310. Next to that list, the price reads like a morning on her knees she gets back.
 
 ### What is a catchy phrase for a cleaning company?
 
-Name what she gets back, not what you do. Our demo’s is “Get your Sunday back.” Nobody wants the scrubbing. They want the hours. Finish this sentence about your own clients: “You walk in to...” Whatever comes next, lemon, quiet, a made bed, is your phrase.
+On our house cleaning design it’s the first thing she reads: Get your Sunday back. Twenty seconds later, the price tool tells her how many: 26 Sundays a year.
 
 ### Can ChatGPT design my website?
 
-It can draft the words. Someone still has to put them on a domain in your name, test them on a phone and keep your prices current. And when a neighbor asks ChatGPT who cleans houses near her, it answers from whatever it finds written about you, so give it your rooms, your towns and your prices.
-
-### What should a website have?
-
-For a house cleaner: your face and your crew’s first names, the four questions that make your price, the towns you drive to and your number on every screen, one press to call. She’s deciding who comes into her home while she’s at work. Show her who.
-
-### What are the top 10 web design mistakes to avoid?
-
-For a house cleaner, one costs more than the other nine: a site with no people on it. Spray bottles and a shiny sink could be anybody’s. She’s choosing the person who’ll be in her house when she isn’t, so show your face, your crew and the line you’d say at her door.
+It can write words. It can’t count her bedrooms and her dog and hand her a price. And your customer just asked ChatGPT who to call. It didn’t say your name. Our house cleaning design gives it more to find: your rooms, your prices, your towns, in plain words.
 
 ---
 
-# Auto repair website design: Her failed emissions test lists ten repair shops. Which one gets her call?
+# Auto repair website design: Her light flashed at 10:20 p.m. Her key was in your drop by 11.
 URL: https://websitedesignernearmenow.com/auto-repair-website-design/
 Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-25  |  Updated: 2026-12-25
+Published: 2026-12-25  |  Updated: 2026-12-27
 
-Q: How do I get more customers in my auto repair shop?
-A: Answer her light before she calls. In the St. Louis area, a car that fails its emissions test leaves with the ten nearest recognized repair shops printed on the report, and she looks them up. The site that says what her light means, what finding out costs and when she gets the car back wins the call.
+Q: What are some of the best automotive websites?
+A: For a repair shop, the one that makes her realize you’re the only one to hire. On our auto repair design, she picks the light on her dash and gets your answer in plain words, what it usually costs and where to leave her key tonight, with your number big on every screen.
 
-What’s printed under the word FAIL?
+“Flashing, shaking on 55.”
 
-In the St. Louis area, a car with its check engine light on gets its emissions test with the light on. Hers just failed. She sits in the station lot with the engine running, the amber light glowing under the speedometer, the blower humming, her plate renewal on the passenger seat. The station has handed her three things:
+She wrote it on the key envelope at 10:52 at night, in your side lot, under the caged bulb by the blue door. At 10:20 the amber light on her dash had started blinking in the rain, and the whole car shuddered at every red light. She pulled in under a gas station canopy, wipers still going, and found your website. The first thing it asked her: Which light is on? She picked the one blinking at her, and your answer came back in plain words. Flashing means now. Get off the highway and come straight in. Coil or spark plugs, usually $160-$380. Then where to leave the key tonight.
 
-- A failing state vehicle inspection report that shows what failed.
+You find the envelope at seven, rolling the bay door up into cold air and the smell of brake cleaner, a photo of her dash already on your phone. Her car climbs the lift, the safety locks clacking, and by ten she has your text: what’s wrong, a photo of it, the price. The job was in your lot before you were, and the first thing you typed all morning was the price.
 
-- A list of the ten nearest Missouri Recognized Repair Stations.
+That’s what owning our auto repair design feels like.
 
-- Emissions failure information.
+You know the other version. She’s had two oil changes at your shop. Tonight, under the canopy, she searches the light instead of your name, finds a shop whose website tells her flashing means now and where its key drop is, and by eight her car is up on his lift. His scan tool reads the same codes as yours. His website just answered her under the canopy.
 
-The list sits at the bottom of her report. Ten shop names, picked by distance. The state mailed her renewal 60 days before her plates run out, and if she’s back within 20 business days, the station retests the car at no charge. So she has ten names, a clock and a phone. She types the first name. Then the second. Then the third.
+## An auto repair website that asks her which light is on
 
-The state’s latest yearly report (https://dnr.mo.gov/sites/dnr/files/vfc/2026/01/main/fy2025-legislative-report.pdf) counts 14,044 cars that failed their first emissions test. That’s 14,044 referral slips with ten names on each: your competition, typed out by the state.
-
-She calls the shop whose website tells her what the light means and what finding out costs. Not the one with the best sign. She can’t see your sign from the station lot.
-
-## Most nights there’s no printout
-
-The emissions list is the state’s version of what happens every night without one. The light comes on after dark. She feels the car shake at a stoplight, pulls in under a gas station canopy and types what she sees on the dash. She doesn’t type mechanic. Before her hands stop shaking, the first site she opens has to answer three things: Can I drive it? What will finding out cost? Who’s open?
-
-Most shop websites answer the web designer’s question instead: what services do you offer? So she gets a photo of a lift and a list. Brakes, Engines, Transmissions, Electrical. Every word true. None of them is her light.
-
-Open your own site on your phone tonight, standing in the bay with the lights half off, and read the first screen the way she will. Is her light on it? Is there a price?
-
-Steady or flashing changes her whole night. You know that in your sleep. She doesn’t, and after you lock up, your website is the only part of your shop still awake.
-
-Your sign works on people driving past. Your website works on people pulled over.
-
-## Put your shop on her printout
-
-This step has nothing to do with us, and you can start it tonight. The state calls those ten names Missouri Recognized Repair Stations (https://gatewayvip.mo.gov/missouri-recognized-repair-technician) (MRRT for short). To be one, your shop needs a full-time technician certified by ASE in A6, A8 and L1, approved by the Missouri Department of Natural Resources. There’s no cost to apply beyond keeping those certifications current. Call them at 314-416-2115 and ask for the MRRT application.
-
-Your labor and diagnostic time on emissions work then counts toward a driver’s cost-based waiver, and your shop is listed in the state’s online directory. Whether your name lands on her printout depends on where your shop sits, the state says. Missouri can put your shop’s name in her hand for the cost of three certifications. Your website decides whether she dials it.
-
-## Our auto repair website design starts with her light
-
-Telltale Auto Repair is made up: a shop on Gravois in Affton, a tech named Walt, a key drop under a caged bulb by the blue door. Yours gets your name, street and prices.
-
-### Which light is on?
-
-That’s the first question on our WOW design, because it’s the first question in her car. She picks the one on her dash, and the answer comes back in plain words with a price.
+That’s the first question on our auto repair design, word for word, under the headline Check engine light on? Bring it in tonight. Then: Mechanics call these lights telltales. The car is telling on itself. She finds the one on her dash, and each light answers her in plain words, with a price and one button. For hers: Call and say “it’s flashing.”
 
 The light picker, set to flashing.
-Flashing reads: “Flashing means now. Get off the highway and come straight in.” Under it, the reason to listen: the difference between a $160 ignition coil today and a $1,400 converter next week. That’s what a good service writer does at the counter, on her phone under a gas station canopy. Fear turns into a plan, with your number right under it.
+And it opens on a film, with sound. Rain on the windshield, wipers dragging, brake lights smeared red down the road. The amber engine light fills the screen. Then a bay door standing open in the late sun, and the last frame: the old coil in a clear bag on her passenger seat, beside her key envelope.
 
-The rest of the page walks her through tonight and tomorrow, the way you’d tell it with a shop rag over your shoulder. Tonight, the key drop. By ten tomorrow, a text with what’s wrong, a photo of it and the price, and nothing gets touched until she answers yes. By five, keys across the counter, the light off, and the old part in a clear bag on her passenger seat.
+Further down, the board by your counter, what people told you in their own words and what it turned out to be: “Smells like maple syrup with the heat on.” Heater hose leaking coolant. And the papers, down to the one line she reads twice on the sample insurance certificate: Certificate holder: You, and the car you left with us.
 
-## Active, Static or WOW: the same shop, three ways
+Let the shop down the road wonder whose drop her key went in.
 
-Static carries the whole shop: the prices before she drives over, a sample ticket down to the penny and the insurance certificate she’s told to ask for. WOW opens on a film with sound: rain on the windshield, brake lights smeared red, the amber engine light filling the screen, then the bay door open at sunset.
+## Three ways to answer her light
 
-WOW also adds a board of what people told the counter and what it turned out to be: “Smells like maple syrup with the heat on” was a heater hose leaking coolant. There’s a 20-second video of Walt explaining a flashing light, a day picker, and a hiring form that opens with “Mechanic or service writer? Walt is hiring.” The note goes straight to the shop. If you’ve ever stood in an empty bay at opening, waiting on a tech who quit by text, you know why it’s there.
+Telltale Auto Repair is made up, and so is Walt and his shop on Gravois in Affton. Every phone below is our auto repair design with his name where yours goes.
 
-## The whole price, written like a ticket
+WOW is the one with the film and the board by the counter: $297 a month, about ten dollars a day, for the page she judges you by before she leaves you her keys overnight.
 
-You text a customer the price before a wrench turns. Here’s ours the same way. No setup fee. $149 a month on Active, and after 12 payments the site is yours. Leave early and you pay what’s left of the 12. After that, keeping it running online with us is $49 a month, changes run $60 per half hour, and your first 12 months include up to 30 minutes of small edits a month. If you’re moving on, we hand you the site files. The domain is registered in your name from the first day, and if you move on, it leaves with you.
+You didn’t learn to hear a misfire from the key drop so you could spend your nights learning web design.
 
-No logo? We create five for you to choose from, and the one you choose is yours forever.
+## You find the misfire. We build the site.
+
+So skip the nights. We do the complicated for you: the design, the film, every light with your prices under it, a domain registered in your name, the settings that keep it running. You keep doing what people pay you for, the scan tool under the dash, the flashlight on a fuel line, the old part dropped in a clear bag for her seat. And when your phone buzzes under the lift, it’s a dash photo from somebody who already knows what flashing means.
+
+The terms fit on a repair ticket. 12 payments, and it’s yours. Your first 12 months include up to 30 minutes of small edits a month. After the 12, keeping it online with us is $49 a month, edits are $60 per half hour when you ask, and if you’re moving on, we hand you the site files. Leave early? Pay what’s left of the 12.
+
+Put your name where Telltale’s is. Type it and see it on the auto repair design in about two seconds, on your own phone, between cars. Put your shop on the design (https://websitedesignernearmenow.com/?t=auto#make)
+
+One design, three ways to run it. Active, Static or WOW, from $149 a month, each with your name on it before you pay. See all three plans (https://websitedesignernearmenow.com/#pricing)
 
 ## Frequently asked questions
 
-### How much does an auto repair website cost?
+### Can I drive my car with the check engine light blinking?
 
-With us, from $149 a month, with no setup fee. After 12 payments it’s yours, and after that keeping it running online is $49 a month. You see your shop’s name on the design before you pay anything.
+She asks it under the canopy, engine running. On our auto repair design the answer is waiting when she picks her light: Flashing means now. Get off the highway and come straight in. Then where to leave her key tonight.
 
-### How to promote your auto repair shop?
+### How much does it cost to fix a flashing check engine light?
 
-Put the habits that already earn trust at your counter where she can read them before she calls: the price by text before work starts, the old part handed back in a bag, the hours you’re really open, a key drop for after dark. They’re what a driver with a lit dash wants to know, and they’re easy to leave off a website.
+On our design she sees it under the canopy, before she calls: coil or spark plugs, usually $160-$380. Made-up prices. Yours go in their place.
+
+### Is $100 an hour fair for mechanic labor?
+
+On our design she reads a whole ticket before she ever calls: the diagnostic taken off, 0.8 hour of labor, the total, and the old sensor in a bag on the passenger seat.
 
 ### Is auto mechanic a dying trade?
 
-Not around here. In the state’s latest yearly report, St. Louis-area stations ran 765,380 first emissions inspections, and every car that fails still needs a person who can find out why. What’s moving is where she meets you first: on her phone, before she ever smells the coffee and brake cleaner in your waiting room.
-
-### What are the 3 C’s in automotive repair?
-
-Concern, cause and correction: what the customer says, what you found and what fixed it. Our WOW design puts the first and last side by side on a board, in her words. “Battery dead every Monday” turned out to be a glovebox light stuck on. A driver reads that and thinks: they’ll understand me.
-
-### What words attract customers?
-
-For a repair shop, hers. She won’t search for an evaporative emissions leak. She’ll search for the light that came on right after she got gas. Write your site in the words people use at your counter, then put yours under them. On our demo, that one was a gas cap that never clicked.
-
-Put your shop’s name on Telltale before the next light comes on. Type it and see it on the auto repair design in about two seconds, on your own phone, between cars. Try any name, even a competitor’s. We can’t see it. Put your name on the auto repair design (https://websitedesignernearmenow.com/?t=auto#make)
-
-If you own the bays, own the website. No setup fee, 12 payments and it’s yours, on a domain registered in your name from the first day. Read every line of the price (https://websitedesignernearmenow.com/#pricing)
+Not under the lift. A misfire still takes a scan tool, a flashlight and a pair of hands under the car. Your customer just asked ChatGPT who to call. It didn’t say your name. Our auto repair design gives it more to find: every light in plain words, your prices, your hours, your key drop.
 
 ---
 
-# Photography website design: “Just look me up on Instagram.” Then she does.
+# Photography website design: She dragged the sun down to 6:41. Then she texted you.
 URL: https://websitedesignernearmenow.com/photography-website-design/
 Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-26  |  Updated: 2026-12-26
+Published: 2026-12-26  |  Updated: 2026-12-27
 
 Q: What is the best website for a photographer?
-A: One that answers what a couple asks before she ever says hello: is our date open, what does it cost, and when do we get the pictures. Put your prices and your delivery times on the page, give her a way to text you her date, and show your work in light she can picture on her own day.
+A: One that makes her realize you’re the only one to hire. On our photography design, she picks her date and her spot, drags the hour until the light is hers, sees when her ceremony has to end to catch it, and sends you the whole evening with one button.
 
-“Just look me up on Instagram.”
+Midnight. She’s on your website, moving the sun.
 
-You say it over the DJ’s bass at the cake table, clicking a fresh battery into the grip while the flash whines back to full. The bride’s cousin asked for your card. Her ring is new, and she keeps turning it under the uplights. You don’t have a card on you. She types your handle with one hand, champagne in the other, and you’re already moving, because the coordinator is waving from the door and the sparkler exit is next.
+Her date: September 26. Her spot: a ridge. She drags the hour and the photograph changes with it, the light sliding down the hills until it’s 6:41, twelve minutes to sunset, and the couple on her screen are laughing with their foreheads together, warm, nobody squinting. Under the picture, her evening worked out to the minute: when her light starts, how long the blue lasts after sunset, the time her ceremony has to end to catch it. Then one orange button with your name on it, and she sends you the whole evening.
 
-She’s one guest. On an average wedding night there are 117 of them, according to the yearly survey of 10,474 couples that one big wedding planning site runs. Every one of them watched you work: flat on your stomach in the grass for the portraits, walking backward down the aisle ahead of the couple, crouched by the head table through the toasts. It’s the longest sales pitch you’ll give all month, to the warmest crowd you’ll ever get, and you have nothing to hand them but a handle. Some of them are engaged. Some have a baby coming. One is the bride’s mother, who has asked you twice tonight where she’ll find the pictures.
+You read it on Saturday between the toasts and the first dance, crouched by the head table at somebody else’s wedding, the flash whining back to full and the DJ’s bass in your knees. Her date, her ridge, her light. She’s already chosen the hour you’d have told her to choose, and you haven’t met her yet.
 
-After midnight, in the back of a rideshare, the cousin opens your Instagram. Square after square, every one gorgeous, every one somebody else’s day. She scrolls a long way looking for three answers and finds none of them. So she searches, opens two of your competition’s websites, finds a price and a wait on each, and texts both of them her date before the car turns onto her street.
+That’s what it feels like to own our photography design.
 
-You’re home by then, the card reader blinking on the desk, the night loading in rows. You won’t ever know she asked. Couples in that same survey paid their wedding photographer $3,000 on average, which makes hers the most expensive text you’ll never read.
+You know the other version. Same bride, same September date. She asks a handful of photographers the same two things, is the date open and what do you charge, and waits. Then one night she finds a photographer whose website let her watch her own evening come down over the hills and read what it costs, and your Saturday goes on his calendar. His eye isn’t sharper than yours. His website just showed her the hour first.
 
-Your Instagram shows the light you caught for somebody else. Your website can show her the light on her own date.
+## A photography website design that moves the sun for her
 
-Her search gets more crowded every year. The U.S. Bureau of Labor Statistics (https://www.bls.gov/ooh/media-and-communication/photographers.htm) counts 67% of photographers as self-employed and expects that side to grow as hobbyists go pro, every one with a feed full of golden light. Beautiful light stopped setting you apart. Answers do.
+It opens on a film, sound on: two people on a Wildwood ridge, and the sun coming down over the hills until it’s 6:41 p.m., twelve minutes to sunset. The headline settles over them: Same two people, different hour.
 
-Here’s one no feed gives. Bring more than 10 people to a shoot on a Missouri conservation area, Rockwoods Reservation included, and the Missouri Department of Conservation (https://mdc.mo.gov/discover-nature/activities/photography) wants a special use permit, with 30 days to process it. No confetti, no smoke bombs, no arch stuck in the ground. The grandmother planning the reunion photos for October has no idea. You do. Our design puts that rule on the page, right under Rockwoods, before she ever texts.
-
-## Her three questions, and a test you can run tonight
-
-- Is our date open?
-
-- What will it cost?
-
-- When do we get the pictures?
-
-Open your own link the way the cousin did: on your phone, from your Instagram bio, with one hand.
-
-- The price. Count the taps until you see a number. If there’s no number, she fills out your competition’s form instead.
-
-- The wait. Find the line that says when the gallery lands. If it isn’t there, the bride’s mother texts you at 11 at night to ask.
-
-- The date. Try to send yourself a wedding date. If it means a contact form and waiting on an email back, she’s already typed it to somebody else.
-
-You answer all three in every inquiry you get. The wait is the easiest one to leave off a website, and our design says so out loud. Right above the prices it promises to tell her when the photos land in her inbox, “because that’s the second thing everybody asks.”
-
-Then it answers. A family session is $425, with the gallery in two weeks. A wedding starts at $3,900 for eight hours with two photographers: 30 sneak peek photos in 48 hours, 600 or more in the full gallery, delivered in six weeks. Under it sits the line written for the bride’s mother: every gallery comes with print rights and “a private link your grandmother can open on her tablet.”
-
-## Our photography website design starts with the hour
-
-Low Sun Photo Co. is made up. Sana shoots weddings and families around Wildwood, Missouri, Theo shoots the second angle, and Ingrid “edits every gallery, and she’ll tell you, kindly, if your uncle blinked in all six.” Yours gets your name, your towns and your prices, wherever you shoot.
-
-WOW opens on a film with the sound on. A couple stands on a ridge in hard early-afternoon light, both of them squinting. The sun comes down over the hills. At 6:41 p.m., twelve minutes to sunset, they’re laughing with their foreheads together. Then the headline: Same two people, different hour.
-
-### When is the light on your date?
-
-That’s the tool under the film, and it’s the one no grid of squares can hold. She picks her date and a spot (a ridge or farm, Rockwoods Reservation, Babler State Park, Greensfelder County Park or her own backyard), says how many people are in the photos and drags the hour. The photograph changes with it.
+Under the film sits the question she’s carried since the proposal, in big type: When is the light on your date? She picks her date and her spot (a ridge or farm, Rockwoods Reservation, Babler State Park, Greensfelder County Park or her own backyard), who’s in the photos, and drags the hour. The photograph changes with it. One button underneath: Text Sana this evening.
 
 The light planner, dragged to 6:41 p.m. on September 26.
-Under the picture she gets her light to the minute, the blue after sunset, when the park closes and when to end the ceremony, with one orange button: Text Sana this evening. It’s the math you already do in your head before you say yes to a date, done on her phone at midnight. Sana’s note on the same page puts it in one breath: “If it sets at 4:44, I’ll tell you to move the ceremony up.” A couple reads that and stops comparing prices for a second. Somebody is already thinking about their day.
+Further down, every session with its price and the day the photos land in her inbox, “because that’s the second thing everybody asks.” A wedding from $3,900: eight hours, two photographers, 30 sneak peek photos in 48 hours. Then the certificate of insurance, with a box where she types her venue and a promise: “Ours goes out the day yours asks.” She’s choosing who will kneel in front of her grandmother with a camera on a day she can’t do over. That page is how she says yes.
 
-Put your name on Low Sun before your next reception. Type it and see it on the photography design in about two seconds, on your own phone, in the lull between the ceremony and the cocktail hour. Try any name, even a competitor’s. We can’t see it. See your name on the photography design (https://websitedesignernearmenow.com/?t=photographer#make)
+Let the photographer she didn’t pick wonder how she knew to ask for 6:41.
 
-If you’re the photographer every guest asks for a card, hand them a page that answers. No setup fee, and after 12 payments it’s yours, on a domain registered in your name from the first day. See every line of the price (https://websitedesignernearmenow.com/#pricing)
+## Three ways to hand her the evening
 
-## Active, Static or WOW: one photographer, three ways
+Low Sun Photo Co. is made up, and so is Sana, her olive jacket and her ridge outside Wildwood. Every phone below is our photography design with her name where yours goes.
 
-Active is the short page that keeps the money questions: the portfolio evenings, each session with its price and its wait, the park rules and the insurance certificate (most venues ask every vendor for one). Static adds Sana’s note, the questions couples ask and three evenings already worked out for Wildwood, standing still.
+WOW is the one with the film and the light planner: $297 a month, about ten dollars a day, for the page she judges you by before she trusts you with a day she only gets once.
 
-WOW adds the film with sound, the live light planner and a hiring form that opens: “Second shooter or photo editor? Send Sana your gallery.” If your second shooter has ever bailed on a Thursday before a Saturday wedding, that form will read like a promise.
+You didn’t learn to backlight a bride without losing her face so you could spend your nights learning web design.
 
-## The fine print on a site you rent
+## You chase the light. We build the site.
 
-One big photo-hosting site for photographers says this in its own privacy policy: photos in an account that gets closed are “de-published almost immediately” and permanently removed from its active systems 60 days later. Years of your best evenings, sitting on somebody else’s month-to-month.
+Your nights already belong to the gallery queue. We do the complicated for you: the design, the film, the light planner with your name on its button, your sessions and your prices, a domain registered in your name, the settings that keep it running. You keep doing what people pay you for, flat on your stomach in the wet grass for the angle nobody else saw, calling out the last minutes of sun so the couple forgets to pose. And when your phone buzzes at the reception, it’s a date with its light already worked out.
 
-Here’s ours, read out loud. From $149 a month, with no setup fee. Twelve payments and the site is yours; leave before that and you pay the rest of the 12. Once the 12 are paid, keeping it running online with us is $49 a month, and changes you ask for are $60 per half hour. Up to 30 minutes of small edits a month come with the first 12 months. The domain is in your name from the first day, and if you’re moving on, we hand you the files.
+The terms fit in the lull before the sparkler exit. 12 payments, and it’s yours. Your first 12 months include up to 30 minutes of small edits a month. After the 12, keeping it online with us is $49 a month, edits are $60 per half hour when you ask, and if you’re moving on, we hand you the site files. Leave early? Pay what’s left of the 12.
+
+Put your name where Low Sun Photo Co.’s is. Type it and see it on the photography design in about two seconds, on your own phone, between the ceremony and the cocktail hour. Put your name on the photography design (https://websitedesignernearmenow.com/?t=photographer#make)
+
+Pick the one that fits your Saturdays. Active, Static or WOW, from $149 a month, each with your name on it before you pay. See all three plans (https://websitedesignernearmenow.com/#pricing)
 
 ## Frequently asked questions
 
-### How do I build a website for my photography?
-
-You can build it yourself on a builder, late, between culling and editing. Or type your name on our photography design and see it finished before you pay. Either way, put three things where a phone shows them first: your prices, when the photos arrive, and a way to text you a date.
-
 ### Is $4000 a lot for a wedding photographer?
 
-It’s above the $3,000 average couples reported in one big wedding planning site’s yearly survey, and above the $3,500 that couples with more than 100 guests averaged. Whether it feels like a lot depends on what your page says it buys. Our demo spells it out: from $3,900 for eight hours with two photographers, 30 sneak peek photos in 48 hours and 600 or more in the gallery. A couple can weigh that. Nobody can weigh a price they have to email for.
-
-### Which website builder is best for photographers?
-
-The one you never have to learn. Every evening spent dragging boxes around a builder is an evening your gallery queue just sits there. We build it, you see it with your name on it before you pay, and after 12 payments it’s yours.
-
-### Is AI replacing photography?
-
-Not at the reception. AI can draw a couple at sunset who never existed. It can’t kneel in the grass at 6:41 on their date. The bigger change is people, not software: the U.S. Bureau of Labor Statistics projects photographer jobs to shrink 1 percent over ten years while the self-employed side grows. More names for a couple to compare you with, not fewer.
+To her, it depends on what the $4,000 buys. On our photography design she sees it before she asks: from $3,900 for eight hours with two photographers, 30 sneak peek photos in 48 hours, 600 or more in the full gallery. Made-up prices. Yours go in their place.
 
 ### What not to say to a photographer?
 
-Ask around and you’ll hear “You must have a really nice camera.” The one that costs you bookings is a line photographers say themselves: “Just look me up on Instagram.” Say your website instead, and make sure it answers her date, her price and her wait before she has to ask.
+Whatever is on her list, our photography design takes the hardest question off it. Her price and the day her gallery lands are already on the page, so her first words to you can be her date.
+
+### How do I build a website for my photography?
+
+You don’t have to learn how. Type your name on our photography design and it’s there in about two seconds, film and light planner and all, on your own phone, before you pay.
+
+### Is AI replacing photography?
+
+Not the photographer kneeling in the grass at 6:41 on her date. Your customer just asked ChatGPT who to call. It didn’t say your name. Our photography design gives it more to find: your sessions, your prices, your towns, in plain words.
 
 ---
 
-# Accountant website design: Your client gave her daughter your name. Then she searched it.
+# Accountant website design: Her shoebox spilled at 11 p.m. Your website printed her list.
 URL: https://websitedesignernearmenow.com/accountant-website-design/
 Author: Lane Forman, Website Designer Near Me Now
-Published: 2026-12-26  |  Updated: 2026-12-26
+Published: 2026-12-26  |  Updated: 2026-12-27
 
 Q: What is the best website for accountants?
-A: One that answers what the IRS tells clients to check before they call: your credentials, whether you’ll be around after the return is filed, and the records you’ll ask to see. Put your credentials, your off-season hours, a what-to-bring list and starting prices up front, with your phone number big on every screen.
+A: One that makes her realize you’re the only one to hire. On our accountant design, she picks what happened to her this year, a tape prints the list you’ll ask for with her dates in red, and one button texts it to you, at whatever hour she finds you.
 
-The tape comes off the ten-key in one long curl.
+Every receipt since January is on her floor.
 
-You staple it inside the folder. Your longtime client has just signed page two. She caps the pen and mentions her daughter drives deliveries on weekends now. A tax form came in the mail with a K on it, and her daughter won’t open the envelope.
+A W-2 from the day job. A 1099 from weekend deliveries, still sealed. Gas receipts curling, half of them fading to blank. It’s eleven at night, too late to call anybody, so she opens your website and picks what happened to her this year: A W-2 job. A side gig or 1099. A tape prints down her screen the way it comes off a ten-key, the list you’ll ask her for, her dates in red. Under it, one red button with your name on it. She texts you the whole list from the carpet.
 
-“Have her call me,” you say, the way you always do.
+You read it at your desk the next morning, somebody else’s return half run, the tape curling off the ten-key and onto your shoe. Her job, her 1099, her mileage, her dates, on your phone before she’s ever heard your voice.
 
-Her daughter doesn’t call. On a Sunday night she sits on the carpet of her first apartment with a shoebox in her lap: a W-2 from the day job, a stack of gas receipts already fading to blank, that envelope with the K. It’s eleven o’clock. Nobody calls an accountant at eleven o’clock. She types your name.
+That’s the feeling of owning our accountant design: your firm’s name across the top of her screen at eleven at night, asking her the questions you’d ask while your office is dark.
 
-She gets a map pin, a photo of your door and a phone number she can’t use until morning. Then she finds your competition. Their site asks her one thing: what happened to you this year? She picks A side gig and a list prints down her screen like adding machine tape. Every 1099. The mileage log. Four dates in red, the quarterly payments nobody ever told her about. At the bottom, a button: text this list. She sends it from the carpet at 11:40.
+You know the other version. Her mother has signed at your desk for years and tells her to call you. She means to. Then one night she finds a firm whose website printed her list before she asked, and she texts them from the floor. Next spring her mother caps your pen after page two and mentions it, a little sorry: “She found somebody online.” You tear off the tape and file the mother’s folder. The daughter’s sits in somebody else’s drawer now. Their ten-key isn’t faster than yours. Their website just answered her at eleven at night.
 
-Next spring her mother signs page two again. “She found somebody online,” she says, a little sorry about it. “They do her quarterlies.” Four due dates a year, every year, and the April return on top. You nod and tear off the tape.
+## A website for accountants that says: Bring the shoebox
 
-Your referrals still work. They just finish in a search bar now.
+That’s the headline on our accountant design, word for word. It opens on a film with sound, a shoebox tipped out over a table late at night, every column run on the tape twice, a lid that stays on the next morning.
 
-That site could have been yours. It’s the design in the phone at the top of this page, with a made-up firm’s name on it where yours should be. Type yours up there and it’s on that design in about two seconds. First, a question only you can answer: who sent you your last new client? A client, a client’s kid, or a search?
-
-## The IRS tells her what to check about you
-
-Anyone can be a paid tax return preparer as long as they have an IRS Preparer Tax Identification Number, the IRS says. So on a map, the CPA, the enrolled agent and the bookkeeper who does returns every spring all look the same: a pin, a door, a phone number.
-
-She’s about to hand one of them her Social Security card. The IRS knows what that means: on its page about choosing a preparer (https://www.irs.gov/tax-professionals/choosing-a-tax-professional), it says your preparer knows about your marriage, your income, your children and your Social Security numbers. Its topic on choosing a return preparer (https://www.irs.gov/taxtopics/tc254) gives her a test. Check the person’s credentials. Consider whether the firm will be around for months or years after the return is filed. And good preparers will ask to see your records and receipts. By the government’s own test, the preparer who asks for the shoebox first is the good one.
-
-Take her test tonight, on your phone. Search your last name and ZIP code in the IRS Directory of Federal Tax Return Preparers (https://irs.treasury.gov/rpo/rpo.jsf): its results show her your name, city, state, ZIP code and credentials. If you’re a CPA, find yourself on your state board of accountancy’s licensee search; in Missouri, that’s the State Board of Accountancy’s (https://pr.mo.gov/accountancy-search.asp) active licensee search. Then search your firm’s name and count how many of her three questions the first screen answers.
-
-She has a fourth one she won’t say out loud: what will this cost me? The rulebook you already practice under says you may answer it in public. Circular 230 (https://www.ecfr.gov/current/title-31/subtitle-A/part-10/subpart-B/section-10.30) lets a practitioner publish fixed fees for routine services, hourly rates, a range of fees, or the fee for a first consultation, by any method that stays truthful. The catch worth knowing: you can charge no more than a published rate for at least 30 calendar days after the last date it was published. A starting price on your site isn’t a guess. It’s a promise with a 30-day tail. Ours sits in plain sight too: from $149 a month, 12 payments and it’s yours, no setup fee.
-
-The IRS gives her your name and your ZIP code. Your website gives her everything else.
-
-## Our website design for accountants asks what happened to her this year
-
-The question near the top of its WOW page is the one you answer across the desk all January: what do I bring this year? She picks what happened to her. A W-2 job. A side gig or 1099. A rental, a new baby, a move between states, an IRS letter, Social Security. The tape prints the list she’ll be asked for, with her dates in red.
-
-Pick A side gig and count the red lines. The IRS line is owing $1,000 or more: past it, estimated tax payments run on four payment periods a year. So the youngest client in the folder, the one with the 1099, has a due date four times a year, not once. The preparer who answered her at eleven o’clock is the one she calls about all four.
+Then the question she’d have called to ask: What do I bring this year? She picks what happened to her, and the tape prints the list with her dates in red over one red button: Text this list to Yvette.
 
 The what-to-bring tape, set to a W-2 job and a side gig.
-Under the tape sits one red button: Text this list to Yvette. Her year goes out as a text, already typed, at whatever hour she finds you. That’s the “what do I bring?” call, answered before your phone rings.
+Further down, the demo prices its returns in the open: a W-2 return, federal and Missouri, $240; a side gig, $150 more. A promise in plain words: “She shows you her credentials before you hand over the shoebox.” And for the envelope she’s left under the keys for three days, a button: Call about a letter. She’s about to hand somebody her whole year. That page is how she decides it’s you.
 
-Tape & Total is made up: an accounting firm on the second floor on Argonne Drive in Kirkwood, where the stairs creak on the fourth step. Further down its page sits the rest of the IRS test. The license on the wall, upstairs on Argonne. Hours from April 16 through December, Monday to Thursday, 9 to 5, so she can see somebody is upstairs after the rush. And a button that says Call about a letter.
-
-Yours gets your name, your street, your credential and your prices. CPA, enrolled agent, tax preparer or bookkeeper, in a two-partner office or signing returns alone in a spare bedroom: it’s the same website design for accountants underneath.
-
-## Not in the IRS directory yet?
-
-This part costs you nothing and has nothing to do with us. The directory lists attorneys, CPAs and enrolled agents with a valid PTIN, plus every preparer who holds an Annual Filing Season Program (https://www.irs.gov/tax-professionals/annual-filing-season-program) Record of Completion. That program is voluntary. It takes 18 hours of continuing education, including a six-hour federal tax law refresher course with a test, a renewed PTIN, and your consent to the obligations in Circular 230. In return, your name sits where the IRS sends her to look.
+Let your competition spend March answering “what do I bring?” on the phone.
 
 ## Three ways to hand her the list
 
-Static prints one household’s tape and holds still: a W-2 job, a side gig and a baby in October, with “Call, and Yvette prints yours.” WOW lets her print her own. It opens on a film with sound, then the headline settles in: Bring the shoebox. Every version is the same accountant website design underneath; what changes is how much of it moves, and more importantly how it helps your client choose you and prepare for you even before they see you.
+Tape & Total is made up, and so is Yvette, her beige phone and the stairs on Argonne that creak on the fourth step. Every phone below is our accountant design with her name where yours goes.
 
-Static and WOW both walk her through the envelope she’s left under the keys for three days. A CP2000, in plain words: it proposes changes to the return, and it isn’t a bill. WOW adds a hiring form for the week your season help takes another job: “Seasonal tax preparer or front desk? Tell Yvette about you.” The answer goes up the stairs.
+WOW is the one with the film and the tape that prints her list: $297 a month, about ten dollars a day, for the page she judges you by before she hands you her Social Security card.
 
-## The price, run twice
+You didn’t learn to run a shoebox down to a signed return so you could spend your nights learning web design.
 
-You don’t trust a total you only ran once. Run ours.
+## You run the tape. We build the site.
 
-- Active, each month $149
+In February your nights already belong to other people’s returns. We do the complicated for you: the design, the film, the tape that prints her list with your name on its button, a domain registered in your name, the settings that keep it running. You keep doing what people pay you for, every column run twice, the letter answered before the date printed on it, a client who climbs out of her chair without her grocery bag of receipts. And when your phone buzzes in February, it’s a list, not a question.
 
-- Setup fee None
+The terms, run twice. 12 payments, and it’s yours. Your first 12 months include up to 30 minutes of small edits a month. After the 12, keeping it online with us is $49 a month, edits are $60 per half hour when you ask, and if you’re moving on, we hand you the site files. Leave early? Pay what’s left of the 12.
 
-- Payments, then the site is yours 12
+Put your name where Tape & Total’s is. Type it and see it on the accountant design in about two seconds, on your own phone, between returns. Put your name on the accountant design (https://websitedesignernearmenow.com/?t=cpa#make)
 
-- Leave early: pay what’s left of the 12 +
-
-- After the 12, keeping it running online with us, each month $49
-
-- Moving on after the 12? We hand you the site files Yours
-
-- Changes, per half hour $60
-
-- Small edits each month, first 12 months 30 min
-
-- Domain registered in your name from the first day *
-
-Run it again. Same total. No logo? We create five for you to choose from, and the one you choose is yours forever. Your site is live in about a week of getting your logo, photos, two main brand colors and prices. We build it so you can focus on the shoeboxes and grocery store bags full of receipts.
-
-Put your firm’s name on Tape & Total before the next shoebox lands on your desk. Type it and see it on the accountant design in about two seconds, on your own phone, between returns. Put your name on the accountant design (https://websitedesignernearmenow.com/?t=cpa#make)
-
-If you run every column twice, read our price the same way. No setup fee, 12 payments and it’s yours, on a domain registered in your name from the first day. Check our math (https://websitedesignernearmenow.com/#pricing)
+Run the numbers on all three. Active, Static or WOW, from $149 a month, each with your name on it before you pay. See all three plans (https://websitedesignernearmenow.com/#pricing)
 
 ## Frequently asked questions
 
 ### How do tax preparers get clients?
 
-Mostly the way you already do: a client hands somebody your name. What changed is the next step. That person looks you up before calling, and the IRS tells her to check your credentials and whether you’ll be around after the return is filed. Give her one place to check both.
+The way she found you: a name from her mother, then a search late at night. On our accountant design, that search ends on her own list, her dates in red, and a button that texts it to you.
 
-### What can a CPA do that a tax preparer cannot?
+### How much does an accountant usually charge to do taxes?
 
-Represent a client in any matter before the IRS. Only attorneys, CPAs and enrolled agents can represent taxpayers in all matters, including audits, collections and appeals. Annual Filing Season Program preparers have limited rights, for returns they prepared and signed. Whichever you are, say it in plain words on your website, where she reads it before she calls.
+On our accountant design she sees it before she asks: a W-2 return, federal and Missouri, $240; add a side gig, $150 more; an IRS letter answered, $150. Made-up prices. Yours go in their place.
 
-### How do I find out if my tax preparer is legit?
+### How can I choose a trustworthy tax preparer?
 
-Start where the IRS starts: check the person’s credentials, and whether the firm will be around for months or years after the return is filed. The IRS directory lists attorneys, CPAs, enrolled agents and Annual Filing Season Program preparers. Good preparers also ask to see your records and receipts.
+She goes by what she can see. On our accountant design, that’s a promise in plain words to show her the credentials before she hands over the shoebox, and a button for the letter she’s afraid to open: Call about a letter.
 
 ### Will tax preparers be replaced by AI?
 
-Not at the desk, where a shoebox turns into a signed return and a person answers for it. Where AI already shows up is before the first call. Your customer just asked ChatGPT who to call. It didn’t say your name, because it answers from what it can find written about you.
-
-### Is tax preparer a good side hustle?
-
-It can be. The PTIN gets you in the door, and the voluntary Annual Filing Season Program adds 18 hours of continuing education and a place in the IRS directory. The clients you want still arrive the same way: a name, then a search. We build your website so that search gives your client the answers they need.
+Not at the desk, where a shoebox turns into a signed return and a person answers for it. Your customer just asked ChatGPT who to call. It didn’t say your name. Our accountant design gives it more to find: your credentials, your prices, your hours, in plain words.
 
 ---
 
