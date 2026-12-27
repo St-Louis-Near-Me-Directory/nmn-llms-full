@@ -11,6 +11,82 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
+# “I’m Not Good at Computer Stuff. Just Give Her My Number.”
+URL: https://websitedesignernearmenow.com/blog/simple-website-for-small-business-moving/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-27  |  Updated: 2026-12-27
+
+Q: Can I teach myself web design?
+A: Yes. The Bureau of Labor Statistics says people who do it for a living come from anywhere between a high school diploma and a bachelor’s degree. The real cost is your hours. If you’d rather spend them on jobs, Website Designer Near Me Now shows your business on a real design before you pay, from $149 a month.
+
+Rrrip. The last strip of tape comes off a wardrobe box in Dana’s new hallway, and Luis balls it up and stuffs it in his back pocket with the rest. Two flights today, a dresser stood on end at every turn. His shirt is glued to him under the back brace, and the furniture pads smell like every basement they’ve ever been in.
+
+Dana writes the check on the bare counter. “My sister’s moving in March. Do you have a website I can send her?”
+
+Luis winds a dolly strap around his fist. “I’m not good at computer stuff.” He laughs. “Just give her my number.”
+
+She tears a flap off an empty box and writes LUIS on it in marker, ten digits underneath. “Perfect.” She props it against the microwave.
+
+March. Luis is standing in the back of the truck with a stack of folded pads on his shoulder when his phone buzzes. Dana.
+
+“Hi Luis! My sister found somebody online. They had a price right on the page. Hope you’re well!”
+
+He types “No problem.” Deletes it. Types it again. Sends it.
+
+Movers, how many times have you said “just give them my number” this year? Tell us your version.
+
+## Two first screens, side by side
+
+Sunday night Luis tries anyway. Couch, ice pack wedged behind his lower back. A builder asks him to pick a look from a wall of them. He picks one with a cardboard box on it, types Luis’s Moving, and the screen hands it back: a stock photo, a contact form, “Call for a quote.” A checklist slides up. Connect a domain. Set up hosting. Turn on SSL. Compress your images.
+
+He runs a moving crew, not a web design studio. He closes it before the ice pack goes warm.
+
+Then he opens our moving design. “Lease ends Friday?” fills the top of the screen, and the phone number sits in a big button right under it. Below that, a move planner: studio or two bedrooms, which floor out, which floor in, how far, a piano or not. The crew, the truck, the hours and a price range change as you pick.
+
+Further down, a dresser comes down a third floor walk-up, all 32 steps: drawers out first, a blanket on the banister, stood on end at the landing. Kitchen boxes get red tape. Beds get built again before the crew leaves.
+
+That’s the moving design. Two buttons ride along the bottom the whole way down, call or text a photo, and the live version opens on a short film. See yours before you pay.
+
+Ten digits on a cardboard flap, propped against a microwave.
+
+## Can I teach myself web design?
+
+Yes, you can. The Bureau of Labor Statistics says the people who do it for a living come from anywhere between a high school diploma and a bachelor’s degree.
+
+Read the fine print where you’d practice, though. One big website builder’s own help pages say a trial site stays private until you pay for a plan, that registering or connecting a domain doesn’t publish it, and that when a trial expires, all content is marked for permanent deletion. The learning happens on a site no customer can see.
+
+Three checks show how much is left to learn. Can a customer see a price range for their move without calling? Is your number one touch away at the top of every screen? Ever cross a state line? Federal rules say an interstate mover with a website must display prominently a link to the DOT’s “Ready to Move?” booklet, or a true copy of it.
+
+The other road takes one evening. Type your company name in and look at it on your phone. Like it? After you pay, reply to the welcome email with your logo and five to ten photos from your phone. The site goes live in about a week of getting your logo, photos, two main brand colors and prices.
+
+Put your crew’s name on the moving design before you spend a dollar. It shows up in about two seconds, on your own phone. Try your company name on it (https://websitedesignernearmenow.com/?t=moving#make).
+
+If you run the crew, twelve payments and the site belongs to you. Plans start at $149 a month, no setup fee, with your domain registered in your name from the first day. How the twelve payments work (https://websitedesignernearmenow.com/#pricing).
+
+## Frequently asked questions
+
+### Is coding a lot of math?
+
+Not for a business website. A moving company’s site is words, photos, a phone number and prices, laid out so a phone shows them fast. It’s knowing what a nervous customer needs to see first.
+
+### Is coding 2 hours a day enough?
+
+To learn the basics, it can be. For a mover, those two hours come out of the same day as the load, the drive and the stairs. The real question is whether your evenings earn more on a staircase or a keyboard.
+
+### Is 27 too late to learn coding?
+
+No. People pick it up at every age. The better question for an owner is whether you want a new career or a website. If it’s the website, you can have one without learning to code at all.
+
+### Do coders get paid well?
+
+Yes. The Bureau of Labor Statistics puts the median annual wage for web developers at $92,650, and for web and digital interface designers at $104,000. That’s the going rate for the skill you’d be teaching yourself.
+
+### Do I need to learn code to have a website?
+
+No. With Website Designer Near Me Now, you see your business on a real design in about two seconds, before you pay. Then we wire it up: your domain in your name, and your Facebook and Instagram pointed at the new site.
+
+---
+
 # “Just Have Him Call Me.” He Never Did.
 URL: https://websitedesignernearmenow.com/blog/how-to-get-a-website-for-my-business-caterer/
 Author: Lane Forman, Website Designer Near Me Now
@@ -320,7 +396,7 @@ Starting is easy. Finishing is the hard part: deciding what a bride needs to see
 It is when the designer shows you the finished look before you pay and does the parts you’d rather not learn. You’re a photographer, not a web studio. Your evenings belong to editing, sleep and the next shoot.
 
 ### Can I teach myself web design?
-Yes, plenty of people do. The real question is what it costs in evenings you would otherwise spend culling and editing. Learn it if you enjoy it. If not, that hour is worth more in your editing chair.
+Yes, plenty of people do. The real question is what it costs in evenings you would otherwise spend culling and editing. Learn it if you enjoy it. If not, that hour is worth more in your editing chair. Full answer: Can I teach myself web design? (https://websitedesignernearmenow.com/blog/simple-website-for-small-business-moving/)
 
 ### How much does a logo usually cost?
 It swings widely with who draws it. With us, if you don’t have a logo yet, we create five so you can choose the one you like best, at no extra cost, and the one you choose is yours forever. Full answer: How much does a logo usually cost? (https://websitedesignernearmenow.com/blog/i-need-a-logo-for-my-business-barber/)
@@ -544,7 +620,7 @@ Yes. The catch is ownership. The U.S. Copyright Office says AI output can be pro
 Putting one up is easy now. The hard part is every true detail: your head count, your rain plan, your prices, a number that rings. With Website Designer Near Me Now you send those once, in a reply to our welcome email. Full answer: How difficult is making a website? (https://websitedesignernearmenow.com/blog/is-it-hard-to-make-a-website/)
 
 ### Can I teach myself web design?
-You can, on nights you’d otherwise spend setting tables. The quick tools still guess at your room and leave the checking to you. With Website Designer Near Me Now there’s nothing to learn, and you’re live in about a week of sending your details.
+You can, on nights you’d otherwise spend setting tables. The quick tools still guess at your room and leave the checking to you. With Website Designer Near Me Now there’s nothing to learn, and you’re live in about a week of sending your details. Full answer: Can I teach myself web design? (https://websitedesignernearmenow.com/blog/simple-website-for-small-business-moving/)
 
 ### What will AI never take over?
 Standing in your room at the hour the light comes through the west windows, knowing where the floor dips and which outlet the DJ always needs. That’s what a couple books, and it reaches the site only from you.
