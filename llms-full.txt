@@ -11,6 +11,74 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
+# “We’ll Get a Website When the First House Sells.”
+URL: https://websitedesignernearmenow.com/blog/what-if-my-llc-makes-no-money-first-year-homebuilder/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-28  |  Updated: 2026-12-28
+
+Q: What if my LLC makes no money its first year?
+A: A one-member LLC is a “disregarded entity,” so even a zero year goes on the owner’s 1040, generally Schedule C. A multi-member LLC files Form 1065 unless it had no income and no deductible expenses. Missouri LLCs file no annual report. Each state sets its own rules, so check yours with its Secretary of State.
+
+The subfloor booms under every step. Saturday, almost four, and Teo is walking a couple through the second story of his first house: walls still open, house wrap snapping against the window holes, the air sharp with cut pine. The wife stands where the kitchen window will go and holds her phone up to the gap. Her husband counts on his fingers, something about a walkout.
+
+“Do you have a website? My mom wants to see your other houses.”
+
+Teo laughs and knocks on a stud. “This is the other house. We’ll get a website when this one sells.”
+
+She nods, smiling. She takes a picture of the stairwell, then one of the sign by the curb on the way out. At the car she’s already typing, head down, before the door shuts soft.
+
+That night his phone lights up once. It’s the lumber yard.
+
+On the couch, with sawdust still in the creases of his knuckles, he opens two web designers’ pages. No price on either one. Both end on the same button: book a call. He closes them and sets the phone face down on the cushion.
+
+Builders: who did you send your first buyers to, a website, a Facebook page, or the house itself?
+
+Upstairs, the house wrap keeps snapping in the wind.
+
+That’s our homebuilder design, shown on a made-up Lake St. Louis builder called Story Pole Custom Homes. The first screen asks the buyer’s own question in big type, When do we get the keys?, around a key dropping into an open palm on a brick porch. Lower down, a calendar: pick the month you sign and it shows the month you move in. The live version opens on a short film of a young family walking a wooded lot between pink survey flags. See yours before you pay. Notice what sits on the page itself: homes from $245 a square foot, before anyone asks a buyer’s budget.
+
+## How long can an LLC go without making money?
+
+When an activity’s gross income tops its deductions in 3 or more of 5 consecutive years, it presumes it’s an activity engaged in for profit, so a first house that closes in year two is not a hobby by default. Whether that fits your years is a tax pro’s call. This month’s list is shorter:
+
+1. Circle March 15 if you have a partner. A two-member LLC files Form 1065 by the 15th day of the 3rd month after its tax year ends, March 15 for a calendar year, unless it got no income and had no deductible expenses. A house in framing has expenses. Late costs $255 per partner for each month, up to 12 months (adjusted each year; see the Form 1065 instructions (https://www.irs.gov/instructions/i1065)). Flying solo? The zero rides on your own 1040, generally Schedule C.
+
+2. Keep the receipts from before you opened. The IRS says start-up costs may include advertising, and you can elect to deduct up to $5,000 of business start-up costs plus up to $5,000 of organizational costs (see Publication 583 (https://www.irs.gov/publications/p583)). Your tax pro decides what counts.
+
+3. Shoot the frame before the drywall. The open studs, the stairwell she photographed, the wiring before it disappears behind the board.
+
+4. Put the house going up on a page. Those frame photos, your number big enough to press, and the month a buyer could move in.
+
+We side with Teo against the book-a-call button. Ours puts the price on the page: from $149 a month, no budget question.
+
+Type your company’s name and watch the homebuilder design become yours. It takes about two seconds, and you see it before you pay. See your builder site (https://websitedesignernearmenow.com/?t=homebuilder#make)
+
+If you run the crew, twelve payments and the site is yours, with the domain in your name from the first day. Plans start at $149 a month with no setup fee. See the whole price (https://websitedesignernearmenow.com/#pricing)
+
+## Frequently asked questions
+
+### What happens if you start an LLC and do nothing?
+
+In Missouri, no annual report comes due: the Secretary of State says LLCs don’t file one. Federal rules still apply. A multi-member LLC skips Form 1065 only if it had no income and no deductible expenses that year. Other states set their own rules.
+
+### Do I have to file taxes if my LLC made no income?
+
+If you’re the only member, the LLC’s year goes on your own 1040, generally Schedule C, zero and all. A multi-member LLC files Form 1065 unless it neither received income nor had deductible expenses. A tax pro can confirm your case.
+
+### What do I put in my LLC report if I have no income?
+
+In Missouri there’s no annual LLC report to fill out; the Secretary of State’s answer is “No.” Federally, a single-member LLC reports its year, even a zero, on the owner’s 1040, generally Schedule C. Elsewhere, check that state’s Secretary of State.
+
+### At what point does an LLC have to pay taxes?
+
+For a one-member LLC, self-employment tax starts once net earnings from self-employment reach $400. Income tax follows your whole 1040, not the LLC alone. An LLC that elects to be taxed as a corporation plays by different rules, so ask a tax pro.
+
+### Is it better to be self-employed or LLC?
+
+For federal income tax, a one-member LLC is usually treated like you: the IRS calls it a “disregarded entity,” and its year lands on your own return. An LLC itself is set up under state law, so ask a tax pro or attorney first.
+
+---
+
 # “We’re Working on a New One,” She Told the Property Manager
 URL: https://websitedesignernearmenow.com/blog/which-web-design-company-is-best-commercial-cleaning/
 Author: Lane Forman, Website Designer Near Me Now
@@ -1428,7 +1496,7 @@ With us, plans start at $149 a month with no setup fee, for 12 payments, and the
 That depends on how your LLC is taxed, and it’s a question for your preparer, not a web company. The part that touches your website: put the bill in the business’s name and pay it from the business card, so it lands on the business statement next to the rest of your business bills. Full answer: How does an LLC owner pay themselves? (https://websitedesignernearmenow.com/blog/how-does-an-llc-owner-pay-themselves/)
 
 ### What if my LLC makes no money its first year?
-The bills still come, and the website is one of them. Keep the invoice and the card statement for every payment anyway, and write down the day the site went live. A slow first year is exactly when you don’t want your preparer guessing what a Website Package was.
+The bills still come, and the website is one of them. Keep the invoice and the card statement for every payment anyway, and write down the day the site went live. A slow first year is exactly when you don’t want your preparer guessing what a Website Package was. Full answer: What if my LLC makes no money its first year? (https://websitedesignernearmenow.com/blog/what-if-my-llc-makes-no-money-first-year-homebuilder/)
 
 ### What is the $800 LLC fee?
 It’s California’s. The California Franchise Tax Board (https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html) says every LLC doing business or organized in California must pay an annual tax of $800, due even if you aren’t doing business, until you cancel the LLC. Other states set their own fees. Keep that receipt in the same folder as the web invoice. Full answer: What is the $800 LLC fee? (https://websitedesignernearmenow.com/blog/what-is-the-800-llc-fee-trainer/)
@@ -1557,7 +1625,7 @@ Here’s our clock. Sign up and reply to our welcome email with your logo, two m
 People are asking
 
 ### What if my LLC makes no money its first year?
-In California, it still owes. The Franchise Tax Board (https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html) says every LLC doing business or organized there must pay an annual tax of $800, due even if you are not conducting business, until you cancel the LLC. The first payment is due by the 15th day of the 4th month after you file with the Secretary of State. Other states set their own fees, so look yours up before the paperwork.
+In California, it still owes. The Franchise Tax Board (https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html) says every LLC doing business or organized there must pay an annual tax of $800, due even if you are not conducting business, until you cancel the LLC. The first payment is due by the 15th day of the 4th month after you file with the Secretary of State. Other states set their own fees, so look yours up before the paperwork. Full answer: What if my LLC makes no money its first year? (https://websitedesignernearmenow.com/blog/what-if-my-llc-makes-no-money-first-year-homebuilder/)
 
 ## Frequently asked questions
 
