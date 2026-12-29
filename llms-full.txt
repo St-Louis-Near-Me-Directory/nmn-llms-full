@@ -108,7 +108,7 @@ On her 3 a.m. break Yesenia sits on an upturned mop bucket on the second floor, 
 
 She opens the next one. Weeks, plural, a lot of them. The third says starting at, with a little star.
 
-Her email has one more, from nobody she knows: page one of Google for her company, guaranteed. She reads it twice. Google’s own guide to hiring that kind of help says no one can guarantee a top ranking, and to treat those emails like “burn fat at night” diet pills.
+Her email has one more, from nobody she knows: page one of Google for her company, guaranteed. She reads it twice. Google’s own guide to hiring that kind of help (https://developers.google.com/search/docs/fundamentals/do-i-need-seo) says no one can guarantee a top ranking, and to treat those emails like “burn fat at night” diet pills.
 
 Discovery calls happen at ten in the morning. Yesenia’s day starts at six at night.
 
@@ -416,7 +416,7 @@ Next spring, somebody’s sister types his name. This time the first thing on he
 
 ## What percentage of small businesses don’t have a website?
 
-NFIB’s Small Business and Technology survey found 82% of small businesses have their own website, but only 66% of businesses with no employees do. At 50 or more employees, it’s 97%.
+NFIB’s Small Business and Technology survey (https://www.nfib.com/wp-content/uploads/2025/06/2025-NFIB-Technology-Survey.pdf) found 82% of small businesses have their own website, but only 66% of businesses with no employees do. At 50 or more employees, it’s 97%.
 
 Run her sister’s search yourself tonight. It takes two minutes on your phone:
 
@@ -432,19 +432,19 @@ Run her sister’s search yourself tonight. It takes two minutes on your phone:
 
 ### Do I need a website for my business if it’s just me?
 
-Just you is most businesses: the SBA counts 82.3 percent of U.S. small businesses with no employees. Tonight, type your business name and town into your phone like a customer who has never called you, and count three things: your photos, your number, a price.
+Just you is most businesses: the SBA counts (https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf) 82.3 percent of U.S. small businesses with no employees. Tonight, type your business name and town into your phone like a customer who has never called you, and count three things: your photos, your number, a price.
 
 ### What is the #1 reason businesses fail?
 
-Owners argue about the why forever. The SBA’s numbers show the when: the five-year survival rate for new employer establishments was 49.2 percent, so more than half close before five years. Those early years are when every job depends on somebody finding you.
+Owners argue about the why forever. The SBA’s numbers show the when (https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf): the five-year survival rate for new employer establishments was 49.2 percent, so more than half close before five years. Those early years are when every job depends on somebody finding you.
 
 ### What business is least likely to fail?
 
-The one that has already lasted. By the SBA’s numbers, 69.5 percent of businesses that reach five years reach ten, and 76.1 percent of those that reach ten also reach fifteen. Getting through the first five is the hard part.
+The one that has already lasted. By the SBA’s numbers (https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf), 69.5 percent of businesses that reach five years reach ten, and 76.1 percent of those that reach ten also reach fifteen. Getting through the first five is the hard part.
 
 ### What small businesses are booming right now?
 
-One-person ones. The SBA says the number of firms with no employees nearly doubled, from 15.4 million in 1997 to 29.8 million in 2022. A lot of today’s businesses are one person, one set of tools and a phone.
+One-person ones. The SBA says (https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf) the number of firms with no employees nearly doubled, from 15.4 million in 1997 to 29.8 million in 2022. A lot of today’s businesses are one person, one set of tools and a phone.
 
 ### Are websites going to be obsolete?
 
@@ -992,7 +992,7 @@ A: No. SEO consultant Lily Ray compared 64 “best software” searches in Googl
 
 Her thumb stops on your name at a quarter to ten.
 She’s on the couch with the TV muted, phone a few inches from her face, and she just asked Google who’s good at what you do. There you are in the answer. She presses your name, and it opens onto a Facebook page last posted in March. Her thumb slides back up to the next name.
-That’s exactly where Google just moved. SEO consultant Lily Ray ran the comparison on 64 “best software” searches in Google’s AI Overviews, June against December, and sorted what the AI cited:
+That’s exactly where Google just moved. SEO consultant Lily Ray ran the comparison on 64 “best software” searches (https://www.linkedin.com/posts/lily-ray-44755615_the-composition-of-googles-ai-overview-citations-activity-7538806844983783424-7bW2) in Google’s AI Overviews, June against December, and sorted what the AI cited:
 
 - Lists a company wrote about itself, usually with its own product at number one: 37% of the sources in June. 2% by December.
 - The companies’ own product pages and homepages: 12% in June. 45% by December.On her phone, that’s your name opening onto somebody’s list, or onto your own front door. Screenshot those two lines. They’re your answer to the next person who tells you websites are dead. The page Google’s AI started sending people to is the one owners were told they didn’t need: the company’s own.
@@ -2553,15 +2553,15 @@ For a one-owner LLC on default tax rules, the order is:
 - The bills due this week. Milk, beans, cups and lids, the roaster, rent, the website.
 - The tax pile. About 14% of the week’s profit, plus your best guess at income tax, into a separate account you don’t touch.
 - You. What’s left is your draw. Move it to your own account and write it down.
-Why 14%? The IRS sets the self-employment tax rate at 15.3%, 12.4% for Social Security and 2.9% for Medicare, and applies it to 92.35% of your self-employment earnings. Multiply the two: about one in seven dollars of profit. A week that leaves $1,000 of profit puts $141.30 in that pile. Every dollar the website takes in step one never even reaches it, or you.
+Why 14%? The IRS sets the self-employment tax rate at 15.3% (https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes), 12.4% for Social Security and 2.9% for Medicare, and applies it to 92.35% of your self-employment earnings. Multiply the two: about one in seven dollars of profit. A week that leaves $1,000 of profit puts $141.30 in that pile. Every dollar the website takes in step one never even reaches it, or you.
 
-Leave every dollar in the business account and you still owe on it: the IRS taxes the profit, not the transfer.
+Leave every dollar in the business account and you still owe on it: the IRS taxes the profit, not the transfer (https://www.irs.gov/publications/p334).
 
 ## Two IRS rules that put money back in step three
 
-You can skip the January check. Estimated payments come due April 15, June 15, Sept. 15 and Jan. 15 of the following year, and the January one covers your holiday rush, due when the tip jar is light. IRS Publication 505 says if you file your return by January 31 and pay the rest of the tax you owe, you don’t need to make the January 15 payment.
+You can skip the January check. Estimated payments come due April 15, June 15, Sept. 15 and Jan. 15 of the following year, and the January one covers your holiday rush, due when the tip jar is light. IRS Publication 505 (https://www.irs.gov/publications/p505) says if you file your return by January 31 and pay the rest of the tax you owe, you don’t need to make the January 15 payment.
 
-The tip jar has its own credit. Hire your first barista and, as the employer, you pay Social Security and Medicare on the tips they report. The IRS gives food and beverage places a way back: Form 8846 claims a credit for those taxes. Ask your tax preparer about it the first quarter you have tipped staff.
+The tip jar has its own credit. Hire your first barista and, as the employer, you pay Social Security and Medicare on the tips they report. The IRS gives food and beverage places a way back: Form 8846 (https://www.irs.gov/forms-pubs/about-form-8846) claims a credit for those taxes. Ask your tax preparer about it the first quarter you have tipped staff.
 
 ## How much should you take out of an LLC?
 
@@ -2581,23 +2581,23 @@ After you sign up, you reply to our welcome email with your logo, photos of the 
 
 ## When the tax pile comes due
 
-The IRS says individuals, including sole proprietors, partners and S corporation shareholders, generally have to make estimated tax payments if they expect to owe $1,000 or more when they file. You figure them on Form 1040-ES. A short payment can bring a penalty even if you’re due a refund. That’s why the pile lives in its own account, away from the register.
+The IRS says individuals, including sole proprietors, partners and S corporation shareholders, generally have to make estimated tax payments (https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes) if they expect to owe $1,000 or more when they file. You figure them on Form 1040-ES. A short payment can bring a penalty even if you’re due a refund. That’s why the pile lives in its own account, away from the register.
 
-The draw itself isn’t taxed, and it isn’t a deduction. IRS guidance for sole proprietors, which is how a one-owner LLC is taxed by default, says you can’t deduct your own salary or any personal withdrawals you make from your business. Take out $500 or $50,000: the tax lands on the profit either way.
+The draw itself isn’t taxed, and it isn’t a deduction. IRS guidance for sole proprietors (https://www.irs.gov/publications/p334), which is how a one-owner LLC is taxed by default, says you can’t deduct your own salary or any personal withdrawals you make from your business. Take out $500 or $50,000: the tax lands on the profit either way.
 
 ## Payroll or a draw: which one is yours?
 
-If you own a one-person LLC and never filed a tax election, it’s a draw. The IRS treats it as part of your own tax return and says the individual owner generally isn’t an employee of the LLC. Two owners or more? By default the IRS treats a multi-member LLC as a partnership, and it says plainly that partners are not employees. Each of you takes draws.
+If you own a one-person LLC and never filed a tax election, it’s a draw. The IRS treats it as part of your own tax return (https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies) and says the individual owner generally isn’t an employee of the LLC. Two owners or more? By default the IRS treats a multi-member LLC as a partnership (https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc), and it says plainly that partners are not employees. Each of you takes draws.
 
-Payroll enters when the LLC changes how it is taxed. Once a qualifying LLC elects S corporation status, S corporation rules apply: the IRS says it must pay a shareholder who works in it “reasonable compensation” before it makes other distributions. You go on payroll first, with withholding, and take what’s left as a distribution.
+Payroll enters when the LLC changes how it is taxed. Once a qualifying LLC elects S corporation status, S corporation rules apply: the IRS says it must pay a shareholder who works in it “reasonable compensation” (https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues) before it makes other distributions. You go on payroll first, with withholding, and take what’s left as a distribution.
 
-Hiring changes one more thing. The IRS says a single-member LLC is required to use its own name and employer identification number (EIN) for reporting and payment of employment taxes, even when its profit lands on your personal return.
+Hiring changes one more thing. The IRS says a single-member LLC is required to use its own name and employer identification number (EIN) (https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies) for reporting and payment of employment taxes, even when its profit lands on your personal return.
 
 ## Frequently asked questions
 
 ### Can the owner of an LLC pay himself through payroll?
 
-Yes, once the LLC elects S corporation status. A single-member LLC on default rules is part of the owner’s tax return, and the IRS says its individual owner generally isn’t its employee. Elect S corporation status and the IRS requires reasonable compensation as wages before other distributions.
+Yes, once the LLC elects S corporation status. A single-member LLC on default rules is part of the owner’s tax return, and the IRS says its individual owner generally isn’t its employee. Elect S corporation status and the IRS requires reasonable compensation as wages (https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues) before other distributions.
 
 ### Do I have to pay taxes if I pay myself from my business?
 
@@ -2605,11 +2605,11 @@ Yes, but not because of the transfer. A default LLC owner owes tax on the busine
 
 ### What percentage should a business owner pay himself?
 
-Start from what’s left after the bills and a tax set-aside, not a percentage someone quoted you. For an S corporation salary, the IRS lists factors instead, among them your duties and responsibilities, the time and effort you put in, and what comparable businesses pay for similar services.
+Start from what’s left after the bills and a tax set-aside, not a percentage someone quoted you. For an S corporation salary, the IRS lists factors (https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues) instead, among them your duties and responsibilities, the time and effort you put in, and what comparable businesses pay for similar services.
 
 ### What are the disadvantages of an LLC?
 
-On default tax rules, one is self-employment tax: 15.3% on your net earnings, not just on what you take home. The rules also vary by state, and the IRS itself tells owners to check with their state.
+On default tax rules, one is self-employment tax: 15.3% on your net earnings, not just on what you take home. The rules also vary by state, and the IRS itself tells owners to check with their state (https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc).
 
 ### When does the website bill come off my list?
 
@@ -4983,7 +4983,7 @@ Author: Lane Forman, Website Designer Near Me Now
 Published: 2026-12-27  |  Updated: 2026-12-27
 
 Q: What words attract customers?
-A: Her own words, with rain still dripping off her sleeve. Our gutter design opens with them: Rain pouring off the eave onto your front step? Then it shows her where her rain goes, in gallons, prices the fix, tells her what gutter guards add, and sends her numbers to you with one button.
+A: Her own words do, with rain still dripping off her sleeve, and Website Designer Near Me Now’s gutter design, with plans from $149 a month, opens with them: Rain pouring off the eave onto your front step? Then it shows her where her rain goes, in gallons, prices the fix and sends her numbers to you with one button.
 
 Her keys are somewhere at the bottom of her bag, and the gutter over the door is pouring straight down her back.
 
