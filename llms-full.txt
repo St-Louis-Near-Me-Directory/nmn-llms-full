@@ -14,6 +14,80 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
+# What Is the 3 Second Rule in Web Design? “I Built It Myself.” Then the Neighbor’s Phone Just Spun.
+URL: https://websitedesignernearmenow.com/blog/3-second-rule-web-design-pressure-washing/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-29  |  Updated: 2026-12-29
+
+Q: What is the 3 second rule in web design?
+A: It’s the idea that a new visitor gives your page about three seconds before leaving. Google’s own research found over half of mobile visits are abandoned if the page doesn’t load within 3 seconds, and its speed bar is stricter: the biggest image or text block on screen in 2.5 seconds or less. Check your photos first.
+
+“My front walk is green as a pool table. You have a website?” Mrs. Ibarra from across the street asks it at the curb, one hand on the side mirror of Keon’s truck.
+
+“I built it myself.” He spells it out from the driver’s seat, door open, boots dripping onto the running board. The cab smells like wet concrete.
+
+She types it and holds the phone out at arm’s length. White screen. A small gray circle, going around. Behind her, half the slab he just finished is pale as the day it was poured, the other half the gray of an old nickel, and between them runs a line as straight as a chalk snap. The circle goes around.
+
+“I’ll look at it inside,” she says, and smiles at the clean half.
+
+On his own phone, low between his knees, is the after-shot of that line. He shot it at 48 megapixels in ProRAW, because he wanted it sharp. A thin blue upload bar creeps along the bottom.
+
+She crosses the street. Second step, third, keys out. The blue bar has barely moved.
+
+Owners, what did you shoot your best after-shot on?
+
+## What is the 3 second rule in website design?
+
+It’s the window a page gets on a phone. Google’s own research (https://www.thinkwithgoogle.com/_qs/documents/2340/bc22e_The_Need_for_Mobile_Speed_-_FINAL_1.pdf) found over half of mobile visits are abandoned if the page doesn’t load within 3 seconds.
+
+Apple’s own support page (https://support.apple.com/en-us/119916) says a ProRAW photo at 48 MP is about 75 MB, and ProRAW files run 10 to 12 times larger than a regular JPEG. One big website builder’s help page recommends images of 500 KB or smaller for faster loading.
+
+One after-shot: 75 MB. What a big builder recommends: 500 KB.
+
+## The 60-second check, on your own phone
+
+- Off Wi-Fi, run your address through PageSpeed Insights (https://pagespeed.web.dev/).
+
+- On the Mobile tab, find Largest Contentful Paint. It’s graded green, amber or red.
+
+- Scroll to the diagnostic called “Largest Contentful Paint element.” If it’s the before-and-after you’re proudest of, ask whoever runs your site, in writing: “What size is this file?”
+
+- If your phone is set to ProRAW, Apple’s page says that if you turn off RAW in the Camera app, the photo format defaults to the one you set under Camera Capture: HEIF or JPEG.
+
+Shortlisting web designers? Ask each one to run their own site through it while you watch, then ask who shrinks the photos.
+
+Our pressure washing design spends its first screen on four words in big white letters on red: Never the red tip. Under them, a row of nozzle tips on wet concrete and one blunt line: 4 of 5 tips ever touch your house. The number sits at the top, and two buttons wait at the bottom: Call Marcellus, Text a photo. The live version opens on mossy front steps on the shady side of a brick house, one slipper left on the top step. See yours before you pay. We do the complicated for you: your site runs on Cloudflare’s network, and we handle the settings that make it work.
+
+Type your company name and see it on the pressure washing design before you pay. It takes about two seconds, even from a wet driver’s seat. See your pressure washing site (https://websitedesignernearmenow.com/?t=pressurewash#make)
+
+If you’re the one coiling hose at dusk, it starts at $149 a month, and after 12 payments it’s yours. No setup fee. After those 12, keeping it running online is $49 a month. See how the 12 payments work (https://websitedesignernearmenow.com/#pricing)
+
+Next spring, a man two doors down types the address while Keon spells it. Before the dot com, the screen goes red, his number across the top. The man presses Call with Keon still on his grass, and the phone buzzes against his wet jeans.
+
+## Frequently asked questions
+
+### What is the 3 clicks rule?
+
+An old designer’s habit: no page should take more than three clicks to reach. Usability researchers say it was never backed by data. The better test for your site is simpler: can a neighbor call you from the first screen?
+
+### When someone says 3 clicks, what does that mean?
+
+Usually that a customer shouldn’t press through more than three pages to find what she came for: your work, your price, your number. Put the number on the very first screen.
+
+### What does "clicks" mean?
+
+Each press on a button or a word that takes someone somewhere new. On a computer it’s the mouse. On a phone it’s a fingertip on glass, which is how a neighbor standing at your curb will look you up.
+
+### What to say instead of click?
+
+On a phone, nobody clicks. Better than any verb: buttons that say what happens next. Call Marcellus. Text a photo. Our pressure washing design uses exactly those two, waiting at the bottom of the screen with the number big.
+
+### What are the two types of clicking?
+
+On a computer, a single click picks something and a double click opens it. On a phone it’s one press of a fingertip. Your customers mostly use the second kind of screen, so design for one press.
+
+---
+
 # What If My LLC Makes No Money Its First Year? “We’ll Get a Website When the First House Sells.”
 URL: https://websitedesignernearmenow.com/blog/what-if-my-llc-makes-no-money-first-year-homebuilder/
 Author: Lane Forman, Website Designer Near Me Now
@@ -1369,7 +1443,7 @@ Full custom site design can run $45 to $75+ an hour, from 10 hours on a very sma
 The one that shows you the whole price before any call, registers the domain in your name, lets you see your own site before you pay and tells you the month the payments end. If any of those comes back “it depends,” keep looking. Full answer: Which company is best for web designing? (https://websitedesignernearmenow.com/blog/which-web-design-company-is-best-commercial-cleaning/)
 
 ### What is the 3 second rule in web design?
-It’s a designer’s rule of thumb: a first-time visitor should know who you are, what you do and how to call you in about three seconds. Google’s speed bar sits right next to it: the largest image or text block on screen should show in 2.5 seconds or less.
+It’s a designer’s rule of thumb: a first-time visitor should know who you are, what you do and how to call you in about three seconds. Google’s speed bar sits right next to it: the largest image or text block on screen should show in 2.5 seconds or less. Full answer: What is the 3 second rule in web design? (https://websitedesignernearmenow.com/blog/3-second-rule-web-design-pressure-washing/)
 
 ### What should a web designer’s quote include?
 The build price, the monthly price after launch, the rate for changes, whose name the domain is in, and what happens when you stop paying. It’s the same list you’d want on any lease before you put your name on it.
