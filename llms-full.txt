@@ -14,6 +14,86 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
+# Is Web Design Still Worth It? He’s Said “About a Week” Since July
+URL: https://websitedesignernearmenow.com/blog/is-web-design-still-worth-it-towing/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-30  |  Updated: 2026-12-30
+
+Q: Is web design still worth it?
+A: Yes, if the site does one job: turns a search into a call. AI can make a page in a minute. What still takes a designer is what a stranded driver needs: your number one press away, your roads in her words, and the first screen up in 2.5 seconds or less, the bar for a good speed score.
+
+Over the groan of the winch, the woman in scrubs asks if he has a website she can send her brother.
+
+“We’re getting a new one in about a week,” Andre says.
+
+Mile 19 westbound, a little after one in the morning, a gray hatchback climbing his flatbed in the rain, the chain cold and wet through his gloves. She stands past the guardrail, phone at 9 percent.
+
+She nods, the nice nod, and reads his number off the door to her brother, one digit at a time, rain beading on her screen.
+
+In the morning he backs the hatchback off the bed at the body shop. Dwayne is squeegeeing the bay floor, and the place smells like primer and wet concrete.
+
+“Her brother called here looking for it. Said he couldn’t find you anywhere.”
+
+“We’re getting a new one in about a week.”
+
+Dwayne leans on the squeegee. “You said that at the Fourth of July cookout.”
+
+Three nights later he’s parked at the truck stop off the exit, phone face up on the seat beside him. At 2:10 a flatbed from the other outfit rolls past on the ramp with every light going, headed east to a call. Andre watches it in the mirror until it’s gone. His phone never lights up.
+
+Tow operators, who built your first website: you, a nephew, or an AI?
+
+## Four things her brother’s phone does at 1 a.m.
+
+Run it on your own name tonight, with Low Power Mode on and Wi-Fi off.
+
+1. He types your yard’s name and his town. Your name and number on the first screen, or the other outfit’s.
+
+2. He presses your number. One press, and your phone rings. Not a form.
+
+3. He looks for her road in her words. The Illinois Tollway (https://agency.illinoistollway.com/travel-information) asks stranded callers for the roadway, the direction of travel and the nearest milepost or exit. Does your page ask for those, in that order?
+
+4. He forwards it to his sister on the shoulder. Apple’s support page says Low Power Mode sets Auto-Lock to 30 seconds, and with Adaptive Power on it starts by itself below 20 percent. Count how many of those 30 seconds your number takes to show. Thirty seconds is the whole interview.
+
+## Will AI replace the website, too?
+
+No. Andre tried that in August. Parked under the sodium lights at the truck stop, he asked a chatbot for a tow page, and it handed one back before the diesel pump clicked off: a red truck that wasn’t his, “Fast, Reliable Towing” and a phone number that rang nowhere. He closed it and took the next call.
+
+You run a tow yard, not a web design studio. At 2:10 you belong in the truck, not in a chatbot.
+
+“You said that at the Fourth of July cookout.”
+
+At Website Designer Near Me Now, we do the complicated for you. Nothing to learn. The domain is registered in your name from the first day, and your site runs on Cloudflare’s network while we handle the settings that make it work.
+
+This is Mile Twelve Towing & Recovery, our towing design on a made-up crew in Fairview Heights. The first screen shows a flatbed behind a car in the rain and tells the driver, “Stay in the car and call,” and a bright Call button sits at the bottom of every screen. Scroll once and it asks “What do I say when I call?”, then lets the driver press what happened and which road she’s on, so she has the words ready before Donna picks up. The prices are right there, before the truck rolls. Your name and your number go where Mile Twelve is. See yours before you pay.
+
+Put your yard’s name on the towing design and press your own number before you pay a cent. It takes about two seconds. Try your name on Mile Twelve (https://websitedesignernearmenow.com/?t=towing#make)
+
+If you run the yard, twelve payments and the site is yours. Plans start at $149 a month with no setup fee, and nothing goes live until you say so. See the whole price up front (https://websitedesignernearmenow.com/#pricing)
+
+## Frequently asked questions
+
+### Will Webdev be replaced by AI?
+
+No. The Bureau of Labor Statistics projects web developer and digital designer jobs to grow 5 percent from 2025 to 2035, with about 13,600 openings a year. AI drafts pages faster. Someone still has to make the page ring your phone.
+
+### Is UX getting replaced by AI?
+
+Parts of the drafting, yes. The judgment, no. Apple’s support page says Low Power Mode sets Auto-Lock to 30 seconds, and with Adaptive Power on it starts by itself below 20 percent. Designing for a driver at 9 percent is still a person’s job.
+
+### Which is better, graphic designer or web design?
+
+Different jobs. A graphic designer makes your logo and the lettering on your doors. A web designer makes the page someone with a dead battery lands on at night. No logo? We create five so you can choose the one you like best.
+
+### How do I build a website for my construction company?
+
+Run tonight’s test: Low Power Mode on, Wi-Fi off, search your company name and town, and count the seconds until your own line rings. Then build for that: your number one press away, your towns in words, your own job photos. See our other designs (https://websitedesignernearmenow.com/#templates).
+
+### What does a towing website cost from Website Designer Near Me Now?
+
+Plans start at $149 a month with no setup fee, and you see your design before you pay. After 12 payments it’s yours, and after that keeping it running online is $49 a month. Edits are $60 per half hour when you ask.
+
+---
+
 # What Are the Top 10 Web Design Mistakes to Avoid? “My Sister’s Boy Put It Up for Me.”
 URL: https://websitedesignernearmenow.com/blog/web-design-mistakes-to-avoid-fence-builder/
 Author: Lane Forman, Website Designer Near Me Now
@@ -1443,7 +1523,7 @@ You do, at the register. One budget web host lists a builder plan at $3.99 a mon
 
 ### Is web design still worth it?
 
-Yes. The BLS expects web developer jobs to grow 5% from 2025 to 2035, faster than average, even as AI tools let more people do basic web work themselves. Basic is the key word. A site that opens fast, rings with one press and looks open is still work worth paying for.
+Yes. The BLS expects web developer jobs to grow 5% from 2025 to 2035, faster than average, even as AI tools let more people do basic web work themselves. Basic is the key word. A site that opens fast, rings with one press and looks open is still work worth paying for. Full answer: Is web design still worth it? (https://websitedesignernearmenow.com/blog/is-web-design-still-worth-it-towing/)
 
 ### Can my salon just use Instagram instead of a website?
 
