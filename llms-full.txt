@@ -14,6 +14,92 @@ Source: https://websitedesignernearmenow.com/  |  Blog: https://websitedesignern
 
 ---
 
+# What Are the Top 10 Web Design Mistakes to Avoid? “My Sister’s Boy Put It Up for Me.”
+URL: https://websitedesignernearmenow.com/blog/web-design-mistakes-to-avoid-fence-builder/
+Author: Lane Forman, Website Designer Near Me Now
+Published: 2026-12-30  |  Updated: 2026-12-30
+
+Q: What are the top 10 web design mistakes to avoid?
+A: The ones that cost calls, each checkable tonight on your phone: a number that won’t ring, no word on what customers fear (for a fence crew, who calls 811), tiny text, buttons too close for a fingertip, a page wider than the screen, no towns, no prices, stock photos, a dead form and a first screen over 2.5 seconds.
+
+The auger hits chert at about two feet and the whole machine bucks against Ruben’s forearms. Red clay spirals up the flights and slumps in a wet pile by the stake. A row of little flags leans in the grass along the property line.
+
+Across the old chain link, the neighbor’s shepherd mix presses against her knee, nose working at the fresh dirt. She looks at the flags, then at her own side of the fence. “We need one before he finds the gate. Do you have a website?”
+
+“My sister’s boy put it up for me.” Ruben spells the name for her, slow.
+
+Her phone is already out.
+
+Her finger goes to the search box first.
+
+- She searches his site for “811.” Nothing. She tries “permit.” Nothing. Behind her phone the auger grinds down again.
+
+- White screen. Still white. The dog lies down in the clay dust before anything shows up.
+
+- The photo is somebody’s picket fence with a snowy mountain behind it.
+
+- The page is wider than her phone, so she drags it sideways, hunting for a menu.
+
+- The words under the photo are gray and tiny. She pulls her glasses down off her hair.
+
+- She presses his number. It turns blue. Nothing rings.
+
+- She aims for Contact, and her fingertip covers Contact and Gallery at once. Gallery opens.
+
+- She scrolls for Kirkwood and finds “serving the area.”
+
+- She pinches the page for a price by the foot. There isn’t one.
+
+- She types her address into the form and presses Send. The page blinks and comes back empty. At the very bottom sits the nephew’s name. Pressing it opens his gaming channel.
+
+She slides the phone into her fleece pocket, clips on the leash and walks the dog two doors down, to a yard sign staked in front of a new cedar fence. She reads the number off it into her phone. Ruben sets the next post and holds the level to it.
+
+The flags still lean in the grass. His number still turns blue.
+
+At dinner his daughter slides it back across the table to him, his own site already open. “Call yourself.”
+
+Red clay is still in the creases of his knuckles. He presses his number. It turns blue. Nothing rings.
+
+Fence builders, settle this one for us: who made your first website, you, a nephew, or the guy who printed your yard signs?
+
+## Who calls 811? Our fence design says it out loud
+
+Same chain link, same dog. This time she opens Kickboard Fence & Deck, our fence design on a made-up Eureka builder, and searches it for 811. It answers before the auger stops: “Who calls 811? We do, before anyone digs.” Further down, the week runs day by day, and before Monday the crew calls 811 and files the permit. “Fence him in.” reads fine with her glasses still up in her hair. Call Silas is a big pink button all by itself, and one press dials. The photos show a crew, Beto tying off the string line. A short film plays: a dog getting out under an old fence at dusk. She looks down at hers.
+
+Your film, your name and your crew’s photos go where Silas and Beto are. See yours before you pay.
+
+Put your fence company’s name on this design and press your own number before you pay. Try your name on the fence design (https://websitedesignernearmenow.com/?t=fence#make)
+
+If you run the crew, twelve payments and the site is yours. The domain is in your name from the first day, and plans start at $149 a month with no setup fee. See the whole price up front (https://websitedesignernearmenow.com/#pricing)
+
+## Frequently asked questions
+
+### What are some common mistakes people make when designing websites?
+
+Leaving out the answer to the question a customer is really asking. For a fence crew, that is who calls 811 before digging. Then the small ones: a number that won’t dial, tiny gray text, no towns, no prices, a dead form.
+
+### How to build an HVAC website?
+
+Same bones as a fence site: a number that dials from every screen, buttons far enough apart for one fingertip, your towns in words, real photos of your own jobs. Run it through PageSpeed Insights on mobile; Google calls 90 or above good. See our other designs (https://websitedesignernearmenow.com/#templates).
+
+### Is it legal to use AI to create a website?
+
+Yes. Google says appropriate use of AI is not against its guidelines. The catch is ownership: the U.S. Copyright Office says AI output can be protected only where a human author determined sufficient expressive elements. Read every line before it goes live.
+
+### What is the 3 second rule in web design?
+
+Google’s own bar is tighter, and your visit isn’t the one that counts. A page passes its Core Web Vitals only if it meets the targets at the 75th percentile of page loads, counted separately for phones and computers, so three of every four visits have to show the main picture or text in 2.5 seconds or less. Your office Wi-Fi isn’t the customer standing in a backyard on one bar. Full answer: What is the 3 second rule in web design? (https://websitedesignernearmenow.com/blog/3-second-rule-web-design-pressure-washing/)
+
+### How much should I pay for a website for my small business?
+
+With Website Designer Near Me Now, plans start at $149 a month with no setup fee, and you see your design before you pay. After 12 payments it’s yours, and after that keeping it running online is $49 a month.
+
+### Which 6 checks can I run on my own site tonight, phone in hand?
+
+Hand your phone, with your site open, to someone who has never seen it and say “hire me.” Say nothing else. Watch where their finger goes first, whether your number rings, and whether they find your towns, your prices and the thing they worry about most.
+
+---
+
 # Is AI Replacing Web Designers? “I’m Having AI Build It This Weekend,” the Handyman Said in October
 URL: https://websitedesignernearmenow.com/blog/is-ai-replacing-web-designer-handyman/
 Author: Lane Forman, Website Designer Near Me Now
@@ -2229,7 +2315,7 @@ It can build one. OpenAI’s help center (https://help.openai.com/en/articles/20
 Ours does the parts a one-day page leaves on your kitchen table: your domain registered in your name, your phone number big at the top of every screen, your photos cropped to fit, and your Facebook and Instagram pointed at the new site. You pick the design and say yes. We do the rest.
 
 ### What are the top 10 web design mistakes to avoid?
-Whatever you sell, three cost the most calls. A domain in somebody else’s name, since ICANN’s rules block a move to another registrar for 60 days after the owner’s name changes. Full-size phone photos that miss Google’s 2.5 second bar. And deleted MX records, which can interfere with the email your bookings and orders arrive in.
+Whatever you sell, three cost the most calls. A domain in somebody else’s name, since ICANN’s rules block a move to another registrar for 60 days after the owner’s name changes. Full-size phone photos that miss Google’s 2.5 second bar. And deleted MX records, which can interfere with the email your bookings and orders arrive in. Full answer: What are the top 10 web design mistakes to avoid? (https://websitedesignernearmenow.com/blog/web-design-mistakes-to-avoid-fence-builder/)
 
 ### What is the $800 LLC fee?
 It’s California’s annual LLC tax. The Franchise Tax Board says every LLC doing business or organized in California must pay $800 a year, until it’s canceled. Other states charge their own amounts, so check yours before you file. Full answer: What is the $800 LLC fee? (https://websitedesignernearmenow.com/blog/what-is-the-800-llc-fee-trainer/)
@@ -2380,7 +2466,7 @@ On a builder, it’s the plan price above, plus your nights. With us it starts a
 The good ones take the chores off your plate. Ours: we build the site, it runs on Cloudflare’s network, and we handle the settings that make it work. We register the domain in your name and point your Facebook and Instagram at the new site.
 
 ### What are the top 10 web design mistakes to avoid?
-For a salon, three matter most. An address registered in someone else’s name, so the renewal warnings never reach you. Full-size photos that blow past Google’s 2.5-second bar. A phone number too small to press. Fix those three and most of the other seven stop mattering.
+For a salon, three matter most. An address registered in someone else’s name, so the renewal warnings never reach you. Full-size photos that blow past Google’s 2.5-second bar. A phone number too small to press. Fix those three and most of the other seven stop mattering. Full answer: What are the top 10 web design mistakes to avoid? (https://websitedesignernearmenow.com/blog/web-design-mistakes-to-avoid-fence-builder/)
 
 ### Is AI replacing web design?
 Not the chores. OpenAI’s help page (https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites) says ChatGPT Sites will create and publish a site you describe. The same page says it does not register a domain for you: you must already own one and be able to change its DNS records.
